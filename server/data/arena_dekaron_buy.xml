@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--id=编号  num=购买次数  money=所需元宝  -->
+<root>
+	<data id="1" num="0" money="20" />
+	<data id="2" num="1" money="45" />
+	<data id="3" num="2" money="90" />
+	<data id="4" num="3" money="140" />
+	<data id="5" num="4" money="190" />
+	<data id="6" num="5" money="250" />
+	<data id="7" num="6" money="320" />
+	<data id="8" num="7" money="400" />
+	<data id="9" num="8" money="500" />
+	<data id="10" num="9" money="650" />
+	<data id="11" num="10" money="800" />
+	<data id="12" num="11" money="800" />
+	<data id="13" num="12" money="800" />
+	<data id="14" num="13" money="800" />
+	<data id="15" num="14" money="800" />
+	<data id="16" num="15" money="800" />
+	<data id="17" num="16" money="800" />
+	<data id="18" num="17" money="800" />
+	<data id="19" num="18" money="800" />
+	<data id="20" num="19" money="800" />
+</root>

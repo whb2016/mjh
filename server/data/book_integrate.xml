@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- id=编号 name_newbook=新秘籍名称 id_newbook=新秘籍ID req_book1=需求秘籍1 id_req_book1=秘籍1ID req_book2=需求秘籍2 id_req_book2=秘籍2ID -->
+<root>
+    <data id="1" name_newbook="日月同辉经" id_newbook="137" req_book1="至阳诀" id_req_book1="130" req_book2="易筋经" id_req_book2="135"  />
+    <data id="2" name_newbook="达摩金钟罩" id_newbook="138" req_book1="无形剑气" id_req_book1="134" req_book2="洗髓经" id_req_book2="136"  />
+    <data id="3" name_newbook="太上忘情诀" id_newbook="139" req_book1="至阳诀" id_req_book1="130" req_book2="无形剑气" id_req_book2="134"  />
+    <data id="4" name_newbook="逍遥游" id_newbook="140" req_book1="无形剑气" id_req_book1="134" req_book2="无我功" id_req_book2="131"  />
+    <data id="5" name_newbook="燎原百击" id_newbook="141" req_book1="至阳诀" id_req_book1="130" req_book2="不败神剑" id_req_book2="128"  />
+</root>

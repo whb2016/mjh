@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--id=编号  name=地图名称  open_level=开启等级  icon=图标资源  front_map_id=前置地图ID  -->
+<root>
+	<data id="201" name="调戏风波" open_level="200" icon="2" front_map_id="0" />
+	<data id="202" name="岛上对赌" open_level="200" icon="1" front_map_id="201" />
+	<data id="203" name="围攻岛主" open_level="200" icon="3" front_map_id="202" />
+	<data id="204" name="谋夺帮主" open_level="200" icon="2" front_map_id="203" />
+	<data id="205" name="逃出全真" open_level="200" icon="3" front_map_id="204" />
+	<data id="206" name="悲恨之殇" open_level="200" icon="5" front_map_id="205" />
+	<data id="207" name="情爱两难" open_level="200" icon="3" front_map_id="206" />
+	<data id="208" name="天涯海角" open_level="200" icon="5" front_map_id="207" />
+	<data id="209" name="寻找解药" open_level="200" icon="5" front_map_id="208" />
+	<data id="210" name="初见真爱" open_level="200" icon="7" front_map_id="209" />
+	<data id="211" name="鸳鸯美梦" open_level="200" icon="9" front_map_id="210" />
+	<data id="212" name="回心转意" open_level="200" icon="10" front_map_id="211" />
+	<data id="213" name="孽缘一场" open_level="200" icon="9" front_map_id="212" />
+	<data id="214" name="满门灭绝" open_level="200" icon="2" front_map_id="213" />
+	<data id="215" name="神秘石刻" open_level="200" icon="3" front_map_id="214" />
+	<data id="216" name="武当惨案" open_level="200" icon="8" front_map_id="215" />
+	<data id="217" name="神秘袈裟" open_level="200" icon="3" front_map_id="216" />
+	<data id="218" name="被困荒岛" open_level="200" icon="5" front_map_id="217" />
+	<data id="219" name="围攻武当" open_level="200" icon="8" front_map_id="218" />
+	<data id="220" name="谁是凶手" open_level="200" icon="5" front_map_id="219" />
+	<data id="221" name="二老归天" open_level="200" icon="3" front_map_id="220" />
+	<data id="222" name="五派合并" open_level="200" icon="3" front_map_id="221" />
+	<data id="223" name="少林三战" open_level="200" icon="7" front_map_id="222" />
+	<data id="224" name="屠狮大会" open_level="200" icon="7" front_map_id="223" />
+	<data id="225" name="爱恨情仇" open_level="200" icon="9" front_map_id="224" />
+	<data id="226" name="众爱抉择" open_level="200" icon="2" front_map_id="225" />
+	<data id="227" name="爱憎分明" open_level="200" icon="5" front_map_id="226" />
+	<data id="228" name="绝情忘义" open_level="200" icon="4" front_map_id="227" />
+	<data id="229" name="金面神佛" open_level="200" icon="1" front_map_id="228" />
+	<data id="230" name="天山飞狐" open_level="200" icon="5" front_map_id="229" />
+</root>

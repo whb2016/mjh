@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--id=编号  title=标题  type=类型  comment=描述内容  tag=标签  -->
+<root>
+	<data id="1" title="好友" type="3" comment="玩家#name#想与你义结金兰！
+附言：#speech#" tag="2" />
+	<data id="2" title="好友" type="3" comment="玩家#name#已与你割袍断义！" tag="2" />
+	<data id="3" title="好友" type="3" comment="玩家#name#同意了你的好友申请，你们从此义结金兰" tag="2" />
+	<data id="4" title="好友" type="3" comment="玩家#name#拒绝了你的好友申请！" tag="2" />
+	<data id="5" title="好友" type="4" comment="你的好友#name#邀请你帮忙教训打赢他的玩家，是否比武？" tag="2" />
+	<data id="6" title="好友" type="4" comment="你的好友#name#找你帮忙教训掠夺他宝物碎片的玩家，是否夺宝？" tag="2" />
+	<data id="7" title="比武" type="1" comment="玩家#name#在比武中战胜了你，你损失了#money#银两。" tag="1" />
+	<data id="8" title="夺宝" type="2" comment="玩家#name#抢走了你的#item#！" tag="1" />
+	<data id="9" title="夺宝" type="2" comment="玩家#name#在抢夺宝物碎片时击败了你，但幸运的是你保住了#item#" tag="1" />
+	<data id="10" title="帮会" type="3" comment="玩家#name#批准了你加入帮会#league_name#" tag="2" />
+	<data id="11" title="帮会" type="3" comment="玩家#name#把你踢出了帮会#league name#" tag="2" />
+	<data id="12" title="好友" type="3" comment="#name#对你说：#speech#" tag="2" />
+	<data id="13" title="比武" type="1" comment="玩家#name#不自量力的挑战了你，你轻松获得胜利，并收获#name#贡献的#money#银两。" tag="1" />
+	<data id="14" title="系统" type="4" comment="#speech#" tag="4" />
+	<data id="15" title="帮会" type="5" comment="玩家#name#申请加入帮会！
+附言：#speech#" tag="4" />
+	<data id="16" title="帮会" type="5" comment="玩家#name#同意了你的申请，你成为#sept#帮会的一员。" tag="4" />
+	<data id="17" title="帮会" type="5" comment="玩家#name#拒绝了你加入#sept#帮会的申请。" tag="4" />
+	<data id="18" title="竞技场" type="6" comment="玩家#name#成功的击败了你，你的竞技场排名降至#rank#名。" tag="1" />
+	<data id="19" title="竞技场" type="6" comment="玩家#name#在竞技场中企图抢夺你的位置，你轻松的击败了他。" tag="1" />
+	<data id="20" title="帮会" type="5" comment="你的帮会解散了！" tag="4" />
+	<data id="21" title="帮会" type="5" comment="#name#将你任命为#general#。" tag="4" />
+	<data id="22" title="帮会" type="5" comment="#name#把将帮主的位置转交给你！" tag="4" />
+	<data id="23" title="帮会" type="5" comment="你被请出了帮会！" tag="4" />
+	<data id="24" title="系统" type="4" comment="恭喜你充值#amount#元成功，获得#gold#元宝！" tag="4" />
+	<data id="25" title="系统" type="4" comment="你竟然击杀了世界BOSS！真是逆天的人品！奖励请及时去活动界面中领取。" tag="4" />
+	<data id="26" title="系统" type="4" comment="您在世界BOSS活动中表现优异，获得侠义排名第#rank#名的好成绩。奖励请及时去活动界面中领取。" tag="4" />
+	<data id="27" title="系统" type="4" comment="恭喜你充值#amount#元成功，成功获取#cost#元月卡" tag="4" />
+	<data id="28" title="比武" type="1" comment="玩家#name#在比武中战胜了你，你损失了#money#银两与#fight#武道值。" tag="1" />
+	<data id="29" title="好友" type="3" comment="玩家#name#赠送给您#amount#朵玫瑰，祝您情人节快乐！" tag="1" />
+	<data id="30" title="团购" type="4" comment="系统返还您团购#name#未领取的差价：#gold#元宝" tag="4" />
+</root>

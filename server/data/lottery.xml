@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- id=编号 award_level=奖励等级 match_num=位数匹配 award_name=奖励名称 comment=奖励描述 award_type=奖励类型 type_value=类型值 award_num1=数量1 award_num2=数量2 award_icon=奖励图标 -->
+<root>
+    <data id="1" award_level="0" match_num="4" award_name="特等奖" comment="五星侠客一个" award_type="6" type_value="20001" award_num1="1" award_num2="1" award_icon="knight"  />
+    <data id="2" award_level="1" match_num="3" award_name="一等奖" comment="五星装备一件" award_type="6" type_value="20003" award_num1="1" award_num2="1" award_icon="equip"  />
+    <data id="3" award_level="2" match_num="2" award_name="二等奖" comment="四星侠客一个" award_type="6" type_value="20002" award_num1="1" award_num2="1" award_icon="knight"  />
+    <data id="4" award_level="3" match_num="0" award_name="三等奖" comment="1000—3000银两" award_type="2" type_value="0" award_num1="1000" award_num2="3000" award_icon="2"  />
+</root>

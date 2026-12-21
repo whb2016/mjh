@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- id=奖励ID type=活动类型 title=文字描述 type_1=奖励类型1 value_1=奖励类型值1 size_1=奖励数量1 type_2=奖励类型2 value_2=奖励类型值2 size_2=奖励数量2 type_3=奖励类型3 value_3=奖励类型值3 size_3=奖励数量3 type_4=奖励类型4 value_4=奖励类型值4 size_4=奖励数量4 -->
+<root>
+    <data id="1" type="1" title="第1名奖励" type_1="5" value_1="4010" size_1="100" type_2="5" value_2="8000" size_2="100" type_3="5" value_3="125" size_3="200" type_4="5" value_4="133" size_4="3000"  />
+    <data id="2" type="1" title="第2-5名奖励" type_1="5" value_1="4010" size_1="100" type_2="5" value_2="8000" size_2="100" type_3="5" value_3="125" size_3="150" type_4="5" value_4="133" size_4="1500"  />
+    <data id="3" type="1" title="第6-10名奖励" type_1="5" value_1="4010" size_1="100" type_2="5" value_2="8000" size_2="80" type_3="5" value_3="125" size_3="100" type_4="5" value_4="133" size_4="1000"  />
+    <data id="4" type="1" title="第11-30名奖励" type_1="5" value_1="4010" size_1="80" type_2="5" value_2="8000" size_2="60" type_3="5" value_3="125" size_3="80" type_4="5" value_4="133" size_4="800"  />
+    <data id="5" type="1" title="第31-60名奖励" type_1="5" value_1="4010" size_1="70" type_2="5" value_2="8000" size_2="40" type_3="5" value_3="125" size_3="60" type_4="5" value_4="133" size_4="600"  />
+    <data id="6" type="1" title="第61-100名奖励" type_1="5" value_1="4010" size_1="50" type_2="5" value_2="8000" size_2="20" type_3="5" value_3="125" size_3="50" type_4="5" value_4="133" size_4="400"  />
+    <data id="7" type="1" title="第101-200名奖励" type_1="5" value_1="4010" size_1="30" type_2="5" value_2="8000" size_2="20" type_3="5" value_3="125" size_3="40" type_4="5" value_4="133" size_4="200"  />
+    <data id="8" type="1" title="第201-300名奖励" type_1="5" value_1="4010" size_1="20" type_2="5" value_2="8000" size_2="20" type_3="5" value_3="125" size_3="30" type_4="5" value_4="133" size_4="100"  />
+    <data id="9" type="1" title="活动参与奖" type_1="5" value_1="4010" size_1="20" type_2="5" value_2="125" size_2="20" type_3="5" value_3="133" size_3="50" type_4="" value_4="" size_4=""  />
+    <data id="101" type="2" title="第1名奖励" type_1="5" value_1="4010" size_1="100" type_2="5" value_2="8000" size_2="100" type_3="5" value_3="125" size_3="100" type_4="5" value_4="133" size_4="1500"  />
+    <data id="102" type="2" title="第2-5名奖励" type_1="5" value_1="4010" size_1="100" type_2="5" value_2="8000" size_2="100" type_3="5" value_3="125" size_3="75" type_4="5" value_4="133" size_4="750"  />
+    <data id="103" type="2" title="第6-10名奖励" type_1="5" value_1="4010" size_1="100" type_2="5" value_2="8000" size_2="80" type_3="5" value_3="125" size_3="50" type_4="5" value_4="133" size_4="500"  />
+    <data id="104" type="2" title="第11-30名奖励" type_1="5" value_1="4010" size_1="80" type_2="5" value_2="8000" size_2="60" type_3="5" value_3="125" size_3="40" type_4="5" value_4="133" size_4="400"  />
+    <data id="105" type="2" title="第31-60名奖励" type_1="5" value_1="4010" size_1="70" type_2="5" value_2="8000" size_2="40" type_3="5" value_3="125" size_3="30" type_4="5" value_4="133" size_4="300"  />
+    <data id="106" type="2" title="第61-100名奖励" type_1="5" value_1="4010" size_1="50" type_2="5" value_2="8000" size_2="20" type_3="5" value_3="125" size_3="25" type_4="5" value_4="133" size_4="200"  />
+    <data id="107" type="2" title="第101-200名奖励" type_1="5" value_1="4010" size_1="30" type_2="5" value_2="8000" size_2="20" type_3="5" value_3="125" size_3="20" type_4="5" value_4="133" size_4="100"  />
+    <data id="108" type="2" title="第201-300名奖励" type_1="5" value_1="4010" size_1="20" type_2="5" value_2="8000" size_2="20" type_3="5" value_3="125" size_3="15" type_4="5" value_4="133" size_4="50"  />
+    <data id="109" type="2" title="活动参与奖" type_1="5" value_1="4010" size_1="20" type_2="5" value_2="125" size_2="10" type_3="5" value_3="133" size_3="25" type_4="" value_4="" size_4=""  />
+</root>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- id=编号 name=地图名称 open_level=开启等级 icon=图标资源 front_map_id=前置地图ID -->
+<root>
+    <data id="201" name="风雪惊变" open_level="20" icon="2" front_map_id="0"  />
+    <data id="202" name="特殊比武" open_level="20" icon="1" front_map_id="201"  />
+    <data id="203" name="君山之战" open_level="20" icon="3" front_map_id="202"  />
+    <data id="204" name="襄阳大战" open_level="20" icon="6" front_map_id="203"  />
+    <data id="205" name="争夺秘籍" open_level="20" icon="4" front_map_id="204"  />
+    <data id="206" name="恩怨情仇" open_level="20" icon="5" front_map_id="205"  />
+    <data id="207" name="武林大会" open_level="20" icon="9" front_map_id="206"  />
+    <data id="208" name="群侠比剑" open_level="20" icon="3" front_map_id="207"  />
+    <data id="209" name="雁门大战" open_level="20" icon="10" front_map_id="208"  />
+    <data id="210" name="残棋比拼" open_level="20" icon="8" front_map_id="209"  />
+    <data id="211" name="天龙之战" open_level="20" icon="7" front_map_id="210"  />
+    <data id="212" name="少林大战" open_level="20" icon="7" front_map_id="211"  />
+    <data id="213" name="洞房花烛" open_level="20" icon="3" front_map_id="212"  />
+    <data id="214" name="大理往事" open_level="20" icon="5" front_map_id="213"  />
+    <data id="215" name="王氏山庄" open_level="20" icon="9" front_map_id="214"  />
+    <data id="216" name="血洒雁门" open_level="20" icon="10" front_map_id="215"  />
+    <data id="217" name="围攻圣教" open_level="20" icon="3" front_map_id="216"  />
+    <data id="218" name="大闹婚礼" open_level="20" icon="9" front_map_id="217"  />
+    <data id="219" name="少林之约" open_level="20" icon="7" front_map_id="218"  />
+    <data id="220" name="神教内斗" open_level="20" icon="3" front_map_id="219"  />
+    <data id="221" name="曲终人散" open_level="20" icon="3" front_map_id="220"  />
+    <data id="222" name="蝶谷医仙" open_level="20" icon="5" front_map_id="221"  />
+    <data id="223" name="峨眉遭劫" open_level="20" icon="3" front_map_id="222"  />
+    <data id="224" name="血刀老祖" open_level="20" icon="8" front_map_id="223"  />
+</root>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+  <!-- masterlevel=创建帮会需要等级 memberlevel=加入帮会需要的等级 gold=创建帮会需要的元宝数 money=创建帮会需要的银子 maxlevel=最大的帮会等级 battlemoney=发起帮战基础费用 grantcontribute=每次发放帮贡的最大百分比 -->
+  <masterlevel value="40" />
+  <memberlevel value="40" />
+  <gold value="400" />
+  <money value="30000" />
+  <maxlevel value="12" />
+  <colddowntime value="86400" />
+  <battlemoney value="200" />
+  <grantcontribute value = "20" />
+
+  <!-- 官职对应的权利 id=0表示帮众 id=1表示散人 id=2表示护法 id=3表示副帮主 id=4表示帮主 -->
+  <rights>
+    <right id="0" value="0" />
+    <right id="1" value="1504" />
+    <right id="2" value="2016" />
+    <right id="3" value="4075" />
+    <right id="4" value="4095" />
+  </rights>
+  <!-- 帮会等级对应的信息 id表示等级 upexploit表示升级需要的功勋 fourth表示散人 third表示护法 vice表示副帮主 master表示帮主 members表示帮会的成员数  icon表示帮会等级图标 task_count表示开放的建设任务数 war_member_exploit帮会战个人贡献  war_member_contribute表示帮会战个人威名 war_contribute表示帮会战基础帮会贡献-->
+  <levels>
+    <level id="1" upexploit="500" fourth="4" third="2" vice="1" master="1" members="20" icon = "101" task_count = "1" war_member_exploit = "7" war_member_contribute = "7" war_contribute = "70"/>
+    <level id="2" upexploit="3003" fourth="4" third="2" vice="1" master="1" members="22" icon = "101" task_count = "2" war_member_exploit = "21" war_member_contribute = "21" war_contribute = "231"/>
+    <level id="3" upexploit="8568" fourth="4" third="2" vice="1" master="1" members="24" icon = "101" task_count = "3" war_member_exploit = "42" war_member_contribute = "42" war_contribute = "504"/>
+    <level id="4" upexploit="22750" fourth="4" third="2" vice="1" master="1" members="26" icon = "101" task_count = "4" war_member_exploit = "70" war_member_contribute = "70" war_contribute = "910"/>
+    <level id="5" upexploit="48510" fourth="4" third="2" vice="1" master="1" members="28" icon = "102" task_count = "5" war_member_exploit = "105" war_member_contribute = "105" war_contribute = "1470"/>
+    <level id="6" upexploit="90405" fourth="4" third="2" vice="1" master="1" members="30" icon = "102" task_count = "6" war_member_exploit = "147" war_member_contribute = "147" war_contribute = "2205"/>
+    <level id="7" upexploit="153660" fourth="4" third="2" vice="1" master="1" members="32" icon = "102" task_count = "7" war_member_exploit = "196" war_member_contribute = "196" war_contribute = "3136"/>
+    <level id="8" upexploit="244188" fourth="4" third="2" vice="1" master="1" members="34" icon = "102" task_count = "8" war_member_exploit = "252" war_member_contribute = "252" war_contribute = "4284"/>
+    <level id="9" upexploit="368550" fourth="4" third="2" vice="1" master="1" members="36" icon = "103" task_count = "9" war_member_exploit = "315" war_member_contribute = "315" war_contribute = "5670"/>
+    <level id="10" upexploit="515970" fourth="4" third="2" vice="1" master="1" members="38" icon = "103" task_count = "10" war_member_exploit = "385" war_member_contribute = "385" war_contribute = "7315"/>
+    <level id="11" upexploit="722358" fourth="4" third="2" vice="1" master="1" members="40" icon = "103" task_count = "11" war_member_exploit = "470" war_member_contribute = "470" war_contribute = "8988"/>
+    <level id="12" upexploit="1011301" fourth="4" third="2" vice="1" master="1" members="42" icon = "103" task_count = "12" war_member_exploit = "550" war_member_contribute = "550" war_contribute = "11888"/>
+  </levels>
+</root>

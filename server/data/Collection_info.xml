@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- id=编号 type1=收集类型1 id1=收集ID1 type2=收集类型2 id2=收集ID2 type3=收集类型3 id3=收集ID3 type4=收集类型4 id4=收集ID4 type5=收集类型5 id5=收集ID5 type6=收集类型6 id6=收集ID6 rewardtype=奖励类型 value=奖励ID size=奖励数量 -->
+<root>
+    <data id="1" type1="1" id1="4100" type2="1" id2="4101" type3="1" id3="4102" type4="1" id4="4103" type5="0" id5="0" type6="0" id6="0" rewardtype="1" value="5504" size="1"  />
+</root>

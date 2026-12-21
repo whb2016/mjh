@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--  使第**步引导结束  -->
+<root>
+	<data id="1" comment="切换界面的门打开后" triggerGuideId="" />
+	<data id="2" comment="点击“闯荡江湖”" triggerGuideId="5,7,11,22,25" />
+	<data id="3" comment="任务的动画播放完毕" triggerGuideId="6,8,12" />
+	<data id="4" comment="角色升级的“关闭”按钮" triggerGuideId="9,37" />
+	<data id="5" comment="获取卡牌时，点击任意键退出" triggerGuideId="13,26" />
+	<data id="6" comment="点击武将界面的侠客" triggerGuideId="17,30" />
+	<data id="7" comment="点击武将界面的侠客列表的“装备”按钮" triggerGuideId="18" />
+	<data id="8" comment="点击选择材料卡牌" triggerGuideId="33,34" />
+	<data id="9" comment="点击强化按钮" triggerGuideId="35" />
+	<data id="10" comment="任务跟副本动画播放完毕的关闭按钮" triggerGuideId="24" />
+	<data id="11" comment="阵容界面中卡牌弹窗的“去强化”按钮" triggerGuideId="31" />
+	<data id="12" comment="强化成功界面的逐个弹出动画播放完毕" triggerGuideId="36" />
+	<data id="13" comment="强化成功界面的关闭按钮" triggerGuideId="37" />
+	<data id="14" comment="比武界面的比武按钮，夺宝界面的夺宝按钮" triggerGuideId="50" />
+	<data id="15" comment="战斗预览的比武按钮" triggerGuideId="" />
+	<data id="16" comment="战斗动画播放完毕" triggerGuideId="51,76" />
+	<data id="17" comment="战斗结果的关闭按钮" triggerGuideId="" />
+	<data id="18" comment="夺宝合成界面的去抢夺按钮" triggerGuideId="73" />
+	<data id="19" comment="夺宝碎片的预览界面" triggerGuideId="74" />
+	<data id="20" comment="碎片列表的夺宝按钮" triggerGuideId="75" />
+	<data id="21" comment="点击按钮，切换界面" triggerGuideId="15,20,28,39,39.1,55,71,71.2,72,81,82" />
+	<data id="22" comment="战斗结算界面结算完，显示按钮" triggerGuideId="22.1,51.1,77.1" />
+	<data id="23" comment="战斗结算界面结束（包括点击领取奖励跟任意键）" triggerGuideId="23" />
+	<data id="24" comment="战斗结算界面的关闭按钮" triggerGuideId="53,78,71.1" />
+	<plunder awardId="52" />
+	<pt awardId="77" />
+	<charactersBg charactersBgXPosition="0" charactersBgYPosition="10" />
+	<characters charactersXPosition="170" charactersYPosition="700" charactersMoveSpeed="3" />
+	<assistant assistantXPosition="640" assistantYPosition="648" assistantMoveTimers="0.5" />
+</root>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- id=编号 max_ranking=排名上限 min_ranking=排名下限 type_1=类型1 reward_type_1=奖励类型1 value_1=奖励类型值 size_1=奖励数量 type_2=类型2 reward_type_2=奖励类型2 value_2=奖励类型值 size_2=奖励数量 type_3=类型3 reward_type_3=奖励类型3 value_3=奖励类型值 size_3=奖励数量 -->
+<root>
+    <data id="1" max_ranking="1" min_ranking="1" type_1="1" reward_type_1="5" value_1="109" size_1="100" type_2="2" reward_type_2="5" value_2="113" size_2="100" type_3="3" reward_type_3="5" value_3="115" size_3="100"  />
+    <data id="2" max_ranking="2" min_ranking="2" type_1="1" reward_type_1="5" value_1="109" size_1="80" type_2="2" reward_type_2="5" value_2="113" size_2="80" type_3="3" reward_type_3="5" value_3="115" size_3="80"  />
+    <data id="3" max_ranking="3" min_ranking="3" type_1="1" reward_type_1="5" value_1="109" size_1="50" type_2="2" reward_type_2="5" value_2="113" size_2="50" type_3="3" reward_type_3="5" value_3="115" size_3="50"  />
+    <data id="4" max_ranking="6" min_ranking="4" type_1="1" reward_type_1="5" value_1="109" size_1="30" type_2="2" reward_type_2="5" value_2="113" size_2="30" type_3="3" reward_type_3="5" value_3="115" size_3="30"  />
+    <data id="5" max_ranking="10" min_ranking="7" type_1="1" reward_type_1="5" value_1="109" size_1="20" type_2="2" reward_type_2="5" value_2="113" size_2="20" type_3="3" reward_type_3="5" value_3="115" size_3="20"  />
+</root>

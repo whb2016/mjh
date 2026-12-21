@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--id=编号  name=章节名称  desc=章节描述  task_number=章节任务个数  map_id=关联地图ID  front_chapter_id=前置章节ID  -->
+<root>
+	<data id="20101" name="第一幕 调戏风波" desc="杨忘调戏慈心夫人父女，郭浩然怒而与其争斗，事态发展究竟如何？" task_number="5" map_id="201" front_chapter_id="0" />
+	<data id="20201" name="第二幕 岛上对赌" desc="黄老邪与童心大发的童言叟打赌，究竟谁输谁赢？" task_number="5" map_id="202" front_chapter_id="20101" />
+	<data id="20301" name="第三幕 围攻岛主" desc="欧霸天使诡计，让黄老邪与全真教众多道士对拼，结果究竟如何？" task_number="5" map_id="203" front_chapter_id="20201" />
+	<data id="20401" name="第四幕 谋夺帮主" desc="杨忘假传老帮主命令，欲夺丐帮帮主之位，结果究竟如何？" task_number="5" map_id="204" front_chapter_id="20301" />
+	<data id="20501" name="第五幕 逃出全真" desc="杨情天逃出全真教，结果遭到追杀，最终他的结局如何？" task_number="5" map_id="205" front_chapter_id="20401" />
+	<data id="20601" name="第六幕 悲恨之殇" desc="郭灵误以为杨情天要迎娶自己，怒而挥剑砍掉他的右手，杨情天重伤而逃，误落悬崖，结局究竟如何？" task_number="5" map_id="206" front_chapter_id="20501" />
+	<data id="20701" name="第七幕 情爱两难" desc="自知伤重难治的冰清仙子，怕杨情天自杀，于是在绝壁留书“十六年再会！”，然后毅然跳下悬崖，杨情天最后结果如何？" task_number="5" map_id="207" front_chapter_id="20601" />
+	<data id="20801" name="第八幕 天涯海角" desc="得知爱人死去，杨情天绝望之下跳崖自尽，最终他究竟是生是死？" task_number="5" map_id="208" front_chapter_id="20701" />
+	<data id="20901" name="第九幕 寻找解药" desc="身中剧毒的左潇沐给段唯情下毒，逼其去寻找解药，最终结果如何？" task_number="5" map_id="209" front_chapter_id="20801" />
+	<data id="21001" name="第十幕 初见真爱" desc="段唯情见到王姑娘后，顿时神魂颠倒，可王姑娘却对他并没有感觉，他的爱情会不会有结果呢？" task_number="5" map_id="210" front_chapter_id="20901" />
+	<data id="21101" name="第十一幕 鸳鸯美梦" desc="宛如梦境之中，一个神秘年轻女子与玉枢宫主鸳鸯交织恩恩爱爱，她究竟是谁？" task_number="5" map_id="211" front_chapter_id="21001" />
+	<data id="21201" name="第十二幕 回心转意" desc="为让若烟开心，段唯情劝燕难复回心转意，却被对方推下枯井，若烟悲痛之下投井自尽，两人结果究竟如何？" task_number="5" map_id="212" front_chapter_id="21101" />
+	<data id="21301" name="第十三幕 孽缘一场" desc="铁面刺杀乔云天被抓，最后却爱上了梓璇，梓璇给他铸了一个铁头罩，并用其练功。他最后结局究竟如何？" task_number="5" map_id="213" front_chapter_id="21201" />
+	<data id="21401" name="第十四幕 满门灭绝" desc="镖局惨遭青城派伪装的贼人围攻，满门杀绝，危机关头，姗姗与程诚得救出林平芝，他的未来究竟如何？" task_number="5" map_id="214" front_chapter_id="21301" />
+	<data id="21501" name="第十五幕 神秘石刻" desc="神剑传人因违反门规，被西岳剑送到悔过崖面壁思过，神剑传人居然在洞壁中发现神秘石刻，那石刻究竟刻着什么呢？" task_number="5" map_id="215" front_chapter_id="21401" />
+	<data id="21601" name="第十六幕 武当惨案" desc="得知妻子是祸害师弟凶手，张青峰羞怒自尽，殷姑娘随夫自尽，面对这一切，张三丰会如何处置？" task_number="5" map_id="216" front_chapter_id="21501" />
+	<data id="21701" name="第十七幕 神秘袈裟" desc="遭受不白之冤的神剑传人为洗刷冤屈，不惜重伤夺回写有碧血剑谱的袈裟，最终这袈裟能否洗刷他的冤屈呢？" task_number="5" map_id="217" front_chapter_id="21601" />
+	<data id="21801" name="第十八幕 被困荒岛" desc="成功夺得斩龙刀的谢刀客挟持张青峰、殷姑娘出海，结果半途遭遇台风，被困火山岛，他们的结局究竟如何？" task_number="5" map_id="218" front_chapter_id="21701" />
+	<data id="21901" name="第十九幕 围攻武当" desc="小敏下属偷袭张三丰致其重伤，不久小敏带领大批人马围攻武当，危机关头张随心带领明教众人出现，事情究竟会如何发展？" task_number="5" map_id="219" front_chapter_id="21801" />
+	<data id="22001" name="第二十幕 谁是凶手" desc="张随心在吃了小敏亲手所做饭菜后晕迷过去，醒来时发现珠儿惨死，周姑娘、谢刀客晕迷不醒，这一切究竟是怎么回事？" task_number="5" map_id="220" front_chapter_id="21901" />
+	<data id="22101" name="第二十一幕 二老归天" desc="为追杀作恶多端的雪域五丑，老乞丐来到华山绝顶，却意外与仇敌欧霸天碰面，两人大打出手，结果究竟如何？" task_number="5" map_id="221" front_chapter_id="22001" />
+	<data id="22201" name="第二十二幕 五派合并" desc="左脑残举行五山并派大会，事先策划周密，暗中挑动多起阴谋，神剑传人率领恒山弟子赴会，结果究竟如何？" task_number="5" map_id="222" front_chapter_id="22101" />
+	<data id="22301" name="第二十三幕 少林三战" desc="任逆天父女与神剑传人闯入少林，与少林、武当、嵩山掌门比武，究竟哪方获得胜利？" task_number="5" map_id="223" front_chapter_id="22201" />
+	<data id="22401" name="第二十四幕 屠狮大会" desc="少林发帖邀请各大门派齐聚少林，以当众宰杀谢刀客，张随心入少林救人，结果究竟如何？" task_number="5" map_id="224" front_chapter_id="22301" />
+	<data id="22501" name="第二十五幕 爱恨情仇" desc="为报灭家之仇，金蛇剑神俘获仇人文方达之妹文怡，却不料反而爱上对方，他究竟该如何抉择？" task_number="5" map_id="225" front_chapter_id="22401" />
+	<data id="22601" name="第二十六幕 众爱抉择" desc="青青、宛儿、长平公主、三个姑娘同时爱恋元承志，面对众女之爱，他将如何选择？" task_number="5" map_id="226" front_chapter_id="22501" />
+	<data id="22701" name="第二十七幕 爱憎分明" desc="所爱的男人选择了他人，芳姑痛恨之下杀掉清大侠、敏柔的一个儿子，多年后，清大侠夫妇上门寻仇，结局究竟如何？" task_number="5" map_id="227" front_chapter_id="22601" />
+	<data id="22801" name="第二十八幕 绝情忘义" desc="武林名宿梅铁骨被徒弟追杀，凌恶毒逼死女儿凌霜儿，设计让丁大侠中毒惨死，这一切究竟是为了什么？" task_number="5" map_id="228" front_chapter_id="22701" />
+	<data id="22901" name="第二十九幕 金面神佛" desc="金面神佛苗大侠被歹毒小人围攻，眼被刺瞎，命在旦夕！" task_number="5" map_id="229" front_chapter_id="22801" />
+	<data id="23001" name="第三十幕 天山飞狐" desc="一群武林人士被邀至雪山山庄，狐疑间，飞狐一袭雪衣出现，原来是为抱父仇！" task_number="5" map_id="230" front_chapter_id="22901" />
+</root>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--id=编号  level=功能开放等级  title=标题  comment=文本提示  -->
+<root>
+	<data id="1" level="20" title="副本" comment="副本产出大量银两、经验值，有几率掉落五星侠客！" />
+	<data id="2" level="30" title="竞技" comment="抢排名，拿奖励！奖励包括五星侠客、武器、防具、转生丹、秘籍残片。" />
+	<data id="3" level="1900" title="碎片挑战" comment="碎片副本产出五星侠客碎片、大量银两！" />
+	<data id="4" level="100" title="血战到底" comment="血战到底可获得大量银两、转生丹、合成石！" />
+	<data id="5" level="150" title="武道" comment="根据武道排名发放大量转生丹和合成石！" />
+	<data id="6" level="40" title="心法" comment="心法之至，天人合一，草木竹石皆为利器。大幅增加角色属性，倍数增长对魔教伤害。" />	
+</root>

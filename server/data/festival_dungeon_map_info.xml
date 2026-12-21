@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- id=编号 name=地图名称 open_level=开启等级 icon=图标资源 title=节日的大标题 -->
+<root>
+    <data id="1" name="挑战青青" open_level="50" icon="251" title="萌妹纸副本"  />
+    <data id="2" name="挑战若兰" open_level="50" icon="252" title="萌妹纸副本"  />
+    <data id="3" name="挑战暗香" open_level="50" icon="253" title="萌妹纸副本"  />
+    <data id="4" name="挑战建宁" open_level="50" icon="254" title="萌妹纸副本"  />
+</root>

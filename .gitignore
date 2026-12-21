@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.log
+server/mj.db
+server/mj.db-*
+
+# local build / unpack scratch (not part of this repo)
+work/
+output/
+apks/
+extracted/
+tools/apktool/
+tools/ffdec/
+tools/dex/
+tools/_475745_classes.dex

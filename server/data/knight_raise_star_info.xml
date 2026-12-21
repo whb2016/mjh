@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--id=编号  star=星级  quality=品质  cost_item_info_id=所需升星石ID  cost_item_count=所需升星石数量  cost_money=所需银两数量  -->
+<root>
+	<data id="1" star="5" quality="0" cost_item_info_id="124" cost_item_count="50" cost_money="1000" />
+	<data id="2" star="5" quality="1" cost_item_info_id="124" cost_item_count="51" cost_money="1001" />
+	<data id="3" star="5" quality="2" cost_item_info_id="124" cost_item_count="52" cost_money="1002" />
+	<data id="4" star="5" quality="3" cost_item_info_id="124" cost_item_count="53" cost_money="1003" />
+	<data id="5" star="5" quality="4" cost_item_info_id="124" cost_item_count="54" cost_money="1004" />
+	<data id="6" star="5" quality="5" cost_item_info_id="124" cost_item_count="55" cost_money="1005" />
+	<data id="7" star="6" quality="0" cost_item_info_id="124" cost_item_count="60" cost_money="1006" />
+	<data id="8" star="6" quality="1" cost_item_info_id="124" cost_item_count="61" cost_money="1007" />
+	<data id="9" star="6" quality="2" cost_item_info_id="124" cost_item_count="62" cost_money="1008" />
+	<data id="10" star="6" quality="3" cost_item_info_id="124" cost_item_count="63" cost_money="1009" />
+	<data id="11" star="6" quality="4" cost_item_info_id="124" cost_item_count="64" cost_money="1010" />
+	<data id="12" star="6" quality="5" cost_item_info_id="124" cost_item_count="65" cost_money="1011" />
+</root>

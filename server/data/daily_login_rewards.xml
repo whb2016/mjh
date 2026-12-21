@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--id=编号  group=奖励组  type=奖励类型  value=类型值  size=数量  level=等级需求  icon=图标  -->
+<root>
+	<data id="1" group="1" type="5" value="106" size="2" level="25" icon="1" />
+	<data id="2" group="2" type="5" value="107" size="1" level="25" icon="2" />
+	<data id="3" group="3" type="5" value="107" size="2" level="25" icon="2" />
+	<data id="4" group="4" type="5" value="201" size="3" level="25" icon="page" />
+	<data id="5" group="4" type="5" value="202" size="3" level="25" icon="page" />
+	<data id="6" group="4" type="5" value="203" size="3" level="25" icon="page" />
+	<data id="7" group="4" type="5" value="204" size="3" level="25" icon="page" />
+	<data id="8" group="4" type="5" value="237" size="3" level="25" icon="page" />
+	<data id="9" group="4" type="5" value="238" size="3" level="25" icon="page" />
+	<data id="10" group="4" type="5" value="239" size="3" level="25" icon="page" />
+	<data id="11" group="4" type="5" value="240" size="3" level="25" icon="page" />
+	<data id="12" group="5" type="5" value="201" size="5" level="25" icon="page" />
+	<data id="13" group="5" type="5" value="202" size="5" level="25" icon="page" />
+	<data id="14" group="5" type="5" value="203" size="5" level="25" icon="page" />
+	<data id="15" group="5" type="5" value="204" size="5" level="25" icon="page" />
+	<data id="16" group="5" type="5" value="237" size="5" level="25" icon="page" />
+	<data id="17" group="5" type="5" value="238" size="5" level="25" icon="page" />
+	<data id="18" group="5" type="5" value="239" size="5" level="25" icon="page" />
+	<data id="19" group="5" type="5" value="240" size="5" level="25" icon="page" />
+	<data id="20" group="6" type="5" value="1001" size="5" level="25" icon="42" />
+	<data id="21" group="6" type="5" value="1002" size="5" level="25" icon="38" />
+	<data id="22" group="6" type="5" value="1003" size="5" level="25" icon="40" />
+	<data id="23" group="6" type="5" value="1008" size="5" level="25" icon="50" />
+	<data id="24" group="6" type="5" value="2001" size="5" level="25" icon="44" />
+	<data id="25" group="6" type="5" value="2002" size="5" level="25" icon="46" />
+	<data id="26" group="6" type="5" value="2003" size="5" level="25" icon="48" />
+	<data id="27" group="7" type="5" value="1004" size="1" level="25" icon="43" />
+	<data id="28" group="7" type="5" value="1005" size="1" level="25" icon="39" />
+	<data id="29" group="7" type="5" value="1006" size="1" level="25" icon="41" />
+	<data id="30" group="7" type="5" value="1007" size="1" level="25" icon="51" />
+	<data id="31" group="7" type="5" value="2004" size="1" level="25" icon="45" />
+	<data id="32" group="7" type="5" value="2005" size="1" level="25" icon="47" />
+	<data id="33" group="7" type="5" value="2006" size="1" level="25" icon="49" />
+	<data id="34" group="8" type="5" value="109" size="5" level="25" icon="23" />
+	<data id="35" group="8" type="5" value="113" size="5" level="100" icon="37" />
+	<data id="36" group="8" type="5" value="115" size="5" level="200" icon="60" />
+	<data id="37" group="8" type="5" value="109" size="10" level="25" icon="23" />
+	<data id="38" group="9" type="5" value="113" size="10" level="100" icon="37" />
+	<data id="39" group="9" type="5" value="115" size="10" level="200" icon="60" />
+</root>

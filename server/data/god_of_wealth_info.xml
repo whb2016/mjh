@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- id=编号 cost=下注元宝 low=奖励最低值 high=奖励最高值 -->
+<root>
+    <data id="1" cost="88" low="108" high="275"  />
+    <data id="2" cost="288" low="324" high="682"  />
+    <data id="3" cost="1088" low="1170" high="2750"  />
+    <data id="4" cost="2888" low="2970" high="5500"  />
+    <data id="5" cost="5888" low="6300" high="9900"  />
+    <data id="6" cost="9999" low="10800" high="19800"  />
+    <data id="7" cost="19999" low="20699" high="40699"  />
+    <data id="8" cost="39999" low="40499" high="74799"  />
+</root>

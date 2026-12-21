@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- id=称号ID name=称号名称 colour=称号色值 low_rank=最低排名 low_martial=最低武道值 radio=上线广播 direction=奖励说明 -->
+<root>
+    <data id="1" name="唯我独尊" colour="0" low_rank="1" low_martial="16250" radio="1" direction="转生丹*300,造化丹*300"  />
+    <data id="2" name="谁与争锋" colour="0" low_rank="3" low_martial="11250" radio="1" direction="转生丹*250,造化丹*225"  />
+    <data id="3" name="傲立江湖" colour="0" low_rank="10" low_martial="6750" radio="1" direction="转生丹*200,造化丹*150"  />
+    <data id="4" name="名震八方" colour="0" low_rank="20" low_martial="4500" radio="0" direction="转生丹*150,造化丹*100"  />
+    <data id="5" name="宗师" colour="0" low_rank="0" low_martial="2250" radio="0" direction=""  />
+    <data id="6" name="豪杰" colour="0" low_rank="0" low_martial="1125" radio="0" direction=""  />
+    <data id="7" name="少侠" colour="0" low_rank="0" low_martial="500" radio="0" direction=""  />
+    <data id="8" name="义士" colour="0" low_rank="0" low_martial="0" radio="0" direction=""  />
+</root>

@@ -1,0 +1,1697 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--id=编号 module=所属模块 resume=说明 comment=文字  -->
+<root>
+	<!--全局基本名词(10000 - 10099)-->
+	<data id="10001" comment="确认框" />
+	<data id="10002" comment="总" />
+	<data id="10003" comment="加成" />
+	<data id="10004" comment="年" />
+	<data id="10005" comment="月" />
+	<data id="10006" comment="日" />
+	<data id="10007" comment="时" />
+	<data id="10008" comment="分" />
+	<data id="10009" comment="秒" />
+	<data id="10010" comment="天" />
+	<data id="10011" comment="小时" />
+	<data id="10012" comment="帮会" />
+	<data id="10013" comment="说" />
+	<data id="10014" comment="默认值" />
+	<data id="10015" comment="倒计时" />
+	<data id="10016" comment="请稍后再试..." />
+	<data id="10017" comment="星" />
+	<data id="10018" comment="无" />
+	
+	<data id="10020" comment="转生丹" />
+	<data id="10021" comment="造化丹" />
+	
+	<data id="10050" comment="经验" />
+	<data id="10051" comment="元宝" />
+	<data id="10052" comment="银两" />
+	<data id="10053" comment="攻击力" />
+	<data id="10054" comment="防御力" />
+	<data id="10055" comment="行动力" />
+	<data id="10056" comment="体力值" />
+	<data id="10057" comment="装备" />
+	<data id="10058" comment="侠客" />
+	<data id="10059" comment="灵兽" />
+	<data id="10060" comment="上限" />
+	<data id="10061" comment="下限" />
+	<data id="10062" comment="成功" />
+	<data id="10063" comment="失败" />
+	<data id="10064" comment="星侠客" />
+	<data id="10065" comment="星装备" />
+	<data id="10066" comment="星武器" />
+	<data id="10067" comment="星防具" />
+	<data id="10068" comment="星灵兽" />
+	<data id="10069" comment="星秘籍" />
+	<data id="10070" comment="声望" />
+	
+	<data id="10071" comment="一" />
+	<data id="10072" comment="二" />
+	<data id="10073" comment="三" />
+	<data id="10074" comment="四" />
+	<data id="10075" comment="五" />
+	<data id="10076" comment="六" />
+	<data id="10077" comment="七" />
+	<data id="10078" comment="八" />
+	<data id="10079" comment="九" />
+	<data id="10080" comment="宝箱" />
+	<data id="10081" comment="竞技" />
+	<data id="10082" comment="武道" />
+	<data id="10083" comment="血战" />
+	<data id="10084" comment="#1#星义侠侠客" />
+	<data id="10085" comment="#1#星豪侠侠客" />
+	<data id="10086" comment="#1#星情侠侠客" />
+	<data id="10087" comment="#1#星群侠侠客" />
+	<data id="10088" comment="0" />
+	<data id="10089" comment="超五" />
+	<data id="10090" comment="十" />
+	
+	
+	
+	
+	<!--全局基本语句(10100 - 10199)-->
+	<data id="10100" module="推送" resume="推送" comment="大侠,您在最萌游戏《#1#》中的行动力满了,赶快回游戏闯荡江湖吧!" />
+	<data id="10101" module="推送" resume="推送" comment="大侠,您在最萌游戏《#1#》中的体力满了,赶快回游戏抢银子抢秘籍吧!" />
+    <data id="10102" module="月卡" resume="月卡" comment="您需要绑定账号后才能购买月卡, 点击确定继续" />
+	<data id="10103" module="系统" resume="系统" comment="登录中.." />
+	<data id="10104" module="系统" resume="系统" comment="确认" />
+    <data id="10105" module="系统" resume="系统" comment="验证帐号出错, 请重新登录" />
+    <data id="10106" module="系统" resume="系统" comment="充值功能暂不开放" />
+    <data id="10107" module="系统" resume="系统" comment="充值成功" />
+    <data id="10108" module="系统" resume="系统" comment="发现未完成的充值, 请稍等..." />
+    <data id="10109" module="系统" resume="系统" comment="正在充值中, 请稍等..." />
+    <data id="10110" module="系统" resume="系统" comment="已经获得了评价奖励" />
+    <data id="10111" module="系统" resume="系统" comment="给予我们评价,即可获得50000银两的奖励!!" />
+    <data id="10112" module="竞技场系统" resume="竞技场消除冷却时间" comment="(vip#1#永久免费)" />
+    <data id="10113" module="系统" resume="没有同意用户协议" comment="请同意用户协议后进入游戏" />
+    <data id="10114" module="月卡" resume="月卡" comment="月卡充值不享受首冲翻倍奖励,且会浪费首冲翻倍的机会。" />
+
+
+	
+	
+	<!--任务(11000 - 11999)-->
+	<data id="11002" module="任务界面" resume="奖励弹窗(抽中宝箱秘籍残卷)" comment="恭喜大侠,闯荡江湖又得奇遇,获得#1#!" />
+	<data id="11003" module="任务界面" resume="行动力不足弹窗" comment="大侠,行动力不够了,赶紧买颗行动丹补充行动力吧!" />
+	<data id="11004" module="任务界面" resume="地图界面顶端是说明" comment="点击【地图】图标,进入任务章节界面!" />
+	<data id="11005" module="任务界面" resume="章节界面顶端是说明" comment="任务分为5个难度,难度1到5怪物的难度相同,每条任务可以重复完成五次!" />
+	<data id="11006" module="任务界面" resume="战斗赢了弹出的弹框描述文字" comment="本次闯荡江湖遇到敌人,大获全胜,获得奖励:" />
+	<data id="11007" module="任务界面" resume="战斗失败弹出的弹框描述文字" comment="大侠,胜败乃兵家常事,增强实力后再来吧!(提示：强化侠客和装备可提升实力)" />
+	<data id="11008" module="任务界面" resume="章节完成" comment="大侠,闯荡江湖【#1#】完成" />
+	
+	<data id="11009" module="任务界面" resume="获得单倍经验单倍银两" comment="经验 +#1#-银两 +#2#" />
+	<data id="11010" module="任务界面" resume="获得单倍经验武器加成" comment="经验 +#1#-银两 +#2#+#3#(双倍)" />
+	<data id="11011" module="任务界面" resume="获得单倍经验灵兽加成" comment="经验 +#1#-银两 +#2#+#3#(灵兽加成)" />
+	<data id="11012" module="任务界面" resume="获得单倍经验双加成" comment="经验 +#1#-银两 +#2#+#3#(双倍加成)+#4#(灵兽加成)" />
+	
+	<data id="11013" module="任务界面" resume="获得双倍经验单倍银两" comment="经验 +#1#+#2#(双倍)-银两 +#3#" />
+	<data id="11014" module="任务界面" resume="获得双倍经验武器加成" comment="经验 +#1#+#2#(双倍)-银两 +#3#+#4#(双倍)" />
+	<data id="11015" module="任务界面" resume="获得双倍经验灵兽加成" comment="经验 +#1#+#2#(双倍)-银两 +#3#+#4#(灵兽加成)" />
+	<data id="11016" module="任务界面" resume="获得双倍经验双加成" comment="经验 +#1#+#2#(双倍)-银两 +#3#+#4#(双倍)+#5#(灵兽加成)" />
+	
+	<data id="11017" module="任务界面" resume="单倍+灵兽加成单倍银两" comment="经验 +#1#+#2#(灵兽加成)-银两 +#3#" />
+	<data id="11018" module="任务界面" resume="单倍+灵兽加成武器加成" comment="经验 +#1#+#2#(灵兽加成)-银两 +#3#+#4#(双倍)" />
+	<data id="11019" module="任务界面" resume="单倍+灵兽加成灵兽加成" comment="经验 +#1#+#2#(灵兽加成)-银两 +#3#+#4#(灵兽加成)" />
+	<data id="11020" module="任务界面" resume="单倍+灵兽加成双加成" comment="经验 +#1#+#2#(灵兽加成)-银两 +#3#+#4#(双倍)+#5#(灵兽加成)" />
+	
+	<data id="11021" module="任务界面" resume="双倍经验加灵兽加成单倍银两" comment="经验 +#1#+#2#(双倍)+#3#(灵兽加成)-银两 +#4#" />
+  	<data id="11022" module="任务界面" resume="双倍经验加灵兽加成武器加成" comment="经验 +#1#+#2#(双倍)+#3#(灵兽加成)-银两 +#4#+#5#(双倍)" />
+ 	<data id="11023" module="任务界面" resume="双倍经验加灵兽加成灵兽加成" comment="经验 +#1#+#2#(双倍)+#3#(灵兽加成)-银两 +#4#+#5#(灵兽加成)" />
+ 	<data id="11024" module="任务界面" resume="双倍经验加灵兽加成双加成" comment="经验 +#1#+#2#(双倍)+#3#(灵兽加成)-银两 +#4#+#5#(双倍)+#6#(灵兽加成)" />
+  
+ 	<data id="11025" module="战斗赢了的界面" resume="银两" comment=" #1#" />
+ 	<data id="11026" module="战斗赢了的界面" resume="银两" comment="#1#+#2#(双倍)" />
+ 	<data id="11027" module="战斗赢了的界面" resume="银两" comment="#1#+#2#(灵兽加成)" />
+ 	<data id="11028" module="战斗赢了的界面" resume="银两" 	 comment="#1#+#2#(双倍)+#3#(灵兽加成)" />
+  
+ 	<data id="11029" module="战斗赢了的界面" resume="经验" comment="#1#" />
+ 	<data id="11030" module="战斗赢了的界面" resume="经验" comment="#1#+#2#(双倍)" />
+ 	<data id="11031" module="战斗赢了的界面" resume="经验" comment="#1#+#2#(灵兽加成)" />
+ 	<data id="11032" module="战斗赢了的界面" resume="经验"   comment="#1#+#2#(双倍)+#3#(灵兽加成)" />
+  
+	<data id="11033" module="奖励的提示文字" resume="经验"   comment="(双倍)" />
+	<data id="11034" module="奖励的提示文字" resume="经验"   comment="(灵兽加成#1#)" />
+	<data id="11035" module="任务奖励文字" resume="进度"   comment="进度 +#1#%" />
+ 	<data id="11036" module="奖励的提示文字" resume="行动力"   comment="行动力 -#1#" />
+ 	<data id="11037" module="奖励的提示文字" resume="行动力"   comment="大侠,江湖已经闯荡完毕了!" />
+ 	
+ 	<data id="11038" module="创建角色时" resume="行动力"   comment="天选骚年" />
+ 	<data id="11039" module="创建角色时" resume="行动力"   comment="BOSS奖励：" />
+ 	<data id="11040" module="创建角色时" resume="行动力"   comment="侠客卡牌：" />
+ 	<data id="11041" module="创建角色时" resume="行动力"   comment="道具奖励：" />
+ 	<data id="11042" module="任务当前难度显示" resume="任务执行界面"   comment="当前难度：" />
+ 	<data id="11043" module="任务对话" resume="任务对话"   comment="红袖姑娘" />
+	
+	<data id="11044" module="任务对话" resume="任务对话"   comment="行动丹使用次数到达上限@(充值成为VIP可以增加每日使用上限)" />
+	<data id="11045" module="任务对话" resume="任务对话"   comment="今日可使用次数：" />
+
+	<data id="11046" module="战斗赢了的界面" resume=""   comment="一星" />
+	<data id="11047" module="战斗赢了的界面" resume=""   comment="二星" />
+	<data id="11048" module="战斗赢了的界面" resume=""   comment="三星" />
+	<data id="11049" module="战斗赢了的界面" resume=""   comment="四星" />
+	<data id="11050" module="战斗赢了的界面" resume=""   comment="五星" />
+	<data id="11051" module="战斗赢了的界面" resume=""   comment="超五星" />
+	
+	
+	<!--比武(12000 - 12999)-->
+	<data id="12001" module="比武系统" resume="比武结果预览界面1" comment="有较高概率获得装备!" />
+	<data id="12002" module="比武系统" resume="比武结果预览界面2" comment="有一定概率获得装备!" />
+	<data id="12004" module="比武系统" resume="比武奖励弹窗(战斗成功)" comment="你施展神功,将对手打得鬼哭狼嚎!@你幸运的获得了!" />
+	<data id="12005" module="比武系统" resume="比武胜利未获取物品" comment="你施展神功,将对手打得鬼哭狼嚎!" />
+	
+	
+	
+	<!--夺宝(13000 - 13999)-->
+	<data id="13004" module="夺宝系统" resume="夺宝结果预览界面1" comment="有较高概率获得#1#!&#x000A;提升【VIP】等级,可提高夺宝概率。" />
+	<data id="13005" module="夺宝系统" resume="夺宝结果预览界面2" comment="有一定概率获得#1#!&#x000A;提升【VIP】等级,可提高夺宝概率。" />
+	<data id="13006" module="夺宝系统" resume="夺宝结果预览界面3" comment="有较低概率获得#1#!&#x000A;提升【VIP】等级,可提高夺宝概率。" />
+	<data id="13007" module="夺宝/比武系统" resume="体力值不足弹窗" comment="大侠,体力值不够了,赶紧买颗体力丹补充体力吧!" />
+	<data id="13008" module="夺宝/竞技场/比武系统" resume="没打过奖励弹窗" comment="君子报仇十年不晚,请提升实力后再来报仇雪恨吧!" />
+	<data id="13009" module="夺宝系统" resume="夺宝体力值足够,打过了,没获取秘籍,弹出弹窗" comment="不走运,你虽然获胜了,但对方带着#1#逃跑了!" />
+	<data id="13010" module="夺宝系统" resume="夺宝体力值足够,打过了获取秘籍,奖励弹窗" comment="恭喜大侠大发神威,抢夺武林秘籍#1#成功!" />
+	<data id="13011" module="夺宝系统" resume="卡牌上限,无法合成" comment="你的卡牌数量已超过800张上限,将不再获得卡牌!" />
+	<data id="13303" module="夺宝系统" resume="夺宝的残卷显示弹窗" comment="当前残卷数量:#1#" />
+	
+	<data id="14001" module="商城系统" resume="确认购买弹窗(银两购买)" comment="你确定购买此道具吗？" />
+	<data id="14002" module="聊天/商城/比武/夺宝系统" resume="购买失败弹窗(银两购买)" comment="你没有足够的银两购买此道具!" />
+	<data id="14003" module="商城系统" resume="元宝不足" comment="你的元宝不足,请尽快充值!" />
+	
+	
+	
+	<!--好友(16000 - 16999)-->
+	<data id="16001" module="好友系统" resume="好友邀请弹窗" comment="虽然只是萍水相逢,但我对大侠一见如故,请加我为好友吧!" />
+	<data id="16002" module="好友系统" resume="好友交流弹窗" comment="想和#1#做些什么呢？" />
+	<data id="16003" module="好友系统" resume="好友留言弹窗" comment="请在这里写下想要对好友说的话,并留言!" />
+	<data id="16004" module="好友系统" resume="删除好友弹窗" comment="你确定要和#1#断交,从此变成江湖陌路人吗？" />
+	<data id="16005" module="好友系统" resume="删除好友弹窗" comment="当您等级≥#1#级,将开启一个侠客卡槽!" />
+	<data id="16006" module="好友系统" resume="删除好友弹窗" comment="当前好友：#1#" />
+	<data id="16007" module="好友系统" resume="删除好友弹窗" comment="再添加#1#个好友,且等级≥#2#级,将开启一个侠客卡槽!" />
+	<data id="16008" module="好友系统" resume="侠客卡槽满20" comment="您开启了20个侠客卡槽,已达上限!" />
+	
+	
+	<!--竞技场(17000 - 17999)-->
+ 	<data id="17001" module="竞技场系统" resume="竞技场胜利奖励弹窗" comment="大侠英明神武,竞技场大获全胜,一统江湖指日可待啊!" />
+	<data id="17002" module="竞技场系统" resume="竞技场胜利未获取物品" comment="大侠英明神武,竞技场大获全胜,一统江湖指日可待啊!" />
+	<data id="17003" module="竞技场系统" resume="领取竞技场奖励" comment="领取竞技场奖励成功!" />
+	<data id="17004" module="竞技场系统" resume="竞技场名次" comment="第#1#名" />
+	<data id="17005" module="竞技场系统" resume="竞技场消除冷却时间" comment="你确定花费#1#元宝消除竞技场冷却？" />
+	
+	<data id="17006" module="竞技场系统" resume="竞技场消除冷却时间" comment="竞技" />
+	<data id="17007" module="竞技场系统" resume="竞技场消除冷却时间" comment="抢排名,拿奖励。奖励包括五星侠客、武器、防具、转生丹、秘籍残片等。" />
+	
+	
+	
+	<!--消息(21000 - 21999)-->
+	<data id="21003" module="任务系统" resume="任务→闯荡江湖(按键抽中钱币)" comment="获得经验 #1#, 银两：#2#!" />
+	<data id="21006" module="任务系统" resume="任务→闯荡江湖(行动力不足弹窗)→使用(如有行动力小还丹)" comment="使用成功!@你恢复了50%行动力!" />
+	<data id="21007" module="任务系统" resume="任务→闯荡江湖(行动力不足弹窗)→使用(如有行动力大还丹)" comment="使用成功!@你恢复了100%行动力!" />
+	<data id="21013" module="任务系统" resume="任务→闯荡江湖(如任务等级已达到难度5的最后一个任务)" comment="大侠,你太强了!@这个没难度的地方已经不适合你了!" />
+	<data id="21014" module="任务系统" resume="完成度" comment="完成度：" />
+	<data id="21015" module="任务系统" resume="难度" comment="难度：" />
+	<data id="21016" module="任务系统" resume="任务→闯荡江湖(如果卡牌已经超过上限)" comment="你的卡牌数量已超过800张上限,将不再获得卡牌!" />
+	<data id="21017" module="任务系统" resume="在使用大行动丹的时候" comment="没有此道具,请购买!" />
+	<data id="21018" module="任务系统" resume="获得双倍经验" comment="获得经验 #1#, 银两：#2#(本次经验翻倍)!" />
+	<data id="21019" module="任务系统" resume="获得双倍钱币" comment="获得经验 #1#, 银两：#2#(本次银两翻倍)!" />
+	
+	
+	
+	<!--副本(22000 - 22999)-->
+	<data id="22002" module="副本系统" resume="地图顶端描述文字" comment="点击下面的副本图标,进入副本章节界面!" />
+	<data id="22003" module="副本系统" resume="章节顶端秒速文字" comment="点击【进入】,进入到挑战副本界面,挑战江湖中的武林高手!" />
+	<data id="22004" module="副本系统" resume="未达到开放等级的提示消息" comment="级开放!" />
+	<data id="22005" module="副本系统" resume="本章节已经完成的消息提示" comment="本章节副本已全部完成!@请退回到章节列表界面选择!" />
+	<data id="22006" module="副本系统" resume="显示次数" comment="次数：" />
+	<data id="22007" module="副本系统" resume="战斗失败" comment="大侠,胜败乃兵家常事,增强实力后再来吧!(提示：强化侠客和装备可提升实力)" />
+	<data id="22008" module="副本系统" resume="战斗获胜" comment="本次副本获得奖励：" />
+	<data id="22009" module="副本系统" resume="当日已经攻击过的怪物提示" comment="今天已经打过俺了,还来欺负人？明天再来吧。" />
+	<data id="22010" module="副本系统" resume="" comment="哼哼,想跟我打,先打败前面几个比我差的!" />
+	<data id="22011" module="副本系统" resume="" comment="提示" />
+	<data id="22012" module="副本系统" resume="" comment="大侠,还有未完成的副本,确定重置吗？" />
+	<data id="22013" module="副本系统" resume="" comment="大侠,确定要重置副本吗？" />
+	<data id="22014" module="副本系统" resume="" comment="重置副本成功!" />
+	<data id="22015" module="副本系统" resume="" comment="重置次数已用完,提升VIP等级获得额外重置次数" />
+	<data id="22016" module="副本系统" resume="" comment="元宝不足,请充值!" />
+	<data id="22017" module="副本系统" resume="" comment="(经验加成上限100%)" />
+	<data id="22018" module="副本系统" resume="" comment="(银两加成上限100%)" />
+	<data id="22019" module="副本系统" resume="" comment="(行动力加成上限50%)" />
+	<data id="22020" module="副本系统" resume="" comment="(体力加成上限50%)" />
+	<data id="22021" module="副本系统" resume="通关时" comment="大侠,你已经通关了哦!" />
+	<data id="22022" module="副本系统" resume="" comment="消费元宝：" />
+	
+	<data id="22031" module="副本系统" resume="" comment="你确认花#1#元宝消除冷却吗？" />
+	<data id="22032" module="副本系统" resume="" comment="恭喜大侠,你战胜了#1#,获取奖励：" />
+	<data id="22033" module="副本系统" resume="" comment="大侠,你确认关闭扫荡吗？" />
+	<data id="22034" module="副本系统" resume="" comment="正在扫荡中,此处会显示你的掉落信息,请耐心等待~" />
+	
+	<data id="22101" module="副本系统" resume="" comment="未知错误" />
+	<data id="22102" module="副本系统" resume="" comment="正常操作" />
+	<data id="22103" module="副本系统" resume="" comment="重置" />
+	<data id="22104" module="副本系统" resume="" comment="达到最大卡牌数" />
+	<data id="22105" module="副本系统" resume="" comment="达到最大道具堆叠数" />
+	<data id="22106" module="副本系统" resume="" comment="达到最后一个副本" />
+	<data id="22107" module="副本系统" resume="" comment="元宝不足" />
+	<data id="22108" module="副本系统" resume="" comment="当前正处于扫荡状态" />
+	<data id="22109" module="副本系统" resume="" comment="奖励汇总：" />
+	<data id="22110" module="副本系统" resume="" comment="当前处于扫荡状态,点击【消除冷却】可完成快速扫荡!" />
+	
+	<data id="22120" module="副本系统" resume="" comment="#1#星侠客*#2#" />
+	<data id="22121" module="副本系统" resume="" comment="#1#星装备*#2#" />
+	<data id="22122" module="副本系统" resume="" comment="精英副本200级开放哦!" />
+
+	
+	<data id="22123" module="副本系统" resume="" comment="达到VIP6,每日可重置二次普通副本!" />
+	<data id="22124" module="副本系统" resume="" comment="达到VIP8,每日可重置三次普通副本" />
+	<data id="22125" module="副本系统" resume="" comment="达到VIP9,每日可免费重置一次普通副本!" />
+	<data id="22126" module="副本系统" resume="" comment="尊贵的#1#用户,每日可免费重置一次普通副本!" />
+	<data id="22127" module="副本系统" resume="" comment="今天已经达到重置次数上限,提升vip等级可增加重置次数。" />
+	<data id="22128" module="副本系统" resume="" comment="今天还可以重置#1#次。" />
+	<data id="22129" module="副本系统" resume="" comment="成为VIP有更多福利哦!" />
+	<data id="22130" module="副本系统" resume="" comment="体力丹使用次数到达上限@(充值成为VIP可以增加每日使用上限)" />
+	
+	<data id="22131" module="副本系统" resume="" comment="尊贵的#1#用户,每日可免费重置一次精英副本!" />
+	<data id="22132" module="副本系统" resume="" comment="达到VIP7,每日可重置二次精英副本!" />
+	<data id="22133" module="副本系统" resume="" comment="达到VIP10,每日可免费重置一次精英副本!" />
+	
+	<data id="22134" module="副本系统" resume="" comment="副本" />
+	<data id="22135" module="副本系统" resume="" comment="副本产出大量银两、经验值,有几率掉落五星侠客!" />
+	
+	<!--比武(23000 - 23999)-->
+	<data id="23001" module="比武系统" resume="比武→搜索(如无文字)" comment="请输入文字后再搜索!" />
+	<data id="23005" module="比武系统" resume="比武→比武→比武(体力值不足),弹出体力不足界面→购买→使用(有体力大还丹)" comment="体力大还丹使用成功!@你恢复了100%体力,可以继续比武和夺宝了!" />
+	<data id="23007" module="比武系统" resume="比武→比武→比武(如打同一个人已超过三次)" comment="他已经被你打的生活不能自理了,饶了他吧!" />
+	<data id="23008" module="比武系统" resume="大号打小号,等级段不匹配" comment="大侠,你的等级太高了,不要欺负小号啊!" />
+	<data id="23009" module="比武系统" resume="小号打大号,等级段不匹配" comment="你的目标过于强大,多升升级再来挑战他吧!" />
+	<data id="23010" module="比武系统" resume="2级保护器" comment="该玩家处于新手保护期!" />
+	
+	
+	
+  	<!--夺宝(24000 - 24999)-->
+	<data id="24005" module="夺宝系统" resume="夺宝→合成(如秘籍残卷不足)" comment="武林秘籍残卷不足,不能合成秘籍!" />
+	<data id="24006" module="夺宝系统" resume="夺宝→合成(如秘籍残卷足够)" comment="武林秘籍正在合成中,请1个小时后前来领取!" />
+	<data id="24007" module="夺宝系统" resume="中途被抢" comment="你的秘籍残卷在合成冷却时间中被抢了,@无法合成秘籍!" />
+	<data id="24008" module="夺宝系统" resume="" comment="夺宝抢残卷" />
+	<data id="24009" module="夺宝系统" resume="" comment="合成完成" />
+	<data id="24010" module="夺宝系统" resume="" comment="合成中：" />
+	<data id="24011" module="夺宝系统" resume="" comment="夺宝数据..." />
+	<data id="24012" module="夺宝系统" resume="" comment="武林秘籍#1#开始合成@60分钟后可领取#2#成品" />
+	<data id="24013" module="夺宝系统" resume="" comment="夺宝" />
+	<data id="24014" module="夺宝系统" resume="" comment="夺宝能抢得绝世武功秘籍,灭人士气,扬我威风!" />
+	
+	
+	
+	<!--强化(25000 - 25999)-->
+	<data id="25001" module="强化系统" resume="阵容→侠客头像→去强化,选择强化卡牌→强化(如不选择任何卡牌)" comment="点击【更换】按钮,选择你要强化的卡牌" />
+	<data id="25002" module="强化系统" resume="阵容→侠客头像→去强化,选择强化卡牌→强化(选中卡牌但银两不足)" comment="银两不足,请去商城购买银票来兑换银两!" />
+	<data id="25003" module="强化系统" resume="侠客→侠客头像→去强化,选择强化卡牌→强化(强化已经到达满级)再点击强化" comment="已强化到满级了,不可再强化!" />
+	<data id="25004" module="强化系统" resume="强化侠客,材料卡牌栏中无材料,直接点击强化" comment="没有强化材料侠客卡牌,请去商城购买侠客卡牌!" />
+	<data id="25005" module="强化系统" resume="强化装备,材料卡牌栏中无材料,直接点击强化" comment="没有强化材料装备卡牌,请去商城购买装备卡牌!" />
+	<data id="25006" module="强化系统" resume="强化秘籍,材料卡牌栏无材料,直接点击强化" comment="没有强化材料秘籍卡牌,请通过夺宝系统获取!" />
+	<data id="25007" module="强化系统" resume="未选择材料卡牌的时候" comment="请选择材料卡牌!"/>
+	<data id="25008" module="强化系统" resume="选中了高星级卡牌" comment="此卡牌为高星级卡牌,确定作为材料强化？"/>
+	<data id="25009" module="强化系统" resume="选中了高星级卡牌弹框的标题" comment="提示"/>
+	<data id="25010" module="强化系统" resume="选择卡牌金钱不足了。" comment="银币不足,请到商城购买银票!"/>
+	<data id="25011" module="强化系统" resume="无一星二星卡牌" comment="无一星、二星卡牌"/>
+	
+	<data id="25012" module="强化系统" resume="无一星二星卡牌" comment="恭喜!强化#1#成功!"/>
+	<data id="25013" module="强化系统" resume="无一星二星卡牌" comment="还差一点就能升级了,继续努力哦!"/>
+	
+	<!--商城(26000 - 26999)-->
+	<data id="26001" module="商城系统" resume="商城→道具→购买→购买(元宝足够)" comment="购买道具#1#成功!" />
+	<data id="26002" module="商城系统" resume="商城→道具→使用" comment="#1#使用成功!" />
+	<data id="26003" module="商城系统" resume="商城→礼包→侠客强化材料包购买(如果已超过卡牌上限)" comment="拥有的卡牌数量超过上限,@请消耗一些在来购买吧!" />
+	<data id="26004" module="商城系统" resume="商城→礼包→银票包购买(如果已超过包裹上限)" comment="你已经拥有太多#1#了,@请消耗一些在来购买吧!" />
+	
+	<data id="26005" module="" resume="" comment="今日领奖次数已用完" />
+	<data id="26006" module="" resume="" comment="领取奖励时间未到" />
+	<data id="26007" module="" resume="" comment="领取奖励..." />
+	<data id="26008" module="" resume="" comment="获取登录时间..." />
+	<data id="26009" module="" resume="" comment="今日可领取：#1#次" />
+	<data id="26010" module="" resume="" comment="今日次数已用完" />
+	<data id="26011" module="" resume="" comment="可领取" />
+	<data id="26012" module="" resume="" comment="当前碎片数量：#1#/#2#" />
+	<data id="26013" module="" resume="" comment="大侠,#1#个#2#可兑换一张#3#卡牌。确定兑换吗？" />
+	<data id="26014" module="" resume="每日必买的固定奖励" comment="造化丹*5,混元丹*15,行动丹(大)*3,体力丹*2,银两*20000" />
+	<data id="26015" module="" resume="" comment="您的转盘积分不足。" />
+	<data id="26016" module="" resume="" comment="您的比武积分不足。" />
+	<data id="26017" module="" resume="" comment="您的英魂不足。" />
+	<data id="26019" module="" resume="新每日必买宝箱的奖励" comment="造化丹*5,混元丹*15,行动丹（大）*3,体力丹*2,20000银两" />	
+	
+	
+	<!--转生(27000 - 27999)-->
+  	<data id="27001" module="转生系统" resume="转生→点击转生(如转生卡牌位置为空)" comment="点击【更换】按钮,选择要转生的侠客卡牌!" />
+	<data id="27002" module="转生系统" resume="转生→点击更换(如没有转生侠客)" comment="没有可以转生的侠客卡牌!" />
+	<data id="27006" module="转生系统" resume="转生→点击转生(选中同名侠客卡牌,卡牌不足够)" comment="转生丹不足,请通过副本获得足够的转生丹!" />
+	<data id="27011" module="转生系统" resume="准备消费的时候" comment="确认消费" />
+	<data id="27012" module="转生系统" resume="准备消费侠客的时候的内容" comment="消耗#1#个侠客,将侠客#2#进行转生?" />
+	<data id="27013" module="转生系统" resume="准备消费转生丹的时候的内容" comment="消耗#1#个转生丹,将侠客#2#进行转生?" />
+	<data id="27014" module="转生系统" resume="以卡牌为转生材料的时候" comment="没有可转生的侠客!" />
+	<data id="27015" module="转生系统" resume="转生之后继续点击按钮" comment="卡牌等级不够!" />
+	<data id="27016" module="转生系统" resume="材料显示框里" comment="需要转生丹：" />
+	<data id="27017" module="转生系统" resume="材料显示框里" comment="需要卡牌：" />
+	<data id="27018" module="转生系统" resume="转生成功后,技能的显示" comment="无技能" />
+	<data id="27019" module="转生系统" resume="选择转生的方式" comment="三星侠客只能使用转生丹转生哦!" />
+	<data id="27020" module="转生系统" resume="" comment="转生失败!" />
+	
+	<data id="27021" module="合成系统" resume="" comment="三星装备只能使用合成石合成!" />
+	<data id="27022" module="合成系统" resume="" comment="点击【更换】按钮,选择要合成的装备卡牌!" />
+	<data id="27023" module="合成系统" resume="" comment="卡牌等级不够!" />
+	<data id="27024" module="合成系统" resume="" comment="没有足够的材料卡牌!" />
+	<data id="27025" module="合成系统" resume="" comment="没有足够的材料卡牌!" />
+	<data id="27026" module="合成系统" resume="" comment="合成石不足,血战副本可获得合成石!" />
+	<data id="27027" module="合成系统" resume="" comment="消耗#1#个装备,对#2#进行合成？" />
+	<data id="27028" module="合成系统" resume="" comment="消耗#1#个合成石,对#2#进行合成？" />
+	<data id="27029" module="合成系统" resume="" comment="已有合成石：" />
+	<data id="27030" module="合成系统" resume="" comment="已有转生丹：" />
+	<data id="27031" module="合成系统" resume="" comment="需要合成石：" />
+	
+	<data id="27032" module="转生系统" resume="" comment="需要转生丹:#1#" />
+	<data id="27033" module="转生系统" resume="" comment="大侠,您的转生晶石库存量不足了!" />
+	<data id="27034" module="转生系统" resume="" comment="没有选择转生侠客" />
+	<data id="27035" module="转生系统" resume="" comment="技能等级已达上限@(升星可提升技能上限)" />
+	<data id="27036" module="转生系统" resume="" comment="转生晶石*#1#" />
+	<data id="27037" module="转生系统" resume="" comment="侠客技能已经达到顶级" />
+	<data id="27038" module="转生系统" resume="" comment="拥有转生晶石数量:#1#" />
+	<data id="27039" module="转生系统" resume="" comment="随机#1#级技能" />
+	<data id="27040" module="转生系统" resume="" comment="随机#1#级技能或随机#2#级技能" />
+	<data id="27041" module="转生系统" resume="" comment="#1#或#2#" />
+	<data id="27042" module="转生系统" resume="" comment="本次转生必然随机1级技能" />
+	<data id="27043" module="转生系统" resume="准备消费侠客的时候的内容" comment="消耗#1#个侠客,#2#个转生晶石,将侠客#3#进行转生?" />
+	<data id="27044" module="转生系统" resume="准备消费转生丹的时候的内容" comment="消耗#1#个转生丹,#2#个转生晶石,将侠客#3#进行转生?" />
+	<data id="27045" module="转生系统" resume="准备消费转生丹的时候的内容" comment="只有技能等级大于等于5才能使用必然升级" />
+	<data id="27046" module="转生系统" resume="准备消费转生丹的时候的内容" comment="技能等级≥5才能使用" />
+	<data id="27047" module="转生系统" resume="准备消费转生丹的时候的内容" comment="技能等级已达当前上限" />
+	<data id="27048" module="转生系统" resume="准备消费转生丹的时候的内容" comment="本次转生必然随机类型" />
+	<data id="27049" module="转生系统" resume="准备消费转生丹的时候的内容" comment="本次转生必然技能升级" />
+	<data id="27050" module="转生系统" resume="" comment="#1#星侠客技能等级上限为#2#" />
+	<data id="27051" module="转生系统" resume="" comment="初始#1#星侠客技能等级上限为#2#" />
+	<data id="27052" module="转生系统" resume="" comment="错误!技能数据错误" />
+
+
+	<!--好友(28000 - 28999)-->
+	<data id="28001" module="好友系统" resume="好友→加好友→搜(如无文字)" comment="请输入文字后再搜索!" />
+	<data id="28002" module="好友系统" resume="好友→加好友→搜(如有文字,但没有该玩家)" comment="搜不到该玩家!" />
+  	<data id="28004" module="好友系统" resume="好友→留言" comment="留言不能为空!" />
+ 	<data id="28005" module="好友系统" resume="好友→留言" comment="留言太长了吧!" />
+ 	<data id="28006" module="好友系统" resume="好友→留言" comment="留言已经发送!" />
+ 	<data id="28007" module="好友系统" resume="好友→搜索->邀请加好友" comment="邀请已经发送!" />
+  	<data id="28008" module="好友系统" resume="消息->同意好友邀请" comment="处理成功!" />
+ 	<data id="28009" module="好友系统" resume="好友→搜索->邀请加好友" comment="已经是好友了,不能再邀请!" />
+	<data id="28010" module="好友系统" resume="好友→搜索->邀请加好友" comment="邀请好友的留言写得太长了" />
+	
+	
+	
+	<!--竞技场(29000 - 29999)-->
+	<data id="29001" module="竞技场系统" resume="竞技场→挑战(如冷却时间未到)" comment="冷却时间未到,无法进行挑战!" />
+	<data id="29002" module="竞技场系统" resume="声望商城" comment="花费声望: " />
+	<data id="29003" module="竞技场系统" resume="声望商城" comment="可兑换次数: " />
+	<data id="29004" module="竞技场系统" resume="声望商城" comment="今日可购买#1#次" />
+	<data id="29005" module="竞技场系统" resume="声望商城" comment="购买#1#成功" />
+	<data id="29100" module="竞技场系统" resume="战报" comment="你挑战#1#"/>
+	<data id="29101" module="竞技场系统" resume="战报" comment="#1#挑战你"/>
+	<data id="29102" module="竞技场系统" resume="战报" comment="名次不变"/>
+	<data id="29103" module="竞技场系统" resume="战报" comment="名次变为#1#名"/>
+	<data id="29104" module="竞技场系统" resume="战报" comment="#1#天前"/>
+	<data id="29105" module="竞技场系统" resume="战报" comment="#1#小时前"/>
+	<data id="29106" module="竞技场系统" resume="战报" comment="#1#分钟前"/>
+	<data id="29107" module="竞技场系统" resume="战报" comment="刚刚"/>
+	<data id="29108" module="竞技场系统" resume="战报" comment="是否消耗#1#元宝，挑战次数补充5次 @(今日第#2#次购买)"/>
+	<data id="29109" module="竞技场系统" resume="战报" comment="今日挑战次数已用完"/>
+	<data id="29110" module="竞技场系统" resume="购买挑战次数" comment="大侠，当前挑战次数已经满啦"/>
+	<data id="29111" module="竞技场系统" resume="购买挑战次数" comment="购买成功，挑战次数+5"/>
+	<data id="29112" module="竞技场系统" resume="声望商城" comment="#1#级可购买"/>
+	
+	
+	<!--聊天(30000 - 30999)-->
+	<data id="30001" module="聊天系统" resume="聊天→私聊(发送栏为空),点击发送" comment="请输入聊天内容!" />
+	<data id="30002" module="聊天系统" resume="聊天→私聊(发送栏不为空,但是没有选择玩家)" comment="请点击【搜玩家】按钮,选择要私聊的玩家!" />
+	<data id="30003" module="聊天系统" resume="聊天→私聊(字数超过50字),发送" comment="字数过多啦,无法进行发送!" />
+	<data id="30005" module="聊天系统" resume="聊天→私聊(字数不超过50,有人物姓名,也存在此人,但是此人没上线)" comment="对方没有上线,不能进行交流!" />
+	<data id="30008" module="聊天系统" resume="聊天→世界(未超过5秒发言冷却时间),发送" comment="冷却时间未到,请稍后再进行聊天!" />
+	<data id="30009" module="聊天系统" resume="私聊弹窗" comment="请输入玩家的名字!" />
+	<data id="30010" module="聊天系统" resume="点击玩家名字私聊" comment="点击玩家的名字私聊!" />
+	<data id="30011" module="聊天系统" resume="对***说：" comment="对#1#说：" />
+	<data id="30012" module="聊天系统" resume="显示当前的喇叭树目" comment="你当前的喇叭数为" />
+	<data id="30013" module="聊天系统" resume="显示频道" comment="世界" />
+	<data id="30014" module="聊天系统" resume="显示频道" comment="私聊" />
+	<data id="30015" module="聊天系统" resume="说话的人" comment="我说：" />
+	<data id="30016" module="聊天系统" resume="说话的人" comment="我对" />
+	<data id="30017" module="聊天系统" resume="说话的人" comment="说：" />
+	<data id="30018" module="聊天系统" resume="说话的人" comment="对我说：" />
+	<data id="30019" module="聊天系统" resume="搜索私聊玩家" comment="玩家的名字太长" />
+	<data id="30020" module="聊天系统" resume="" comment="加为好友" />
+	<data id="30021" module="聊天系统" resume="" comment="帮会聊天中..." />
+	<data id="30022" module="聊天系统" resume="" comment="VIP1聊天永久免费!" />
+	<data id="30023" module="聊天系统" resume="" comment="你当前为#1#用户,聊天永久免费。" />
+	
+	
+	
+	<!--卡牌(31000 - 31999)-->
+	<data id="31001" module="卡牌界面" resume="" comment="侠客已满级" />
+	<data id="31002" module="卡牌界面" resume="" comment="装备已满级" />
+	<data id="31003" module="卡牌界面" resume="" comment="级" />
+	<data id="31004" module="包裹界面" resume="" comment="大侠,此卡牌等级大于10级,是否兑换成碎片？" />
+	<data id="31005" module="包裹界面" resume="" comment="大侠,您确认将此卡牌兑换成碎片吗？" />
+	<data id="31006" module="包裹界面" resume="" comment="正在兑换碎片..." />
+	<data id="31007" module="包裹界面" resume="" comment="成功兑换#1#(已有#2#个)@集满#3#个即可在【商城-道具】中获取卡牌!" />
+	
+	
+	
+	<!--活动(32000 - 32999)-->
+	<data id="32001" module="活动" resume="对酒" comment="你恢复了所有行动力体力" />
+	<data id="32003" module="活动" resume="对酒" comment="你已经参加了这次对酒,下次再来吧" />
+	<data id="32004" module="活动" resume="对酒" comment="距离下次对酒还有#1#" />	
+	<data id="32005" module="活动" resume="登录" comment="登录第#1#天" />
+	<data id="32006" module="活动" resume="对酒" comment="你的行动力体力充沛,不需要对酒" />
+	<data id="32007" module="活动" resume="对酒" comment="第一次@(#1#点-#2#点)@时间没到哦" />
+	<data id="32008" module="活动" resume="对酒" comment="第二次@(#1#点-#2#点)@时间没到哦" />
+	<data id="32009" module="活动" resume="对酒" comment="时间到了@点击下方按钮@开始对酒" />
+	<data id="32010" module="活动" resume="财神" comment="恭喜你以小博大成功,获得#1#元宝!" />
+	<data id="32011" module="活动" resume="参拜" comment="参拜成功!" />
+	<data id="32012" module="活动" resume="参拜" comment="参拜成功，获得#1#元宝!" />
+	<data id="32013" module="活动" resume="参拜" comment="今日已参拜完毕,明天再来吧。" />
+	<data id="32014" module="活动" resume="参拜" comment="当前在冷却中, 请一会再来吧。" />
+	
+	<data id="32015" module="活动" comment="获取活动详细信息..." />
+	<data id="32016" module="活动" comment="找不到此大活动的id：#1#" />
+	
+	<data id="32017" module="活动" comment="首充礼包" />
+	<data id="32018" module="活动" comment="100天奖励" />
+	<data id="32019" module="活动" comment="升级礼包" />
+	<data id="32020" module="活动" comment="对酒" />
+	<data id="32021" module="活动" comment="财神来了" />
+	<data id="32022" module="活动" comment="参拜神仙" />
+	
+	<data id="32023" module="活动" comment="该活动已过期" />
+	<data id="32024" module="活动" comment="大侠,你还没有达到领取条件!" />
+	<data id="32025" module="活动" comment="确认要兑换该物品吗？" />
+	<data id="32026" module="活动" comment="领取奖励..." />
+	<data id="32027" module="活动" comment="获取活动列表..." />
+	<data id="32028" module="活动" comment="#1#元月卡的每日返利领取成功!" />
+	
+	<data id="32050" module="活动" comment="月卡" />
+	<data id="32051" module="活动" comment="购买月卡后,可获得月卡金额*10倍的奖励(返还元宝分30天领取)。&#x000A;月卡充值不享受首冲翻倍奖励,且会浪费首冲翻倍的机会。" />
+	<data id="32052" module="活动" comment="提示：一次只能购买一张月卡,每天24点刷新领取" />
+	
+	<data id="32060" module="活动" comment="邀请" />
+	
+	<data id="32061" module="活动" comment="魔神" />
+	<data id="32062" module="活动" comment="收集" />
+	
+	<data id="32081" module="活动" comment="剩余：#1#天" />
+
+	<data id="32091" module="活动" comment="第1天可领取80元宝&#x000A;&#x000A;连续2天可领取100元宝&#x000A;&#x000A;连续2天以上可领取120元宝" />
+	<data id="32092" module="活动" comment="今日可领取:" />
+	<data id="32093" module="活动" comment="明日可领取:" />
+	
+	<data id="32100" module="活动" comment="请求收集活动数据..." />
+	
+	
+	<!--阵容(33000 - 33999)-->
+	<data id="33001" module="阵容界面" resume="点击装备弹出来的弹框,点击强化按钮弹出的消息" comment="装备已满级!" />
+	<data id="33002" module="阵容界面" resume="等级跟好友数触发卡槽" comment="开启侠客卡槽,需要条件(二选一)：@1. 等级达到#1#级；@2. 达到#2#级,且好友数量达到#3#个。" />
+	<data id="33003" module="阵容界面" resume="等级触发卡槽" comment="开启此侠客卡槽,需要等级达到#1#级；@注：好友附加槽位已开满。" />
+	<data id="33004" module="阵容界面" resume="好友数触发卡槽" comment="开启此侠客卡槽,达到#1#级,且好友数量达到#2#个；@注：等级附加槽位已开满。" />
+	<data id="33005" module="阵容界面" resume="" comment="当前未上阵的列表中,有侠客" />
+	<data id="33006" module="阵容界面" resume="" comment="同" />
+	
+	<data id="33007" module="阵容界面" resume="" comment="当前未上阵的列表中,有装备" />
+	<data id="33008" module="阵容界面" resume="" comment="装备武器" />
+	<data id="33009" module="阵容界面" resume="" comment="装备防具" />
+	<data id="33010" module="阵容界面" resume="" comment="携带灵兽" />
+	<data id="33011" module="阵容界面" resume="" comment="携带秘籍" />
+	<data id="33012" module="阵容界面" resume="" comment="可与当前侠客达成组合!" />
+	<data id="33013" module="阵容界面" resume="" comment="一同上阵," />
+	<data id="33014" module="阵容界面" resume="" comment="攻击 +" />
+	<data id="33015" module="阵容界面" resume="" comment="防御 +" />
+	<data id="33016" module="阵容界面" resume="" comment="攻防 +" />
+	
+	<data id="33020" module="阵容界面" resume="" comment="正在加载..." />
+	
+	
+	
+	<!--商城(34000 - 34999)-->
+	<data id="34001" module="" resume="" comment="此道具达到20级即可购买,加油升级吧!" />
+	
+	
+	
+	<!--帮会(40000 - 40999)-->
+	<data id="40001" module="别人攻击,帮会战防守胜利" resume="帮会战" comment="帮会【#1#】偷袭我方帮会失败,落荒而逃" />
+	<data id="40002" module="别人攻击,帮会战防守失败" resume="帮会战" comment="帮会【#1#】对我方发起帮会战,并成功抢夺我方#2#帮会贡献!" />
+	<data id="40003" module="我方攻击,帮会战胜利" resume="帮会战" comment="我方向帮会【#1#】发起挑战,凯旋而归,获取#2#帮会贡献" />
+	<data id="40004" module="我方攻击,帮会战失败" resume="帮会战" comment="我方向帮会【#1#】发起挑战,失败而回,只获取#2#帮会贡献" />
+	<data id="40005" module="新人入帮" resume="新人入帮" comment="新人#1#成功加入帮会!" />
+	<data id="40006" module="成员退会" resume="成员退会" comment="#1#退出帮会!" />
+	<data id="40007" module="官职调整" resume="官职调整" comment="#1#将#2#的官职由#3#调整至#4#" />
+	<data id="40008" module="被踢出帮会" resume="成员退会" comment="成员#1#被#2#请出帮会!" />
+	<data id="40009" module="帮会升级" resume="帮会升级" comment="帮会成功升至#1#级" />
+	<data id="40010" module="刷新建设任务" resume="刷新建设任务" comment="#1#花费重金刷新了建设任务,真是帮会的中流砥柱!" />
+	<data id="40011" module="资源分配" resume="资源分配" comment="#1#给帮主奖励#2#点个人贡献,给副帮主奖励#3#点个人贡献,给护法奖励#4#点个人贡献,给长老奖励#5#点个人贡献,给帮众奖励#6#点个人贡献!" />
+	<data id="40012" module="帮主易位" resume="帮主易位" comment="#1#将帮主位置转让给#2#。" />
+	<data id="40013" module="建立帮会" resume="创建帮会" comment="#1#成功创建了帮会#2#。" />
+	<data id="40014" module="帮会战" resume="帮会战中的消息提示" comment="#1#成功攻占帮会【#2#】的据点【#3#】,帮战胜利在望!" />
+	<data id="40015" module="帮会战" resume="被攻击方,帮会战中的消息提示" comment="我帮据点【#1#】被【#2#】帮的#3#【#4#】攻陷,形势危急!" />
+	<data id="40016" module="建立帮会" resume="创建帮会" comment="你确认花费#1#元宝,创建帮会吗？" />
+	<data id="40017" module="建立帮会" resume="创建帮会" comment="你确认花费#1#银两,创建帮会吗？" />	<data id="40018" module="冷却倒计时" resume="" comment="帮战时间冷却中..." />
+	<data id="40018" module="帮战发起攻打自己帮会" resume="" comment="不能攻打本帮会!" />
+	<data id="40019" module="帮战发起时" resume="" comment="我帮【#1#】向【#2#】发起了帮战,战斗正在进行中……" />
+	<data id="40020" module="帮会改名" resume="帮会改名" comment="#1#把帮会名字#2#改成了#3#!" />
+	<data id="40021" module="帮会改名" resume="帮会改名" comment="只有帮主和副帮主有权限!" />
+	
+	
+	
+	<!--帮会零散文字(41000 - 41999)-->
+	<data id="41001" module="加载" resume="加载帮会成员的提示" comment="正在加载帮会成员信息..." />
+	<data id="41002" module="发帮贡" resume="加载帮会成员的提示" comment="当前可发放帮贡!" />
+	<data id="41003" module="刷新帮会任务" resume="" comment="刷新成功!" />
+	<data id="41004" module="刷新帮会任务" resume="" comment="刷新失败!" />
+	<data id="41005" module="帮会任务章节提示" resume="" comment="需帮会等级：" />
+	<data id="41006" module="帮会任务" resume="" comment="帮会达到#1#级开放!努力提高帮会等级哦!" />
+	<data id="41007" module="帮会任务" resume="提示" comment="本章节已完成!" />
+	<data id="41008" module="帮会任务" resume="" comment="大侠,您先闯前面的任务吧!" />
+	<data id="41009" module="帮会信息" resume="" comment="获取帮会信息..." />
+	<data id="41010" module="创建帮会" resume="" comment="请输入帮会名称" />
+	<data id="41011" module="创建帮会" resume="" comment="帮会名不能超过6个字" />
+	<data id="41012" module="创建帮会" resume="" comment="帮会名含有非法字符" />
+	<data id="41013" module="创建帮会" resume="" comment="帮会名含有敏感词, 请修改后重试" />
+	<data id="41014" module="创建帮会" resume="" comment="创建帮会中..." />
+	<data id="41015" module="帮会" resume="" comment="创建帮会冷却中..." />
+	<data id="41016" module="帮会" resume="" comment="加入帮会冷却中......" />
+	<data id="41017" module="帮会" resume="" comment="大侠,恭喜你创建#1#帮会成功,赶紧去招聘帮众吧!" />
+	<data id="41018" module="帮会" resume="" comment="大侠,元宝不足,是否去充值!" />
+	<data id="41019" module="帮会" resume="" comment="大侠,您的银两不足,您可以通过商城获得足够的银两哦!" />
+	<data id="41020" module="帮会" resume="" comment="级帮会" />
+	<data id="41021" module="帮会" resume="" comment="申请加入帮会..." />
+	<data id="41022" module="帮会" resume="" comment="你已经向#1#帮会发出申请,@请耐心等待结果!" />
+	<data id="41023" module="帮会" resume="" comment="获取帮会列表..." />
+	<data id="41024" module="帮会" resume="" comment="正在搜索帮会..." />
+	<data id="41025" module="帮会" resume="" comment="刷新帮会" />
+	<data id="41026" module="帮会" resume="" comment="你输入的内容太多。" />
+	<data id="41027" module="帮会" resume="" comment="大侠,请发表入帮宣言!" />
+	<data id="41031" module="帮会" resume="" comment="更多事件" />
+	<data id="41032" module="帮会" resume="" comment="获取更多帮会事件" />
+	<data id="41033" module="帮会" resume="" comment="获取帮派公告..." />
+	<data id="41034" module="帮会" resume="" comment="无" />
+	<data id="41035" module="帮会" resume="" comment="点击输入帮会公告" />
+	<data id="41036" module="帮会" resume="" comment="帮主尚未设置公告" />
+	<data id="41037" module="帮会" resume="" comment="设置帮派公告..." />
+	<data id="41038" module="帮会" resume="" comment="帮派公告设置成功" />
+	<data id="41039" module="帮会" resume="" comment="帮派公告不能超过50个字。" />
+	<data id="41040" module="帮会" resume="" comment="查看更多" />
+	<data id="41041" module="帮会" resume="" comment="踢出帮会成员..." />
+	<data id="41042" module="帮会" resume="" comment="确认框" />
+	<data id="41043" module="帮会" resume="" comment="确认将#1#踢出帮会吗？" />
+	<data id="41044" module="帮会" resume="" comment="解散" />
+	<data id="41045" module="帮会" resume="" comment="解散帮会..." />
+	<data id="41046" module="帮会" resume="" comment="请输入“解散”!" />
+	<data id="41047" module="帮会" resume="" comment="输入“解散”文字" />
+	<data id="41048" module="帮会" resume="" comment="帮贡不够,无法升级" />
+	<data id="41049" module="帮会" resume="" comment="升级帮会..." />
+	<data id="41050" module="帮会" resume="" comment="现有贡献" />
+	<data id="41051" module="帮会" resume="" comment="发放帮贡..." />
+	<data id="41052" module="帮会" resume="" comment="发放帮贡处在冷却中!" />
+	<data id="41053" module="帮会" resume="" comment="请分配个人贡献!" />
+	<data id="41054" module="帮会" resume="" comment="发放帮贡成功!" />
+	<data id="41055" module="帮会" resume="" comment="请任命帮主后再分配个人贡献!" />
+	<data id="41056" module="帮会" resume="" comment="帮主分配的贡献值太大" />
+	<data id="41057" module="帮会" resume="" comment="请任命副帮主后再分配个人贡献!" />
+	<data id="41058" module="帮会" resume="" comment="副帮主分配的贡献值太大" />
+	<data id="41059" module="帮会" resume="" comment="请任命护法后再分配个人贡献!" />
+	<data id="41060" module="帮会" resume="" comment="护法分配的贡献值太大" />
+	<data id="41061" module="帮会" resume="" comment="请任命长老后再分配个人贡献!" />
+	<data id="41062" module="帮会" resume="" comment="长老分配的贡献值太大" />
+	<data id="41063" module="帮会" resume="" comment="请任命帮众后再分配个人贡献!" />
+	<data id="41064" module="帮会" resume="" comment="帮众分配的贡献值太大" />
+	<data id="41065" module="帮会" resume="" comment="输入的帮会贡献超出了可分配的总贡献" />
+	<data id="41066" module="帮会" resume="" comment="共#1#人 = " />
+	<data id="41067" module="帮会" resume="" comment="获取刷新消耗的元宝..." />
+	<data id="41068" module="帮会" resume="" comment="正在刷新帮会建设..." />
+	<data id="41069" module="帮会" resume="" comment="帮会建设刷新成功。" />
+	<data id="41070" module="帮会" resume="" comment="元宝不足,无法刷新建设。" />
+	<data id="41071" module="帮会" resume="" comment="任命成员..." />
+	<data id="41072" module="帮会" resume="" comment="卸任职位..." />
+	<data id="41073" module="帮会" resume="" comment="正在帮战中..." />
+	<data id="41074" module="帮会" resume="" comment="你确认转让帮主吗？" />
+	<data id="41075" module="帮会" resume="" comment="确认免去#1#的职务吗？" />
+	<data id="41076" module="帮会" resume="" comment="转让帮主..." />
+	<data id="41077" module="帮会" resume="" comment="帮会已经达到满级,无法升级" />
+	<data id="41078" module="帮会" resume="" comment="距下次帮贡发放还有" />
+	<data id="41079" module="帮会" resume="" comment="帮主不能直接退出帮会" />
+	<data id="41080" module="帮会" resume="" comment="真的要退出帮会吗？" />
+	
+	<data id="41081" module="帮会" resume="" comment="您是帮主,有以下权限：" />
+	<data id="41082" module="帮会" resume="" comment="您是副帮主,有以下权限：" />
+	<data id="41083" module="帮会" resume="" comment="您是护法,有以下权限：" />
+	<data id="41084" module="帮会" resume="" comment="您是长老,有以下权限：" />
+	<data id="41085" module="帮会" resume="" comment="您是普通帮众,有以下权限：" />
+	
+	<data id="41086" module="帮会" resume="" comment="发起帮会挑战..." />
+	<data id="41087" module="帮会" resume="" comment="大侠,虽然我们帮会全力奋战,但是寡不敌众,我们获得#1#点帮会贡献!" />
+	<data id="41088" module="帮会" resume="" comment="大侠,我们帮会大获全胜,对方丢盔弃甲,狼狈逃窜!" />
+	<data id="41089" module="帮会" resume="" comment="获取帮会据点信息..." />
+	<data id="41090" module="帮会" resume="" comment="正在攻击【#1#】(#2#/5)" />
+	<data id="41091" module="帮会" resume="" comment="该据点已被占领" />
+	<data id="41092" module="帮会" resume="" comment="获取发起帮战所需条件..." />
+	
+	<data id="41093" module="帮会" resume="" comment="您的元宝不足,无法发起帮战。" />
+	<data id="41094" module="帮会" resume="" comment="您的银两不足,无法发起帮战。" />
+	<data id="41095" module="帮会" resume="" comment="很遗憾,我们没有攻占据点【#1#】" />
+	<data id="41096" module="帮会" resume="" comment="正在获取战斗信息..." />
+	<data id="41097" module="帮会" resume="" comment="大侠威武,轻松攻占对方据点【#1#】,并获取奖励：" />
+	<data id="41098" module="帮会" resume="" comment="获取本帮据点信息..." />
+	<data id="41100" module="帮会" resume="" comment="正在加载公会升级界面..." />
+	<data id="41101" module="帮会" resume="" comment="大侠,帮会已经成功升级到#1#级" />
+	
+	<data id="41103" module="建设" resume="" comment="最后一个任务!" />
+	<data id="41104" module="建设" resume="" comment="帮会达到#1#级开放!" />
+	<data id="41105" module="建设" resume="" comment="此任务已经超过了你的行动力上限,加油升级吧!" />
+	<data id="41106" module="建设" resume="" comment="大侠,帮会任务已经全部完成!" />
+	<data id="41107" module="建设" resume="" comment="(双倍)" />
+	<data id="41108" module="建设" resume="" comment="帮贡+" />
+	<data id="41109" module="建设" resume="" comment="威名+" />
+	<data id="41110" module="建设" resume="" comment="个人贡献+" />
+	<data id="41111" module="建设" resume="" comment="银两+" />
+	<data id="41112" module="建设" resume="" comment="(灵兽加成)" />
+	<data id="41113" module="建设" resume="" comment="副帮主" />
+	<data id="41114" module="建设" resume="" comment="帮主" />
+	<data id="41115" module="建设" resume="" comment="帮众" />
+	<data id="41116" module="建设" resume="" comment="长老" />
+	<data id="41117" module="建设" resume="" comment="护法" />
+	<data id="41118" module="建设" resume="" comment="您的帮会正在进攻其他帮会,无法操作!" />
+	<data id="41119" module="建设" resume="" comment="您的帮会正被其他帮会攻击,无法操作!" />
+	<data id="41120" module="建设" resume="" comment="本章节任务已经完成!" />
+	
+	<data id="41121" module="帮会" resume="改名" comment="大侠,您确定将帮会#1#改名为#2#？" />
+	<data id="41122" module="帮会" resume="改名" comment="正在通信......." />
+	<data id="41123" module="帮会" resume="改名" comment="恭喜大侠,改名成功!" />
+	
+	
+	
+	<!--台湾版本,项目里剩下的汉字提取出来(43000 - 43999)-->
+	<data id="43002" module="" resume="" comment="正在转生" />
+	<data id="43003" module="" resume="" comment="微软雅黑" />
+	<data id="43004" module="" resume="" comment="删除好友成功" />
+	<data id="43005" module="" resume="" comment="刷新数据失败..." />
+	<data id="43006" module="" resume="" comment="刷新客户端数据..." />
+	<data id="43007" module="" resume="" comment="已经向帮会#1#发起帮会战,是否立马前往？" />
+	<data id="43008" module="" resume="" comment="刷新了帮会建设,你可以点击刷新建设任务按钮,即可重置建设任务!" />
+	<data id="43009" module="" resume="" comment="获得了" />
+	<data id="43010" module="" resume="" comment="购买" />
+	<data id="43011" module="" resume="" comment="成功" />
+	<data id="43012" module="" resume="" comment="发放威名的通信数组长度不为5：" />
+	<data id="43013" module="" resume="" comment="正在连接游戏服务器..." />
+	<data id="43014" module="" resume="" comment="无描述" />
+	<data id="43015" module="" resume="" comment="攻击增加" />
+	<data id="43016" module="" resume="" comment="防御增加" />
+	<data id="43017" module="" resume="" comment="行动力恢复加成" />
+	<data id="43018" module="" resume="" comment="体力值恢复加成" />
+	<data id="43019" module="" resume="" comment="银两获得加成" />
+	<data id="43020" module="" resume="" comment="经验获得加成" />
+	<data id="43021" module="" resume="" comment="攻击下限加成" />
+	<data id="43022" module="" resume="" comment="攻击上限加成" />
+	<data id="43023" module="" resume="" comment="防御下限加成" />
+	<data id="43024" module="" resume="" comment="防御上限加成" />
+	<data id="43025" module="" resume="" comment="打出最大防概率" />
+	<data id="43026" module="" resume="" comment="打出最大攻概率" />
+	<data id="43027" module="" resume="" comment="攻击" />
+	<data id="43028" module="" resume="" comment="防御" />
+	
+	<data id="43029" module="" resume="" comment="行动力恢复" />
+	<data id="43030" module="" resume="" comment="体力值恢复" />
+	<data id="43031" module="" resume="" comment="银两获得" />
+	<data id="43032" module="" resume="" comment="经验获得" />
+	<data id="43033" module="" resume="" comment="最小攻击" />
+	<data id="43034" module="" resume="" comment="最大攻击" />
+	<data id="43035" module="" resume="" comment="最小防御" />
+	<data id="43036" module="" resume="" comment="最大防御" />
+	
+	<data id="43037" module="" resume="" comment="总舵" />
+	<data id="43038" module="" resume="" comment="西门" />
+	<data id="43039" module="" resume="" comment="北门" />
+	<data id="43040" module="" resume="" comment="南门" />
+	<data id="43041" module="" resume="" comment="东门" />
+	<data id="43042" module="" resume="" comment="加载中..." />
+	
+	<data id="43043" module="" resume="" comment="第#1#名" />
+	<data id="43044" module="" resume="" comment="等级：" />
+	<data id="43045" module="" resume="" comment="冷却时间未到" />
+	
+	<data id="43046" module="" resume="" comment="请求竞技场列表..." />
+	<data id="43047" module="" resume="" comment="【#1#级】" />
+	<data id="43048" module="" resume="" comment="没有可领取的宝箱" />
+	<data id="43049" module="" resume="" comment="每两天按照竞技场排名获取" />
+	
+	<data id="43050" module="" resume="" comment="战胜奖励银两:" />
+	<data id="43051" module="" resume="" comment="(灵兽+#1#)" />
+	<data id="43052" module="" resume="" comment="夺宝概率:" />
+	<data id="43053" module="" resume="" comment="较低" />
+	<data id="43054" module="" resume="" comment="一般" />
+	<data id="43055" module="" resume="" comment="较高" />
+	
+	<data id="43056" module="" resume="" comment="侠客主要由闯荡江湖中获取" />
+	<data id="43057" module="" resume="" comment="装备可从比武中获取" />
+	<data id="43058" module="" resume="" comment="秘籍可从夺宝中获取" />
+	<data id="43059" module="" resume="" comment="侠客材料卡牌不足,可直接到商城购买二星礼包" />
+	<data id="43060" module="" resume="" comment="装备材料卡牌不足,可直接到商城购买二星礼包" />
+	<data id="43061" module="" resume="" comment="通过商城直接购买高星级侠客" />
+	<data id="43062" module="" resume="" comment="通过商城直接购买高星级武器" />
+	<data id="43063" module="" resume="" comment="通过商城直接购买高星级防具" />
+	<data id="43064" module="" resume="" comment="通过商城直接购买高星级灵兽" />
+	
+	<data id="43065" module="" resume="" comment="免战牌" />
+	<data id="43066" module="" resume="" comment="大侠,你当前没有免战牌!" />
+	<data id="43067" module="" resume="" comment="大侠,你已经处于免战中,重新使用免战牌,会重置免战时间。" />
+	<data id="43068" module="" resume="" comment="免战时间还剩余：" />
+	<data id="43069" module="" resume="" comment="较高" />
+	<data id="43070" module="" resume="" comment="正在初始化" />
+	<data id="43071" module="" resume="" comment="正在检查更新" />
+	<data id="43072" module="" resume="" comment="出错" />
+	<data id="43073" module="" resume="" comment="更新出错,请检查你的网络之后,点击确定重试" />
+	<data id="43074" module="" resume="" comment="更新出错, 请重启程序" />
+	<data id="43075" module="" resume="" comment="登录" />
+	<data id="43076" module="" resume="" comment="切换帐号" />
+	<data id="43077" module="" resume="" comment="账号登录/帐号注册" />
+	
+	<data id="43078" module="" resume="" comment="含有敏感词, 请修改后重试" />
+	<data id="43079" module="" resume="" comment="加载好友中..." />
+	<data id="43080" module="" resume="" comment="加载好友详细..." />
+	<data id="43081" module="" resume="" comment="加载好友推荐列表..." />
+	
+	<data id="43087" module="" resume="" comment="加载消息中..." />
+	<data id="43088" module="" resume="" comment="帮会成员已满,无法加入帮会" />
+	<data id="43089" module="" resume="" comment="删除帐号" />
+	<data id="43090" module="" resume="" comment="自动注册账号中..." />
+	<data id="43091" module="" resume="" comment="快速登录注册失败" />
+	<data id="43092" module="" resume="" comment="游戏登录中" />
+	<data id="43093" module="" resume="" comment="账号不能为空" />
+	<data id="43094" module="" resume="" comment="正在请求账号登录..." />
+	<data id="43095" module="" resume="" comment="角色登录..." />
+	<data id="43096" module="" resume="" comment="服务器维护" />
+	<data id="43097" module="" resume="" comment="服务器正在维护中" />
+	<data id="43098" module="" resume="" comment="服务器连接失败" />
+	<data id="43099" module="" resume="" comment="是否重新登录游戏服务器" />
+	
+	<data id="43100" module="" resume="" comment="创建角色" />
+	<data id="43101" module="" resume="" comment="请输入角色名" />
+	<data id="43102" module="" resume="" comment="角色名不能超过6个字" />
+	<data id="43103" module="" resume="" comment="角色名含有非法字符" />
+	
+	<data id="43104" module="" resume="" comment="侠客" />
+	<data id="43105" module="" resume="" comment="上阵成功@攻击增加：" />
+	<data id="43106" module="" resume="" comment="防御增加：" />
+	<data id="43107" module="" resume="" comment="武器装备成功," />
+	<data id="43108" module="" resume="" comment="防具装备成功," />
+	<data id="43109" module="" resume="" comment="灵兽装备成功," />
+	<data id="43110" module="" resume="" comment="秘籍装备成功," />
+	
+	<data id="43111" module="" resume="" comment="组合【" />
+	<data id="43112" module="" resume="" comment="】激活" />
+	<data id="43113" module="" resume="" comment="攻击 +" />
+	<data id="43114" module="" resume="" comment="防御 +" />
+	<data id="43115" module="" resume="" comment="获取玩家列表" />
+	<data id="43116" module="" resume="" comment="查无此人" />
+	<data id="43117" module="" resume="" comment="比武抢钱" />
+	<data id="43118" module="" resume="" comment="获取碎片玩家列表" />
+	
+	<data id="43119" module="" resume="" comment="攻击力：" />
+	<data id="43120" module="" resume="" comment="防御力：" />
+	
+	<data id="43121" module="" resume="" comment="战斗数据..." />
+	<data id="43122" module="" resume="" comment="尚未绑定账号" />
+	<data id="43123" module="" resume="" comment="该功能尚未开放" />
+	<data id="43124" module="" resume="" comment="已绑定:" />
+	<data id="43125" module="" resume="" comment="未绑定微博" />
+	<data id="43126" module="" resume="" comment="微博功能暂不开放" />
+	<data id="43127" module="" resume="" comment="加载商城物品中..." />
+	<data id="43128" module="" resume="" comment="您的帮会等级不够!" />
+	
+	<data id="43129" module="" resume="" comment="您没有足够的个人帮贡。" />
+	<data id="43130" module="" resume="" comment="新浪用户" />
+	<data id="43131" module="" resume="" comment="正在发送微博..." />
+	
+	<data id="43132" module="" resume="" comment="微博发送成功" />
+	<data id="43133" module="" resume="" comment="微博发送失败, 请稍后重试" />
+	<data id="43134" module="" resume="" comment="微博发送成功, 获得#1#银两" />
+	<data id="43135" module="" resume="" comment="微博发送成功, 获得#1#元宝" />
+	<data id="43136" module="" resume="" comment="微博发送成功, 获得#1#银两, #2#元宝" />
+	<data id="43137" module="" resume="" comment="请输入邀请码!" />
+	<data id="43138" module="" resume="" comment="请输入礼品码!" />
+	<data id="43139" module="" resume="" comment="无效的礼品码!" />
+	<data id="43140" module="" resume="" comment="邀请码超出规定长度!" />
+	<data id="43141" module="" resume="" comment="礼品码超出规定长度!" />
+	<data id="43142" module="" resume="" comment="获得绑银：" />
+	<data id="43143" module="" resume="" comment="获得元宝：" />
+	<data id="43144" module="" resume="" comment="无效的邀请码!" />
+	<data id="43145" module="" resume="" comment="你当前处在免战中,如果攻击会消除免战时间,是否继续？" />
+	<data id="43146" module="" resume="" comment="正在强化" />
+	<data id="43147" module="" resume="" comment="正在合成" />
+	
+	<data id="43148" module="" resume="" comment="攻防 +" />
+	<data id="43149" module="" resume="" comment="领取" />
+	<data id="43150" module="设置" resume="角色改名" comment="大侠,您确定将#1#改名为#2#？" />
+	<data id="43151" module="设置" resume="角色改名" comment="大侠,您缺少改名令!" />
+	
+	
+	
+	<!--血战到底(44000 - 44999)-->
+	<data id="44000" module="" resume="" comment="请求血战到底数据" />
+	<data id="44001" module="" resume="" comment="得星#1#" />
+	<data id="44002" module="" resume="" comment="上次战场得星数: #1#" />
+	<data id="44003" module="" resume="" comment="攻击+#1#%" />
+	<data id="44004" module="" resume="" comment="防御+#1#%" />
+	<data id="44005" module="" resume="" comment="当前关卡数: #1#" />
+	<data id="44006" module="" resume="" comment="本次已累计星星数: #1#" />
+	<data id="44007" module="" resume="" comment="初始化关卡信息" />
+ 	<data id="44008" module="" resume="" comment="大侠,你今日次数已经用完,请明日再来" />
+ 	<data id="44009" module="" resume="" comment="本次战场结束,你一共闯过#1#关,共累计#2#颗星星" />
+ 	<data id="44011" module="" resume="" comment="你在血战中所向披靡,顺利通过三关并获得#1#颗星星(获得星数越多,奖励越丰厚!)" />
+	<data id="44012" module="" resume="" comment="银两*#1#" />
+	<data id="44013" module="" resume="" comment="获取战斗信息..." />
+	<data id="44014" module="" resume="" comment="你所向披靡,轻松战胜#1#" />
+	<data id="44018" module="" resume="" comment="刷新排名数据" />
+	<data id="44019" module="" resume="" comment="提升VIP等级,可以享受额外的攻防加成" />
+	<data id="44020" module="" resume="" comment="您当前是VIP#1#,享受#2#%额外攻防加成" />
+	
+	<data id="44021" module="" resume="" comment="目前只能快速扫荡至第#1#关，@从低到高连续三星难度通关可提升扫荡关数" />
+	<data id="44022" module="" resume="" comment="连续三星通关:#1#" />
+
+	<data id="44023" module="" resume="" comment="积分*#1#" />
+
+	<!--跨服战(45000-45999)-->
+	<data id="45000" module="" resume="" comment="占领时间到,你从擂台退出" />
+	<data id="45001" module="" resume="" comment="#1#击败了你,抢占了你所在的擂台" />
+	<data id="45002" module="" resume="" comment="+#1#积分" />
+	<data id="45003" module="" resume="" comment="你占领擂台成功!获得#1#积分" />
+	<data id="45004" module="" resume="" comment="正在初始化信息" />
+	<data id="45005" module="" resume="" comment="正在加载界面" />
+	<data id="45006" module="" resume="" comment="请求战斗" />
+	<data id="45008" module="" resume="" comment="大侠,你处于战斗冷却状态,不可攻击!" />
+	<data id="45009" module="" resume="" comment="你已经占据了一个擂台,不可重复占领!" />
+	<data id="45014" module="" resume="" comment="排名: #1#(可晋级)" />
+	<data id="45015" module="" resume="" comment="未在晋级名单" />
+	<data id="45016" module="" resume="" comment="元宝*#1#" />
+	<data id="45017" module="" resume="" comment="请求角色数据" />
+	<data id="45018" module="" resume="" comment="大侠,你攻占擂台失败,再接再厉啊!" />
+	<data id="45019" module="" resume="" comment="该据点当前处于保护期间,@冷却时间显示变【绿】即可攻击!" />
+	<data id="45020" module="" resume="" comment="暂无冠军产生" />
+	<data id="45021" module="" resume="" comment="暂无时间信息" />
+	<data id="45022" module="" resume="" comment="服" />
+	<data id="45023" module="" resume="" comment="更多排名" />
+	<data id="45024" module="" resume="" comment="选择献花对象" />
+	<data id="45025" module="" resume="" comment="选择砸蛋对象" />
+	<data id="45026" module="" resume="" comment="尚未开启" />
+	<data id="45027" module="" resume="" comment="256进64强开启献花扔蛋功能" />
+	<data id="45028" module="" resume="" comment="鲜花" />
+	<data id="45029" module="" resume="" comment="鸡蛋" />
+	<data id="45030" module="" resume="" comment="献花成功,你向#1#献上了#2#朵献花" />
+	<data id="45031" module="" resume="" comment="砸蛋成功,你向#1#砸了#2#个鸡蛋" />
+	<data id="45032" module="" resume="" comment="你确定花费#1#元宝进行献花扔蛋?(每轮根据献花扔蛋者是否晋级获取奖励)" />
+	
+	
+	
+	<!--台湾版本,其他(49000 - 49999)-->
+	<data id="49000" module="UINoItemDialog" resume="心跳" comment="keepAlive找不到服务器返回的心跳索引：#1#" />
+	<data id="49001" module="UINoItemDialog" resume="提示" comment="行动力不足" />
+	<data id="49002" module="UINoItemDialog" resume="提示" comment="下一点行动力恢复：" />
+	<data id="49003" module="UINoItemDialog" resume="提示" comment="全部行动力恢复：" />
+	<data id="49004" module="UINoItemDialog" resume="提示" comment="体力值不足" />
+	<data id="49005" module="UINoItemDialog" resume="提示" comment="下一点体力恢复：" />
+	<data id="49006" module="UINoItemDialog" resume="提示" comment="全部体力恢复：" />
+	
+	<data id="49007" module="UINoItemDialog" resume="提示" comment="大侠,您已经断线,请重新连接!" />
+	<data id="49008" module="UINoItemDialog" resume="提示" comment="我正在为您努力连接《#1#》,请稍等哦!" />
+	
+	
+	<!-- 跨服战报名界面 -50000到50099 -->
+	<data id="50000" module="" resume="" comment="后报名结束!" />
+	<data id="50001" module="" resume="" comment="恭喜大侠,报名成功!" />
+	<data id="50002" module="" resume="" comment="你已经报过名了,好好准备等待大战的来临吧!" />
+	<data id="50003" module="" resume="" comment="大侠,你的等级与该战场需求等级不符,@请重新选择战场。" />
+	<data id="50004" module="" resume="" comment="你确认参加#1#级战场的跨服战吗？" />
+	<data id="50005" module="" resume="" comment="(上限#1#)" />
+	<data id="50006" module="" resume="" comment="本战场报名人数已满!" />
+	<data id="50007" module="" resume="" comment="大侠,你的竞技场排名过低@还不具备参加跨服战的能力!" />
+	<data id="50008" module="" resume="" comment="高" />
+	<data id="50009" module="" resume="" comment="中" />
+	<data id="50010" module="" resume="" comment="初" />
+	<data id="50011" module="" resume="" comment="后比赛开始!" />
+	<data id="50012" module="" resume="" comment="积分：" />
+	<data id="50013" module="" resume="" comment="排名：" />
+	<data id="50014" module="" resume="" comment="鲜花Buff：" />
+	<data id="50015" module="" resume="" comment="鸡蛋Buff：" />
+	
+	<data id="50016" module="" resume="" comment="攻击Buff加:#1#%" />
+	<data id="50017" module="" resume="" comment="防御Buff加:#1#%" />
+	<data id="50018" module="" resume="" comment="已经达到最大攻击加成!" />
+	<data id="50019" module="" resume="" comment="已经达到最大防御加成!" />
+	<data id="50020" module="" resume="" comment="大侠,比赛时间还未到,请耐心等待!" />
+	<data id="50021" module="" resume="" comment="后战斗开始!" />
+	<data id="50022" module="" resume="" comment="#1#级战场-#2#" />
+	<data id="50023" module="" resume="" comment="大侠,您本次未获得参赛资格。" />
+	
+	<data id="50030" module="" resume="" comment="大侠,跨服战已结束,点击【确定】切换至跨服战等待界面。" />
+	
+	
+	
+	<!--活动碎片(50100 - 50199)-->
+	<data id="50101" module="" resume="" comment="今日剩余重置次数：" />
+	<data id="50102" module="副本系统" resume="" comment="大侠,确定要重置活动副本吗？" />
+	<data id="50103" module="副本系统" resume="重置提示" comment="您还没有开始挑战,请选择一个阵营挑战!" />
+	<data id="50104" module="副本系统" resume="重置提示" comment="您还有未完成的挑战,重置将消耗每天的重置次数,确认重置吗？" />
+	<data id="50105" module="副本系统" resume="重置提示" comment="击败第一个阵营侠客后视为开始挑战,当前挑战次数内无法选择其他阵营" />
+	<data id="50106" module="副本系统" resume="重置提示" comment="选择不同阵营挑战,有机会获得对应阵营" />
+	<data id="50107" module="副本系统" resume="重置提示" comment="五星侠客碎片" />
+	<data id="50108" module="副本系统" resume="重置提示" comment="。每次只能选择一个阵营进行挑战,每日第一次重置免费。" />
+	<data id="50109" module="副本系统" resume="重置提示" comment="第二次重置起每次重置必出碎片。" />
+	<data id="50110" module="副本系统" resume="重置提示" comment="今日剩余重置次数:#1#," />
+	<data id="50111" module="副本系统" resume="重置提示" comment="您现在是:#1#," />
+	<data id="50112" module="副本系统" resume="重置提示" comment="成为#1#,每日增加一次重置机会。" />
+	<data id="50113" module="副本系统" resume="重置提示" comment="大侠,您还不是VIP!" />
+	<data id="50114" module="副本系统" resume="重置提示" comment="碎片副本" />
+	<data id="50115" module="副本系统" resume="重置提示" comment="碎片副本产出五星侠客碎片、大量银两!" />
+	
+	
+	
+	<!--江湖BOSS(50500 - 50599)-->
+	<data id="50500" module="" resume="" comment="江湖BOSS" />
+	<data id="50501" module="" resume="" comment="碎片挑战" />
+	<data id="50502" module="" resume="" comment="你确定需要消耗:#1#元宝来清除冷却时间吗?(VIP8消费打7折)" />
+	<data id="50528" module="" resume="" comment="你确定需要消耗:#1#元宝来清除冷却时间吗?" />
+	<data id="50503" module="" resume="" comment="发狂的#1#" />
+	<data id="50504" module="" resume="" comment="武林人士" />
+	<data id="50505" module="" resume="" comment="江湖BOSS活动已结束,【#1#】抢了BOSS的人头!获得【#2#】"/>
+	<data id="50509" module="" resume="" comment="侠义值排名第一名:【#1#】 获得【#2#】" />
+	<data id="50510" module="" resume="" comment="侠义值排名第二名:【#1#】 获得【#2#】" />
+	<data id="50511" module="" resume="" comment="侠义值排名第三名:【#1#】 获得【#2#】" />
+	<data id="50512" module="" resume="" comment="江湖BOSS活动已结束, BOSS没有被击杀" />
+	<data id="50506" module="" resume="" comment="获得江湖BOSS奖励成功" />
+	<data id="50507" module="" resume="" comment="你在本次活动中共获得侠义值#1#,没有进入前十名" />
+	<data id="50508" module="" resume="" comment="你在本次活动中共获得侠义值#1#,获得第#2#名" />
+	<data id="50513" module="" resume="" comment="没有进入排名" />
+	<data id="50514" module="" resume="" comment="活动时间：每天#1#-#2#" />
+	<data id="50515" module="" resume="" comment="参加江湖BOSS活动可以获得大量银两,合成石等珍贵资源,30级以上就可以参加。" />
+	<data id="50516" module="" resume="" comment="距离下次战斗：" />
+	<data id="50517" module="" resume="" comment="上次活动排名：" />
+	<data id="50518" module="" resume="" comment="上次活动获得侠义值：" />
+	<data id="50519" module="" resume="" comment="恭喜你,获得如下奖励：" />
+	<data id="50520" module="" resume="" comment="距离活动结束：" />
+
+	<data id="50521" module="" resume="" comment="活动时间" />
+	<data id="50522" module="" resume="" comment="每天#1#开启江湖BOSS战,活动持续#2#分钟" />
+	<data id="50523" module="" resume="" comment="玩法说明" />
+	<data id="50524" module="" resume="" comment="1. 每个BOSS都拥有一定血量,被攻击一次则血量-1,血量为0时BOSS死亡。" />
+	<data id="50525" module="" resume="" comment="2. 玩家每次攻击BOSS,都可获得侠义值；发挥出的攻击或防御数值越高,则获取侠义值越多; 对BOSS造成最后一击,可获得额外的侠义值奖励; 活动结束后,根据侠义值排名与多少发放奖励。" />
+	<data id="50526" module="" resume="" comment="活动剩余时间:#1#" />
+	<data id="50527" module="" resume="" comment="你当前的侠义值:#1#" />
+	<data id="50528" module="" resume="" comment="合服狂欢" />
+	<data id="50529" module="" resume="" comment="老玩家回归" />
+	<data id="50530" module="" resume="" comment="你确定需要消耗:#1#元宝来清除冷却时间吗?" />
+	<data id="50531" module="" resume="" comment="江湖BOSS活动可以获得大量银两,合成石等珍贵资源。" />
+
+	
+	
+	<!--新比武(50600 - 50999)-->
+	<data id="50600" module="" resume="" comment="输入玩家昵称" />
+	<data id="50601" module="" resume="" comment="输入过长,请重新输入" />
+	<data id="50602" module="" resume="" comment="LV " />
+	<data id="50603" module="" resume="" comment="武道功能150级开启" />
+	<data id="50604" module="" resume="" comment="剩余#1#场" />
+	<data id="50605" module="" resume="" comment="今日免费#1#次" />
+	<data id="50606" module="" resume="" comment="剩余#1#场" />
+	<data id="50607" module="" resume="" comment="购买五倍Buff成功" />
+	<data id="50608" module="" resume="" comment="购买十倍Buff成功" />
+	<data id="50609" module="" resume="" comment="没有进入排名" />
+	<data id="50610" module="" resume="" comment="确定激活十次比武五倍积分状态吗？本次免费。" />
+	<data id="50611" module="" resume="" comment="确定花费#1#元宝激活十次比武五倍积分状态吗？" />
+	<data id="50612" module="" resume="" comment="确定花费#1#元宝激活十次比武十倍积分状态吗？" />
+	<data id="50613" module="" resume="" comment="称号说明" />
+	<data id="50614" module="" resume="" comment="武道值说明" />
+	<data id="50615" module="" resume="" comment="比武积分说明" />
+	<data id="50616" module="" resume="" comment="您的武道值越多,武道排名越高,获得的称号与奖励越好。" />
+	<data id="50617" module="" resume="" comment="1.  您在比武中战胜了其他玩家,会获得武道值,对手武道值越多,你获得的越多；
+2.  您在比武中攻击其他玩家,如果失败,则会扣除武道值。
+3.  您在比武中被其他玩家击败,会扣除武道值。" />
+	<data id="50618" module="" resume="" comment="1.  您在比武中战胜了其他玩家,会获得比武积分,对手的武道值越高,你获得的比武积分越高；
+2.  比武积分可以在积分商店中购买物品。" />
+	<data id="50619" module="" resume="" comment="确定激活十次比武十倍积分状态吗？本次免费。" />
+	<data id="50620" module="" resume="" comment="VIP4首次免费" />
+	<data id="50621" module="" resume="" comment="奖励每周日23:00发放" />
+	
+	
+	<!--幸运转盘(51000 - 51099)-->
+	<data id="51001" module="" resume="" comment="剩余礼券: " />
+	<data id="51002" module="" resume="" comment="后转盘结束!" />
+	<data id="51003" module="" resume="" comment="后领奖结束!" />
+	<data id="51004" module="" resume="" comment="每转1次需要10张转盘礼券!" />
+	<data id="51005" module="" resume="" comment="每转1次需要1张转盘礼券!" />
+	<data id="51006" module="" resume="" comment="恭喜大侠!您获得了!" />
+	<data id="51007" module="" resume="" comment="大侠,刷新奖品成功了哦!" />
+	
+	<data id="51008" module="" resume="" comment="普通转盘10连转需要10张转盘礼券!" />
+	<data id="51009" module="" resume="" comment="普通转盘50连转需要50张转盘礼券!" />
+	<data id="51010" module="" resume="" comment="大侠,您的抽奖券不足了,是否购买?" />
+	<data id="51011" module="" resume="" comment="至尊转盘10连转需要100张转盘礼券!" />
+	<data id="51012" module="" resume="" comment="至尊转盘50连转需要500张转盘礼券!" />
+	<data id="51013" module="" resume="" comment="大侠,您的卡牌数量达到最大了,先消耗点吧!" />
+	<data id="51014" module="" resume="" comment="您的转盘点数#1#,排第#2#名,已满足超级大奖领取条件。排名奖励和超级大奖共计如下：" />
+	<data id="51015" module="" resume="" comment="您的转盘点数#1#,排第#2#名。奖励如下：" />
+	<data id="51016" module="" resume="" comment="大侠,您没有进入前30名,没有奖励!" />
+	
+	<data id="51017" module="" resume="" comment="卡牌数达到最大,只抽奖#1#次!" />
+	<data id="51018" module="" resume="" comment="达到道具最大堆叠数,只抽奖#1#次!" />
+	<data id="51019" module="" resume="" comment="抽奖券不足,只抽奖#1#次!" />
+	<data id="51020" module="" resume="" comment="请求排名奖励......" />
+	<data id="51021" module="" resume="" comment="成功领取奖励!" />
+	<data id="51022" module="" resume="" comment="前30名可获得排名奖励,前3名有机会争取超级大奖。超级大奖领取条件:排名前3,并且转盘点数≥4000。" />
+	<data id="51023" module="" resume="" comment="大侠,您已经领过奖了。" />
+	<data id="51024" module="" resume="" comment="大侠,您获得了以下奖励：" />
+	<data id="51025" module="" resume="" comment="正在加载......" />
+	<data id="51026" module="" resume="" comment="大侠,转盘50级开放哦,努力升级吧!" />
+
+	<data id="51030" module="" resume="" comment="获得#1#点积分" />
+	<data id="51031" module="" resume="" comment="大侠，只有参加过活动才能领取奖励哦~！" />
+	
+	<!--进阶(51100 - 51199)-->
+	<data id="51100" module="" resume="" comment="已到最高阶" />
+	<data id="51101" module="" resume="" comment="当前阶段#1#阶" />
+	<data id="51102" module="" resume="" comment="升至#1#阶将额外获得" />
+	<data id="51103" module="" resume="" comment="属性加成" />
+	<data id="51104" module="" resume="" comment="造化丹不足" />
+	<data id="51105" module="" resume="" comment="银两不足" />
+	<data id="51106" module="" resume="" comment="进阶成功" />
+	<data id="51107" module="" resume="" comment="进阶小暴击, 获得三倍加成" />
+	<data id="51108" module="" resume="" comment="进阶大暴击, 获得五倍加成" />
+	<data id="51111" module="" resume="" comment="用【造化丹】进行卡牌进阶,进阶可大幅度提升卡牌的基础属性,每阶升满会获得额外属性" />
+	<data id="51112" module="" resume="" comment="本次进阶消耗" />
+	<data id="51113" module="" resume="" comment="每次的进阶有概率出现暴击,大暴击" />
+	<data id="51114" module="" resume="" comment="每次进阶消耗一定数量造化丹" />
+	<data id="51115" module="" resume="" comment="每次的进阶有概率出现暴击,大暴击" />
+	<data id="51116" module="" resume="" comment="已到最高阶" />
+	<data id="51117" module="" resume="" comment="不能进阶" />
+	<data id="51118" module="" resume="" comment="#1#阶!" />
+
+	<data id="51119" module="" resume="" comment="进阶经验 + #1#" />
+	<data id="51120" module="" resume="" comment="进阶经验 + #1#(暴击)" />
+	<data id="51121" module="" resume="" comment="进阶经验 + #1#(大暴击)" />
+
+	<data id="51122" module="" resume="" comment="最小攻击:#1#" />
+	<data id="51123" module="" resume="" comment="最大攻击:#1#" />
+	<data id="51124" module="" resume="" comment="最小防御:#1#" />
+	<data id="51125" module="" resume="" comment="最大防御:#1#" />
+
+	<data id="51126" module="" resume="" comment="恭喜!" />
+	<data id="51127" module="" resume="" comment="进阶到" />
+
+	<data id="51109" module="" resume="" comment="大侠,你还没有可以进阶的侠客哦!" />
+	<data id="51110" module="" resume="" comment="转生为【神】的满级侠客才可以进阶哦,亲!" />
+	<data id="51128" module="" resume="" comment="大侠,你还没有可以进阶的武器哦!" />
+	<data id="51129" module="" resume="" comment="合成为【神】的满级武器才可以进阶哦,亲!" />
+	<data id="51130" module="" resume="" comment="大侠,你还没有可以进阶的防具哦!" />
+	<data id="51131" module="" resume="" comment="合成为【神】的满级防具才可以进阶哦,亲!" />
+
+
+	<data id="51132" module="" resume="" comment="点击【更换】按钮,选择要进阶的卡牌!" />
+
+
+	<!--卡牌名字本地化(51200 - 51299)-->
+	<data id="51200" module="" resume="" comment="卡牌名字不能为空" />
+	<data id="51201" module="" resume="" comment="卡牌名字不能超过#1#个字" />
+	<data id="51202" module="" resume="" comment="卡牌名字含有非法字符" />
+	<data id="51203" module="" resume="" comment="你输入了非法的符号,请重新填写。" />
+	<data id="51204" module="" resume="" comment="含有敏感词, 请修改后重试" />
+	<data id="51205" module="" resume="" comment="恭喜你,成功把卡牌@“#1#”改名成“#2#”" />
+	
+	
+	<!-- 综合排行榜 51300-51399 -->
+	<data id="51301" module="" resume="" comment="我的排名：#1#" />
+	<data id="51302" module="" resume="" comment="我的等级：#1#" />
+	<data id="51303" module="" resume="" comment="我的武道值：#1#" />
+	<data id="51304" module="" resume="" comment="最高得星：#1#" />
+	<data id="51305" module="" resume="" comment="帮会排名：#1#" />
+	<data id="51306" module="" resume="" comment="未进入排行榜,大侠努力哦!" />
+	<data id="51307" module="" resume="" comment="江湖中总有些大侠,等级快人一步,独领风骚。" />
+	<data id="51308" module="" resume="" comment="实力超群的大侠们,在竞技场中无人能敌,所向披靡。" />
+	<data id="51309" module="" resume="" comment="为了天下第一武道家的梦想,无数大侠在奋战。" />
+	<data id="51310" module="" resume="" comment="汇聚了各路大侠的帮会,是江湖中最恐怖的力量。" />
+	<data id="51311" module="" resume="" comment="在襄阳城下,到底是哪位大侠能够血战到最后一刻。" />
+	<data id="51312" module="" resume="" comment="帮会等级：#1#" />
+	<data id="51313" module="" resume="" comment="帮派的大侠们,众志成城,守卫脚下这方热土。" />
+	<data id="51314" module="" resume="" comment="帮会战绩:第#1#关" />
+	<data id="51315" module="" resume="" comment="第#1#关" />
+
+	<!-- 皇家宝藏 51400-51499 -->
+	<data id="51400" module="" resume="" comment="皇家宝库大开" />
+	<data id="51401" module="" resume="" comment="宝库规则" />
+	<data id="51402" module="" resume="" comment="奖励规则" />
+	<data id="51403" module="" resume="" comment="皇家宝库向江湖大侠们开放,宝库内可获得转生丹、合成石、造化丹等珍贵资源,点亮龙纹玉壁,更能获得超五星碎片和超五星侠客。" />
+	<data id="51404" module="" resume="" comment="大侠在游戏中每消耗100元宝,可获得一枚骰子。@投掷骰子,掷出点数,在棋盘上移动相应的步数,触发各类事件。@每投掷一次骰子,可获得与骰子点数相同的积分。" />
+	<data id="51405" module="" resume="" comment="积分达到需求值,可点亮一块龙纹,前往“龙纹密宝”领取对应奖励。注：活动关闭时积分和骰子清零!@活动前四天达到相应积分,还能获得额外礼包一份!@跨服排行中积分前50的大侠可领取排行奖励,获得系统发放的元宝返还!" />
+	<data id="51406" module="" resume="" comment="你获取了#1#个骰子" />
+	<data id="51407" module="" resume="" comment="积分达到#1#可领取" />
+	<data id="51408" module="" resume="" comment="活动结束" />
+	<data id="51409" module="" resume="" comment="您的骰子数不足" />
+	<data id="51410" module="" resume="" comment="已开启全部龙纹"/>
+	
+	
+	
+	<!-- VIP面板 51500-51549 -->
+	<data id="51500" module="" resume="" comment="大侠,再充值#1#元宝,就可以升到VIP#2#哦!" />
+	<data id="51501" module="" resume="" comment="尊敬的顶级VIP会员,祝您游戏愉快!" />
+	<data id="51502" module="" resume="" comment="VIP#1#每日礼包" />
+	<data id="51503" module="" resume="" comment="VIP#1#特享权利" />
+	<data id="51504" module="" resume="" comment="正在请求VIP数据" />
+	<data id="51505" module="" resume="" comment="VIP12:您已经是顶级VIP了" />
+	<data id="51506" module="" resume="" comment="您已经领取了&#x000A;#1#" />
+	<data id="51507" module="" resume="" comment="首充元宝翻倍,得一倍送一倍,最高送7260元宝!" />
+	<data id="51508" module="" resume="" comment="充值金额越多,元宝送得越多!" />
+	
+	
+	<!-- VIP商城  51550-51599 -->
+	<data id="51550" module="" resume="" comment="需要VIP等级：" />
+	<data id="51551" module="" resume="" comment="VIP#1#每日限购#2#,还可购买#3#个" />
+	<data id="51553" module="" resume="" comment="(VIP+#1#)"/>
+	<data id="51552" module="" resume="" comment="提升VIP等级,增加使用上限!" />
+
+	<!--节日副本 51601 -->
+	<data id="51601" module="节日副本" resume="大标题" comment="" />
+	<data id="51602" module="节日副本" resume="描述" comment="小怪大几率掉糖果,BOSS小几率掉妹纸整卡。糖果能在活动中兑换萌妹子卡。" />
+	<data id="51603" module="节日副本" resume="怪物显示界面" comment="小怪大几率掉糖果,BOSS小几率掉妹纸整卡。糖果能在活动中兑换萌妹子卡。" />
+	<data id="51604" module="节日副本" resume="怪物显示界面" comment="加载中......" />
+	<data id="51605" module="节日副本" resume="怪物显示界面" comment="今日剩余次数：#1#" />
+	<data id="51606" module="节日副本" resume="节日副本倒计时" comment="后活动结束!" />
+	<data id="51607" module="节日副本" resume="节日副本倒计时" comment="大侠,请先升到50级再来玩哦!" />
+	<data id="51608" module="节日副本" resume="节日副本倒计时" comment="大侠,你已经打败我了,请手下留情!" />
+	<data id="51609" module="节日副本" resume="节日副本倒计时" comment="大侠,今日的挑战次数已经用完了!" />
+
+	<data id="51610" module="节日副本" resume="节日副本倒计时" comment="糖果副本" />
+	
+	<!--合服 51701 -->
+	<data id="51701" module="合服狂欢" resume="大标题" comment="抢排名,拿大奖。合服后连续七天,只要竞技、武道、血战排名前10,均能获得大量奖励。" />
+	<data id="51702" module="合服狂欢" resume="小提示" comment="小提示：每日23点55分结算活动排名和奖励!" />
+	<data id="51703" module="合服狂欢" resume="小提示" comment="20名外" />
+	<data id="51705" module="合服狂欢" resume="小提示" comment="大侠,本次#1#您排名第#2#名@领取奖励#3#成功!" />
+	<data id="51706" module="合服狂欢" resume="小提示" comment="大侠,请先升到50级再来玩哦!" />
+	
+	<!-- 邀请好友  51751-51800-->
+	<data id="51751" module="" resume="" comment="输入其他玩家的友情码,即可领取以下奖励：10000银两、行动丹*5、体力丹*5、4星侠客宝箱"/>
+	<data id="51752" module="" resume="" comment="请输入其他玩家的友情码"/>
+	<data id="51753" module="" resume="" comment="已邀请：#1#"/>
+	<data id="51754" module="" resume="" comment="友情码：#1#"/>
+	<data id="51755" module="" resume="" comment="你成功领取了：
+	10000银两、行动丹*5、体力丹*5、4星侠客宝箱"/>
+	<data id="51756" module="" resume="" comment="小萌提示：分享得1000银两,每日最多可得3000银两"/>
+	<data id="51757" module="" resume="" comment="邀请#1#人"/>
+	<data id="51758" module="" resume="" comment="此功能需要等级达到30级才开放。"/>
+	<data id="51759" module="" resume="" comment="恭喜您成功领取了奖励"/>
+	<data id="51760" module="" resume="" comment="您已领取该奖励"/>
+	<data id="51761" module="" resume="" comment="我的友情码：#1#"/>
+	
+	<!-- 共御外敌  51800-51899 -->
+	<data id="51800" module="" resume="" comment="大侠,只要50元宝，挑战成功可获得1.5倍英魂（每日中午12点清除）。确定购买吗？" />
+	<data id="51801" module="" resume="" comment="第#1#关,【#2#】#3#"/>
+	<data id="51802" module="" resume="" comment="购买BUFF成功"/>
+	<data id="51803" module="" resume="" comment="本次已完成（中午12点后重置）"/>
+	<data id="51804" module="" resume="" comment="本次攻打次数已经用完（中午12点后重置）"/>
+	<data id="51805" module="" resume="" comment="帮会等级到达5级,开放'共御外敌'@大侠,快去参与帮派建设,努力升级吧"/>
+	<data id="51806" module="" resume="" comment="(帮会#1#级开启)"/>
+	<data id="51807" module="" resume="" comment="帮会等级提升至#1#级,开启新的关卡"/>
+	<data id="51808" module="" resume="" comment="哼哼,想跟我打,先打败前面几个比我差的!" />
+	<data id="51809" module="" resume="" comment="今日剩余御敌次数:" />
+	<data id="51810" module="" resume="" comment="击败#1#奖励" />
+	<!-- 角色选择51901-51999 -->
+	 <data id="51901" module="" resume="" comment="爱老婆,爱桃花,更爱在悬崖上吹箫,会武功,会耍酷,人称帅绝万人迷,不是美女别选我!" />
+	 <data id="51902" module="" resume="" comment="白雪皑皑是我家,毒蛇蛤蟆满地爬,我爱吃饺子,更爱我嫂子,爱情理应自由,认同的请选我!" />
+	 <data id="51903" module="" resume="" comment="手持青竹棍,口吃叫花鸡,烈日当街睡,快活似神仙。我是丐帮帮主,我武技惊人,要入帮的请选我。" />
+	 <data id="51904" module="" resume="" comment="坟墓埋葬了我,更埋葬了我的爱情,绝情的他当了道士,所以我恨道士,如果你是道士,不要选我!" />
+	 <data id="51905" module="" resume="" comment="三鹿奶让我永远萝莉,爱情受伤换来了事业丰收,我手下有大群萌妹子,想要她们就选我!" />
+	
+	<!--老玩家回归 52000-52099 -->
+	<data id="52000" module="" resume="" comment="找不到指定的奖励信息" />
+	<data id="52001" module="" resume="" comment="奖励已发放,小萌衷心感谢您的回归!" />	
+
+	<!--新战斗结束 52100- 52199-->
+	<data id="52100" module="" resume="" comment="大侠威武霸气,恭请继续闯关!" />
+	<data id="52101" module="" resume="" comment="大侠,没有卡牌掉落,就当攒了人品吧~" />
+	<data id="52102" module="" resume="" comment="强化侠客和装备可提升实力" />
+	<data id="52103" module="" resume="" comment="侠客和装备星级越高,实力越强" />
+	<data id="52104" module="" resume="" comment="侠客转生会获得克制技能,可削减敌人实力" />
+	<data id="52105" module="" resume="" comment="武器合成会获得暴击,可提升攻击" />
+	<data id="52106" module="" resume="" comment="防具合成会获得护身,可提升防御" />
+	<data id="52107" module="" resume="" comment="灵兽合成会获得消除克制,抵消敌人克制技能" />
+	<data id="52108" module="" resume="" comment="侠客进阶,可提升实力" />
+	<data id="52109" module="" resume="" comment="武器进阶,可提升攻击和消除克制" />
+	<data id="52110" module="" resume="" comment="防具进阶,可提升防御和消除克制" />
+	
+	<!--彩票系统 52200-52299 -->
+	<data id="52200" module="彩票" resume="选号" comment="大侠,您已经选过号码了!" />
+	<data id="52202" module="彩票" resume="选号" comment="大侠,您上期号码是#1#。" />	
+	<data id="52203" module="彩票" resume="标题" comment="距下次开奖时间：#1#" />	
+	<data id="52204" module="彩票" resume="选号" comment="大侠,请将彩票号码填写完整。" />	
+	<data id="52205" module="彩票" resume="选号" comment="大侠,只能输入数字哦。" />	
+	<data id="52206" module="彩票" resume="选号" comment="大侠,你的彩票号码是：#1#" />	
+	<data id="52207" module="彩票" resume="选号" comment="距下次开放：#1#" />	
+	<data id="52208" module="彩票" resume="选号" comment="中奖名单每日21：00更新,请大家及时领奖" />	
+	<data id="52209" module="彩票" resume="选号" comment="大侠,您上次没有选彩票号!" />	
+	<data id="52210" module="彩票" resume="选号" comment="大侠,您没有奖励可领取!" />	
+	<data id="52211" module="彩票" resume="选号" comment="彩票" />
+	<data id="52212" module="彩票" resume="选号" comment="大侠,您的彩票投注成功!" />
+	<data id="52213" module="彩票" resume="选号" comment="大侠,您的彩票号码不完整!" />
+	<data id="52214" module="彩票" resume="选号" comment="大侠,彩票5级才开放哦!" />
+	<data id="52215" module="彩票" resume="选号" comment="号码：#1#" />
+	
+	<!-- 战斗界面  52300-52399-->
+	<data id="52300" module="" resume="" comment="待命侠客 " />
+	<data id="52301" module="" resume="" comment="攻 #1#" />
+	<data id="52302" module="" resume="" comment="防 #1#" />
+	<data id="52303" module="" resume="" comment="基础攻击+#1#" />
+	<data id="52304" module="" resume="" comment="基础防御+#1#" />
+	<data id="52305" module="" resume="" comment="点击屏幕继续" />
+	
+	<!--情人节送玫瑰-52400 - 52499-->
+	<data id="52400" module="情人节活动" resume="等级限制" comment="大侠,情人节活动100级才开放哦! " />
+	<data id="52401" module="情人节活动" resume="等级限制" comment="情人节玫瑰 " />
+	<data id="52402" module="情人节活动" resume="绝版奖励" comment="玫瑰榜前三名可获得情人节绝版五星侠客*1" />
+	<data id="52403" module="情人节活动" resume="活动规则" comment="每赠送10朵玫瑰,可获得一块巧克力。巧克力永久存在,可在活动兑换超值奖励。" />
+	<data id="52404" module="情人节活动" resume="排名规则" comment="1.根据玩家收到的玫瑰数量排名。若数量相同,则获得时间早的靠前。@2.收到的玫瑰数≥500才能参与排名。排名前10可获得奖励。" />
+	<data id="52405" module="情人节活动" resume="倒计时" comment="#1#后领奖" />
+	<data id="52406" module="情人节活动" resume="倒计时" comment="玫瑰" />
+	<data id="52407" module="情人节活动" resume="排行" comment="前3名可额外获得情人节绝版五星侠客*1" />
+	<data id="52408" module="情人节活动" resume="排行" comment="我收到的玫瑰：#1#朵" />
+	<data id="52409" module="情人节活动" resume="排行" comment="#1#朵玫瑰" />50114
+	<data id="52410" module="情人节活动" resume="排行" comment="#1#后领奖结束" />
+	<data id="52411" module="情人节活动" resume="排行" comment="赠送玫瑰成功!" />
+	<data id="52412" module="情人节活动" resume="排行" comment="大侠,您已经领取了排名奖励!" />
+	<data id="52413" module="情人节活动" resume="排行" comment="（玫瑰数≥500才可参与排名)" />
+	<data id="52414" module="情人节活动" resume="获得巧克力" comment="本次赠送#1#朵玫瑰,获得#2#巧克力" />
+	<data id="52415" module="情人节活动" resume="没有获得巧克力" comment="本次赠送#1#朵玫瑰,还差#2#朵即可获赠一个巧克力." />
+	<data id="52416" module="情人节活动" resume="好友等级不足100级" comment="好友等级不到100级哦!提醒他努力升级!" />
+	<data id="52417" module="情人节活动" resume="好友等级不足100级" comment="赠送自己和好友玫瑰可以获得巧克力道具哦。" />
+
+	<!--华山密境 52500 - 52599-->
+	<data id="52500" module="" resume="" comment="华山密境" />
+	<data id="52501" module="" resume="" comment="积分+" />
+	<data id="52502" module="" resume="" comment="骰子+" />
+	<data id="52503" module="" resume="" comment="任务描述" />
+	<data id="52504" module="" resume="" comment="任务目标" />
+	<data id="52505" module="" resume="" comment="任务奖励" />
+
+	<data id="52506" module="" resume="" comment="奇遇描述" />
+	<data id="52507" module="" resume="" comment="奇遇目标" />
+	<data id="52508" module="" resume="" comment="奇遇奖励" />
+
+	<data id="52509" module="" resume="" comment="密境宝藏" />
+	<data id="52510" module="" resume="" comment="规则说明" />
+	<data id="52511" module="" resume="" comment="温馨提示" />
+	<data id="52512" module="" resume="" comment="江湖传闻,华山密境藏有超五星武器碎片（华山密境于4点-24点开放）" />
+	<data id="52513" module="" resume="" comment="1.华山密境内完成任务或者触发事件可获得积分,积分可用于领取奖励。@2.剩余骰子＜10,每天1点系统会赠送给您骰子。" />
+	<data id="52514" module="" resume="" comment="请于每日1点前领取积分奖励,过期不可再领取!" />
+
+	<data id="52515" module="" resume="" comment="放弃任务成功" />
+	<data id="52516" module="" resume="" comment="放弃奇遇成功" />
+	<data id="52517" module="" resume="" comment="获取任务奖励成功" />
+	<data id="52518" module="" resume="" comment="获取奇遇奖励成功" />
+	
+	<data id="52519" module="" resume="" comment="4点以后活动重新开始,敬请期待!" />
+	<data id="52520" module="" resume="" comment="当前积分：" />
+	<data id="52521" module="" resume="" comment="积分达到" />
+
+	<data id="52522" module="" resume="" comment="获得#1#积分" />
+	<data id="52523" module="" resume="" comment="传送成功!" />
+	<data id="52524" module="" resume="" comment="前进#1#格" />
+	<data id="52525" module="" resume="" comment="后退#1#格" />
+	<data id="52526" module="" resume="" comment="增加#1#骰子" />
+
+	<data id="52527" module="" resume="" comment="大侠,请于4点-24点来华山密境探险!" />
+
+	<data id="52528" module="" resume="" comment="大侠,骰子没用完,无法购买!" />
+	<data id="52529" module="" resume="" comment="升级vip可购买更多骰子" />
+	<data id="52530" module="" resume="" comment="大侠,您今日无法再购买骰子!" />
+	<data id="52531" module="" resume="" comment="大侠,您确定消耗99元宝购买5个骰子？" />
+	<data id="52532" module="" resume="" comment="提示" />
+	<data id="52533" module="" resume="" comment="大侠,您没有可领取的奖励!" />
+	<data id="52534" module="" resume="" comment="大侠,您没有达成奇遇要求" />
+
+	<data id="52535" module="" resume="" comment="获得100积分" />
+
+	<data id="52536" module="" resume="" comment="大侠,您确定放弃任务吗？" />
+	<data id="52537" module="" resume="" comment="大侠,您确定放弃奇遇吗？" />
+
+	<data id="52538" module="" resume="" comment="大侠,华山秘籍100级才开放哦!"/>
+	<data id="52539" module="" resume="" comment="购买骰子成功!获得5个骰子"/>
+	<data id="52540" module="" resume="" comment="#1#积分"/>
+
+	<data id="52541" module="" resume="" comment="大侠，您确定花费#1#元宝直接获取#2#积分吗？"/>
+
+	<!--首次登陆奖励52600到52699-->
+	<data id="52600" module="" resume="" comment="今天可抽奖次数：#1#" />
+	<data id="52601" module="" resume="" comment="大侠,您确定不抽奖了吗？" />
+
+	<!--消费点活动52700-52799-->
+	<data id="52700" module="" resume="" comment="活动期间,任意#1#星侠客转生#2#次(#3#/#4#)" />
+	<data id="52701" module="" resume="" comment="活动期间,#1#转生#2#次(#3#/#4#)" />
+	<data id="52702" module="" resume="" comment="活动期间,转生到#1#,(#2#/#3#)" />
+	<data id="52703" module="" resume="" comment="活动期间,任意#1#星装备合成#2#次(#3#/#4#)" />
+	<data id="52704" module="" resume="" comment="活动期间,#1#合成#2#次(#3#/#4#)" />
+	<data id="52705" module="" resume="" comment="活动期间,合成到#1#,(#2#/#3#)" />
+
+	<!--心法52800-52899-->
+	<data id="52800" module="" resume="" comment="40级开放心法,努力升级吧!" />
+	<data id="52801" module="" resume="" comment="层级:#1#" />
+	<data id="52804" module="" resume="" comment="角色属性" />
+	<data id="52805" module="" resume="" comment="攻击+#1#" />
+	<data id="52806" module="" resume="" comment="防御+#1#" />
+	<data id="52807" module="" resume="" comment="上阵侠客" />
+	<data id="52808" module="" resume="" comment="上阵情侠" />
+	<data id="52809" module="" resume="" comment="上阵义侠" />
+	<data id="52810" module="" resume="" comment="上阵群侠" />
+	<data id="52811" module="" resume="" comment="所有侠客" />
+	<data id="52812" module="" resume="" comment="当前境界    第#1#重" />
+	<data id="52813" module="" resume="" comment="对魔教造成#1#倍伤害" />
+	<data id="52814" module="" resume="" comment="大侠,恭喜您突破成功,#1#升至第#2#层." />
+
+	<data id="52815" module="" resume="" comment="大侠,混元丹不足,无法修身!" />
+	<data id="52816" module="" resume="" comment="大侠,银两不足,无法修身!" />
+	<data id="52817" module="" resume="" comment="大侠,等级已达上限,无法修身!" />
+	<data id="52818" module="" resume="" comment="大侠,请先提升您的角色等级!" />
+	<data id="52819" module="" resume="" comment="大侠,混元丹不足,无法突破!" />
+	<data id="52820" module="" resume="" comment="大侠,银两不足,无法突破!" />
+	<data id="52821" module="" resume="" comment="大侠,等级已达上限,无法突破!" />
+	<data id="52822" module="" resume="" comment="大侠,突破失败,返还混元丹*#1#和银两*#2#" />
+	<data id="52823" module="" resume="" comment="当前心法层级已经达上限!" />
+	<data id="52824" module="" resume="" comment="升至第#1#层" />
+	<data id="52825" module="" resume="" comment="修身至Lv#1#,可突破至第#2#层" />
+	<data id="52826" module="" resume="" comment="当前心法等级已经达上限!" />
+	<data id="52827" module="" resume="" comment="升至Lv#1#" />
+	<data id="52828" module="" resume="" comment="攻击额外+#1#" />
+	<data id="52829" module="" resume="" comment="当前Lv#1#" />
+	<data id="52830" module="" resume="" comment="当前第#1#层" />
+	<data id="52831" module="" resume="" comment="Lv #1#  第#2#层" />
+	<data id="52832" module="" resume="" comment="加载心法信息" />
+
+	<data id="52833" module="" resume="" comment="修身成功,经验+#1#" />
+	<data id="52834" module="" resume="" comment="修身小暴击,经验+#1#" />
+	<data id="52835" module="" resume="" comment="修身大暴击,经验+#1#" />
+	<data id="52836" module="" resume="" comment="尚未开启此心法" />
+	<data id="52838" module="" resume="" comment="成功率:#1#" />
+
+	<data id="52839" module="" resume="" comment=",心法等级提升" />
+
+	<data id="52840" module="" resume="" comment="本次突破需要," />
+	<data id="52841" module="" resume="" comment="突破失败,返还一半消耗" />
+	<data id="52842" module="" resume="" comment="本次修身需要" />
+	<data id="52843" module="" resume="" comment="等级:#1#" />
+	<data id="52844" module="" resume="" comment="大侠,你现在可以突破了.@突破可获得大幅属性提升,还能获得特殊属性!" />
+
+	<data id="52850" module="" resume="" comment="攻击额外+#1#" />
+	<data id="52851" module="" resume="" comment="防御额外+#1#" />
+	<data id="52852" module="" resume="" comment="上阵侠客的攻击额外+#1#" />
+	<data id="52853" module="" resume="" comment="上阵侠客的防御额外+#1#" />
+	<data id="52854" module="" resume="" comment="预留+#1#" />
+	<data id="52855" module="" resume="" comment="预留+#1#" />
+	<data id="52856" module="" resume="" comment="预留+#1#" />
+
+	<data id="52860" module="" resume="" comment="攻击+#1#" />
+	<data id="52861" module="" resume="" comment="防御+#1#" />
+	<data id="52862" module="" resume="" comment="上阵侠客的攻击+#1#" />
+	<data id="52863" module="" resume="" comment="上阵侠客的防御+#1#" />
+	<data id="52864" module="" resume="" comment="预留+#1#" />
+	<data id="52865" module="" resume="" comment="预留+#1#" />
+	<data id="52866" module="" resume="" comment="预留+#1#" />
+
+	<data id="52870" module="" resume="" comment="角色攻击+#1#" />
+	<data id="52871" module="" resume="" comment="角色防御+#1#" />
+	<data id="52872" module="" resume="" comment="上阵侠客的攻击+#1#" />
+	<data id="52873" module="" resume="" comment="上阵侠客的防御+#1#" />
+	<data id="52874" module="" resume="" comment="预留+#1#" />
+	<data id="52875" module="" resume="" comment="预留+#1#" />
+	<data id="52876" module="" resume="" comment="预留+#1#" />
+	<!-- 重生(52900-52999)-->
+	<data id="52900" module="" resume="" comment="大侠,你还没有可以重生的侠客哦!" />
+	<data id="52901" module="" resume="" comment="三星(含)以上未上阵的侠客才可以重生哦,亲!" />
+	<data id="52902" module="" resume="" comment="大侠,你还没有可以重生的武器哦!" />
+	<data id="52903" module="" resume="" comment="三星(含)以上未装备的武器才可以重生哦,亲!" />
+	<data id="52904" module="" resume="" comment="大侠,你还没有可以重生的防具哦!" />
+	<data id="52905" module="" resume="" comment="三星(含)以上未装备的防具才可以重生哦,亲!" />
+	<data id="52906" module="" resume="" comment="大侠,你还没有可以重生的灵兽哦!" />
+	<data id="52907" module="" resume="" comment="三星(含)以上未装备的灵兽才可以重生哦,亲!" />
+
+	
+	<data id="52908" module="" resume="" comment="大侠,你还没有可以分解的侠客哦!" />
+	<data id="52909" module="" resume="" comment="未上阵的侠客才可以分解哦,亲!" />
+	<data id="52910" module="" resume="" comment="大侠,你还没有可以分解的武器哦!" />
+	<data id="52911" module="" resume="" comment="未装备的武器才可以分解哦,亲!" />
+	<data id="52912" module="" resume="" comment="大侠,你还没有可以分解的防具哦!" />
+	<data id="52913" module="" resume="" comment="未装备的防具才可以分解哦,亲!" />
+	<data id="52914" module="" resume="" comment="大侠,你还没有可以分解的灵兽哦!" />
+	<data id="52915" module="" resume="" comment="未装备的灵兽才可以分解哦,亲!" />
+
+	<data id="52916" module="" resume="" comment="添加侠客,装备后再进行重生" />
+	<data id="52917" module="" resume="" comment="添加侠客,装备后再进行分解" />
+
+	<data id="52918" module="" resume="" comment="重生后卡牌将变成1级初始卡" />
+	<data id="52919" module="" resume="" comment="注意:分解后物品消失" />
+	<data id="52920" module="" resume="" comment="上阵的侠客或装备不能重生@1星,2星侠客或装备不能重生" />
+	<data id="52921" module="" resume="" comment="上阵的侠客不能分解@5星初始侠客才能分解" />
+
+	<data id="52922" module="" resume="" comment="40级开启,分解物品可在神秘商店中兑换珍稀道具" />
+
+	<data id="52923" module="" resume="" comment="大侠,40级开启神秘商店" />
+
+	<!--魔神53000-53099-->
+	<data id="53000" module="" resume="" comment="恢复#1#点" />
+	<data id="53001" module="" resume="" comment="今日剩余#1#次" />
+	<data id="53002" module="" resume="" comment="心法可以大幅度提高对魔教BOSS伤害" />
+	<data id="53003" module="" resume="" comment="您获得了#1#" />
+	<data id="53004" module="" resume="" comment="造成伤害：#1#" />
+	<data id="53005" module="" resume="" comment="功勋奖励：#1#" />
+	<data id="53006" module="" resume="" comment="魔教" />
+	<data id="53007" module="" resume="" comment="功勋：#1#" />
+	<data id="53008" module="" resume="" comment="大侠,你的元力不足" />
+	<data id="53009" module="" resume="" comment="#1#分钟后逃跑" />
+	<data id="53010" module="" resume="" comment="大侠,你的元力已经满了" />
+	<data id="53011" module="" resume="" comment="超出上限" />
+	<data id="53012" module="" resume="" comment="购买这个将超出最大的元力上限,你确定购买吗？" />
+	<data id="53013" module="" resume="" comment="大侠,魔教41级才开放哦。" />
+	<data id="53014" module="" resume="" comment="大侠,BOSS已被击杀。" />
+	<data id="53015" module="" resume="" comment="(心法加成#1#倍)" />
+	<data id="53016" module="" resume="" comment="已向帮会成员发出求助信息!" />
+	<data id="53017" module="" resume="" comment="已携宝潜逃" />
+	<data id="53018" module="" resume="" comment="您恢复了#1#点元力" />
+	<data id="53019" module="" resume="" comment="#1#分钟后消失" />
+	<data id="53020" module="" resume="" comment="W" />
+	<data id="53021" module="" resume="" comment="功勋和奖励每天0点清零" />
+	<data id="53022" module="" resume="" comment="魔教召唤符：#1#" />
+	<data id="53023" module="" resume="" comment="大侠您还没有帮会" />
+	<data id="53024" module="" resume="" comment="大侠您召唤符已经使用完了哦！" />
+	<data id="53025" module="" resume="" comment="正在加载魔教数据" />
+
+	<!--神秘商店(53100-53199)-->
+	<data id="53100" module="" resume="" comment="精华商店" />
+	<data id="53101" module="" resume="" comment="距离下次物品刷新时间:#1#" />
+	<data id="53102" module="" resume="" comment="当前拥有刷新令:#1#" />
+	<data id="53103" module="" resume="" comment="当前精华:#1#" />
+	<data id="53104" module="" resume="" comment="确定要花费20元宝刷新物品？" />
+	<data id="53105" module="" resume="" comment="兑换次数:#1#" />
+	<data id="53106" module="" resume="" comment="元宝不足" />
+	<data id="53107" module="" resume="" comment="精华不足" />
+	<data id="53108" module="" resume="" comment="当前可免费刷新#1#次" />
+	<data id="53109" module="" resume="" comment="免费刷新次数已达上限@提升VIP等级可以增加上限" />
+	<data id="53110" module="" resume="" comment="确定要花费#1#元宝购买#2#？" />
+
+	<!--团购(53200-53299)-->
+	<data id="53200" module="" resume="" comment="件" />
+	<data id="53201" module="" resume="" comment="折" />
+	<data id="53202" module="" resume="" comment="团购倒计时：" />
+	<data id="53203" module="" resume="" comment="差价倒计时：" />
+	<data id="53204" module="" resume="" comment="元宝不足" />
+	<data id="53205" module="" resume="" comment="已经参加该活动" />
+	<data id="53206" module="" resume="" comment="没有差价可以领取" />
+	<data id="53207" module="" resume="" comment="已经领取差价" />
+	<data id="53208" module="" resume="" comment="活动结束" />
+
+	<data id="53209" module="" resume="" comment="放心购买,差价可返现,先买不吃亏!" />
+	<data id="53210" module="" resume="" comment="团购后可领差价!逾期不领也会自动返还(请留意消息)" />
+	<data id="53211" module="" resume="" comment="非常遗憾!您错过了本次团购!" />
+	<data id="53212" module="" resume="" comment="差价已领取,敬请下次惠顾!" />
+	<data id="53213" module="" resume="" comment="速速来领取返还的元宝吧!" />
+
+	<data id="53214" module="" resume="" comment="成功领取差价#1#元宝" />
+	<data id="53215" module="" resume="" comment="成功团购#1#" />
+	
+	<data id="53216" module="" resume="" comment="大侠，您确定花#1#元宝购买#2#吗？" />
+
+	<!--升星(53300-53399)-->
+	<data id="53300" module="" resume="" comment="#1#级开启升星,努力升级吧!" />
+	<data id="53301" module="" resume="" comment="用【精华】进行卡牌升星,升星可大幅度提升卡牌的基础属性,获得额外属性" />
+	<data id="53302" module="" resume="" comment="大侠,你还没有可以升星的侠客哦!" />
+	<data id="53303" module="" resume="" comment="大侠,初始五星满级【神】侠客才可以升星哦,亲!" />
+	<data id="53304" module="" resume="" comment="大侠,你还没有可以升星的武器哦!" />
+	<data id="53305" module="" resume="" comment="大侠,初始五星满级【神】武器才可以升星哦,亲!" />
+	<data id="53306" module="" resume="" comment="大侠,你还没有可以升星的防具哦!" />
+	<data id="53307" module="" resume="" comment="大侠,初始五星满级【神】防具才可以升星哦,亲!" />
+	<data id="53308" module="" resume="" comment="正在升星" />
+
+	<data id="53309" module="" resume="" comment="恭喜!升星#1#成功!" />
+	<data id="53310" module="" resume="" comment="银两:#1#" />
+	<data id="53311" module="" resume="" comment="#1#:#2#" />
+	<data id="53312" module="" resume="" comment="请先选择需要升星的卡牌" />
+	<data id="53313" module="" resume="" comment="所需精华不足" />
+	<data id="53314" module="" resume="" comment="升星需要的同名卡牌不足" />
+
+	<data id="53315" module="" resume="" comment="升星所需银量不足" />
+	<data id="53316" module="" resume="" comment="消耗#1#个#2#, #3#银两将#4#进行升星" />
+
+	<data id="53317" module="" resume="" comment="点击【更换】按钮,选择要升星的卡牌!" />
+	<data id="53318" module="" resume="" comment="#1#*#2#(拥有#3#)" />
+	<data id="53319" module="" resume="" comment="银两*#1#(拥有#2#)" />
+	
+	<!--超五兑换(53400-53499)-->
+	<data id="53401" module="" resume="" comment="#1#级开启超值兑换,努力升级吧!" />
+	<data id="53402" module="" resume="" comment="已兑换#1#次" />
+	<data id="53403" module="" resume="" comment="兑换次数已满" />
+	<data id="53404" module="" resume="" comment="已兑换:#1#次" />
+	<data id="53405" module="" resume="" comment="请先选择一张卡牌" />
+	<data id="53406" module="" resume="" comment="大侠,你还没有获得过超六星侠客哦" />
+	<data id="53407" module="" resume="" comment="赶快收集一张超五侠客,即可超值兑换一张相同侠客哦" />
+	<data id="53408" module="" resume="" comment="大侠,你还没有获得过超六星武器哦" />
+	<data id="53409" module="" resume="" comment="赶快收集一张超五武器,即可超值兑换一张相同武器哦" />
+	<data id="53410" module="" resume="" comment="大侠,你还没有获得过超六星防具哦" />
+	<data id="53411" module="" resume="" comment="赶快收集一张超五防具,即可超值兑换一张相同防具哦" />
+	<data id="53412" module="" resume="" comment="大侠，您的兑换符不够,是否花#1#元宝,购买#2#个兑换符?" />
+	<data id="53413" module="" resume="" comment="大侠，您的元宝不足，请去充值。" />
+
+	<!--卡槽修改(53500 - 53599) -->
+	<data id="53500" module="" resume="" comment="消除克制" />
+	<data id="53501" module="" resume="" comment="减少侠客受到技能克制效果#1#%" />
+
+
+	
+	<!--武林争霸(53600 - 63699) -->
+	<data id="53600" module="" resume="" comment="武林争霸" />
+	<data id="53601" module="" resume="" comment="成为掌门可以获得大量声望！" />
+		
+	<data id="53602" module="" resume="击败挑战者" comment="#1#带着一群小弟前来踢馆，结果被你教育了一番，落荒而逃！" />
+	<data id="53603" module="" resume="掌门职位被争夺" comment="#1#夺走了你的掌门之位，共任职#2#小时#3#分钟，只捞到#4#声望！" />
+	<data id="53604" module="" resume="任职结束" comment="在#1#任职掌门之位结束，在你的英明领导下蒸蒸日上，获得#2#声望！" />
+	<data id="53605" module="" resume="任职结束" comment="在#1#任职副掌门之位结束，在你的英明领导下蒸蒸日上，获得#2#声望！" />
+	<data id="53606" module="" resume="任职结束" comment="#1#辞退了你在#2#的副掌门之位，共任职#3#小时#4#分钟，获得#5#声望！" />
+	<data id="53607" module="" resume="任职结束" comment="#1#已被#2#占领，你失去了副掌门之位，共任职#3#小时#4#分钟，只捞到#5#声望！" />
+	<data id="53608" module="" resume="任职掌门成功" comment="恭喜，大侠成为#1#的掌门CEO，称霸武林指日可待" />
+	<data id="53609" module="" resume="任职副掌门成功" comment="恭喜，大侠成为#1#的副掌门，称霸武林指日可待" />
+	<data id="53610" module="" resume="卸任掌门职位" comment="你卸任了#1#的掌门之位，共任职#2#小时#3#分钟，获得#4#声望！" />
+	<data id="53611" module="" resume="卸任副掌门职位" comment="你卸任了#1#的副掌门之位，共任职#2#小时#3#分钟，获得#4#声望！" />
+
+	<data id="53612" module="" resume="" comment="该玩家已卸任" />
+	<data id="53613" module="" resume="" comment="无人任职" />
+	<data id="53614" module="" resume="" comment="今日鼓舞次数已满" />
+	<data id="53615" module="" resume="" comment="元宝不足" />
+	<data id="53616" module="" resume="" comment="确认花#1#元宝，增加#2#%的攻防吗？（鼓舞效果每天中午12：00重置）" />
+
+	<data id="53617" module="" resume="" comment="您还没有任职任何职位" />
+	<data id="53618" module="" resume="" comment="#1#【已连任#2#次】" />
+	<data id="53619" module="" resume="" comment="无" />
+	<data id="53621" module="" resume="" comment="已经获得#1#声望" />
+
+	<data id="53622" module="" resume="" comment="连任次数已满" />
+	<data id="53623" module="" resume="" comment="元宝不足" />
+	<data id="53624" module="" resume="" comment="你确定需要卸任#1#门派掌门?" />
+	<data id="53625" module="" resume="" comment="行动力不足" />
+	<data id="53626" module="" resume="" comment="你当前正任职“#1#”门派掌门，是否确认卸任此职位？" />
+	<data id="53627" module="" resume="" comment="你当前正任职“#1#”门派副掌门，是否确认卸任此职位？" />
+
+	<data id="53628" module="" resume="" comment="你当前正任职“#1#”门派掌门，是否确认攻打此门派？" />
+	<data id="53629" module="" resume="" comment="你当前正任职“#1#”门派副掌门，是否确认攻打此门派？" />
+
+	<data id="53630" module="" resume="" comment="副掌门已满" />
+	<data id="53631" module="" resume="" comment="不能攻打自己的门派" />
+	<data id="53632" module="" resume="" comment="你确定需要卸任“#1#”门派副掌门?" />
+
+	<data id="53633" module="" resume="" comment="攻打门派会消耗#1#%行动力" />
+	<data id="53634" module="" resume="" comment="若已任职，攻打门派失败，职位仍保留" />
+	<data id="53635" module="" resume="" comment="延长占领“#1#”门派#3#小时需要消耗#2#元宝,你确定需要吗?" />
+	<data id="53636" module="" resume="" comment="连任消耗#1#元宝，增加任职#2#个小时。" />
+
+	<data id="53637" module="" resume="" comment="大侠,你已成功鼓舞,攻防增加#1#%" />
+	<data id="53638" module="" resume="" comment="恭喜大侠你已连任“#1#”掌门成功" />
+	<data id="53639" module="" resume="" comment="大侠,您已卸任“#1#”门派掌门" />
+	<data id="53640" module="" resume="" comment="大侠,您已卸任“#1#”门派副掌门" />
+	<data id="53641" module="" resume="" comment="大侠,恭喜您成为“#1#”门派副掌门" />
+	<data id="53642" module="" resume="" comment="大侠,恭喜您成为“#1#”门派掌门" />
+	<data id="53643" module="" resume="" comment="（#1#声望/小时）" />
+	<data id="53644" module="" resume="" comment="鼓舞+#1#%" />
+	
+	<data id="53650" module="" resume="攻打胜利" comment="恭喜，大侠战胜了#1#，成为#2#的掌门CEO，称霸武林指日可待！" />
+	<data id="53651" module="" resume="攻打失败" comment="大侠，你试图挑战掌门人#1#（#2#），不过战败了，请再接再厉！" />
+	
+	<data id="53652" module="" resume="" comment="已找到该玩家，点击复仇。" />
+
+	
+	<!--福袋活动(53700 - 63799) -->
+	<data id="53700" module="" resume="" comment="今日每充值#1#10元#2#获赠#3#吉祥福袋*1#4#" />
+	<data id="53701" module="" resume="" comment="今日累充#1#30元#2#额外获得#3#吉祥福袋*5#4#" />
+	<data id="53702" module="" resume="" comment="今日累充#1#200元#2#额外获得#3#吉祥福袋*10#4#" />
+
+	<data id="53703" module="" resume="" comment="今日每消费#1#498元宝#2#获赠#3#如意福袋*1#4#" />
+	<data id="53704" module="" resume="" comment="今日累积消费#1#1998元宝#2#额外赠#3#如意福袋*5#4#" />
+	<data id="53705" module="" resume="" comment="今日累积消费#1#18888元宝#2#额外赠#3#如意福袋*10#4#" />
+	<data id="53706" module="" resume="" comment="第#1#名" />
+
+	<data id="53708" module="" resume="" comment="第#1#名-第#2#名奖励" />
+	<data id="53709" module="" resume="" comment="活动倒计时@#1#" />
+	<data id="53710" module="" resume="" comment="领奖倒计时@#1#" />
+	<data id="53711" module="" resume="" comment="大侠,您的#1#不足了,是否购买?" />
+	<data id="53712" module="" resume="" comment="剩余#1#：#2#" />
+	<data id="53713" module="" resume="" comment="恭喜你在幸运转盘中获得以下奖励：" />
+	<data id="53714" module="" resume="" comment="恭喜你在福袋活动中获得以下奖励：" />
+	<data id="53715" module="" resume="" comment="卡牌数达到最大" />
+	<data id="53716" module="" resume="" comment="达到道具最大堆叠数" />
+	<data id="53717" module="" resume="" comment="#1#不足" />
+	<data id="53718" module="" resume="" comment="今日已充值#1#元宝" />
+	<data id="53719" module="" resume="" comment="今日已消费#1#元宝" />
+	
+	
+	
+	<!--其他(99000 - 99999)-->
+	<data id="99000" module="战斗模块" resume="" comment="攻击加成 +#1#%" />
+	<data id="99001" module="战斗模块" resume="" comment="防御加成 +#1#%" />
+	<data id="99003" module="战斗模块" resume="" comment="消除对方克制 #1#%" />
+	<data id="99004" module="战斗模块" resume="" comment="未触发" />
+	
+	<data id="99901" module="" resume="" comment="该功能即将开启,敬请期待" />
+	<data id="99902" module="" resume="" comment="#1#级开启夺宝,加油升级吧!" />
+	<data id="99903" module="" resume="" comment="#1#级开启副本,加油升级吧!" />
+	<data id="99904" module="" resume="" comment="#1#级开启竞技场,加油升级吧!" />
+	<data id="99905" module="" resume="" comment="#1#级开启帮会,加油升级吧!" />
+	<data id="99906" module="" resume="" comment="#1#级开启装备合成,努力升级吧!" />
+	<data id="99907" module="" resume="" comment="#1#级开启血战到底,加油升级吧!" />
+	<data id="99908" module="" resume="" comment="等级达到30级开放" />
+	<data id="99909" module="" resume="" comment="等级达到40级开放" />
+	<data id="99910" module="" resume="" comment="#1#级开启进阶功能, 加油升级吧!" />
+	
+	<data id="99920" module="成就" resume="" comment="获得道具：" />
+	<data id="99923" module="成就" resume="" comment="开启宝箱,领取奖励。" />
+	<data id="99924" module="成就" resume="" comment="还需要#1#点成就,即可开启宝箱!" />
+	<data id="99925" module="成就" resume="" comment="恭喜大侠,改名成功!" />
+	<data id="99926" module="血战" resume="" comment="血战到底可获得大量银两、转生丹、合成石!" />
+	<data id="99927" module="武道" resume="" comment="根据武道排名发放大量转生丹和合成石!" />
+	<data id="99928" module="功能模块开放等级提示" resume="" comment="大侠,#1#将在#2#级开启!" />
+	<data id="99929" module="功能模块开放等级提示" resume="" comment="每次改名需要一个改名令" />
+	<data id="99930" module="功能模块开放等级提示" resume="" comment="每次改名需要一个帮会改名令" />
+	<data id="99931" module="收到玫瑰" resume="情人节" comment="【#1#】送给您#2#朵玫瑰,祝您天天都像情人节,天天都快乐。" />
+	
+	<data id="99932" module="" resume="" comment="VIP2级或角色100级可使用加速" />
+	<data id="99933" module="" resume="" comment="大侠，您已经开启加速模式，@掉落三星以下的卡牌将不再显示" />
+	<data id="99934" module="" resume="" comment="大侠，找不到原侠客名：@#1#!" />
+	<data id="99935" module="" resume="" comment="大侠，你有侠客没有输入新侠客名!" />
+	<data id="99936" module="" resume="" comment="新侠客名不能超过10个字符" />
+	<data id="99937" module="" resume="" comment="侠客名称含有非法字符" />
+	<!--<data id="99938" module="" resume="" comment="大侠!你修改的侠客名太多。" />-->
+	<!--<data id="99939" module="" resume="" comment="大侠!是否需要直接让系统帮你修正所有侠客名？" />-->
+	<data id="99940" module="" resume="" comment="改名成功！前往“包裹”查看名字变化" />
+	<data id="99942" module="" resume="" comment="大侠，你确定要将所有侠客名字恢复为默认" />
+	<data id="99943" module="" resume="" comment="大侠!你的侠客名字已经全部恢复啦" />
+	<data id="99944" module="" resume="点老虎机等待"   comment="大侠，要等动画先播完哦" />
+	<data id="99945" module="" resume=""   comment="大侠，请输入侠客名" />
+	<data id="99946" module="" resume="" comment="修改格式：原侠客名-新侠客名；例如：乔云天-乔峰" />
+	<data id="99947" module="" resume="" comment="同时修改多名侠客用“/“隔开；例如：乔云天-乔峰/郭浩然-郭靖" />
+	
+</root>

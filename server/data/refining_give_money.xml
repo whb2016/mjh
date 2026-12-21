@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--id=编号  type=类型  star=星级  quality=品质  base=基数  -->
+<root>
+	<data id="1" type="0" star="3" quality="0" base="37" />
+	<data id="2" type="0" star="4" quality="0" base="40" />
+	<data id="3" type="0" star="5" quality="0" base="45" />
+	<data id="4" type="0" star="5" quality="1" base="45" />
+	<data id="5" type="0" star="5" quality="2" base="45" />
+	<data id="6" type="0" star="5" quality="3" base="45" />
+	<data id="7" type="0" star="5" quality="4" base="45" />
+	<data id="8" type="0" star="5" quality="5" base="45" />
+	<data id="9" type="0" star="5" quality="6" base="45" />
+	<data id="10" type="0" star="5" quality="7" base="45" />
+	<data id="11" type="0" star="5" quality="8" base="45" />
+	<data id="12" type="0" star="5" quality="9" base="45" />
+	<data id="13" type="0" star="5" quality="10" base="45" />
+	<data id="14" type="1" star="3" quality="0" base="33" />
+	<data id="15" type="1" star="4" quality="0" base="34" />
+	<data id="16" type="1" star="5" quality="0" base="45" />
+	<data id="17" type="1" star="5" quality="1" base="45" />
+	<data id="18" type="1" star="5" quality="2" base="45" />
+	<data id="19" type="1" star="5" quality="3" base="45" />
+	<data id="20" type="1" star="5" quality="4" base="45" />
+	<data id="21" type="1" star="5" quality="5" base="45" />
+	<data id="22" type="1" star="5" quality="6" base="45" />
+	<data id="23" type="1" star="5" quality="7" base="45" />
+	<data id="24" type="1" star="5" quality="8" base="45" />
+	<data id="25" type="1" star="5" quality="9" base="45" />
+	<data id="26" type="1" star="5" quality="10" base="45" />
+	<data id="22" type="2" star="3" quality="0" base="33" />
+	<data id="23" type="2" star="4" quality="0" base="34" />
+	<data id="24" type="2" star="5" quality="0" base="45" />
+	<data id="25" type="2" star="5" quality="1" base="45" />
+	<data id="26" type="2" star="5" quality="2" base="45" />
+	<data id="27" type="2" star="5" quality="3" base="45" />
+	<data id="28" type="2" star="5" quality="4" base="45" />
+	<data id="29" type="2" star="5" quality="5" base="45" />
+	<data id="30" type="2" star="5" quality="6" base="45" />
+	<data id="31" type="2" star="5" quality="7" base="45" />
+	<data id="32" type="2" star="5" quality="8" base="45" />
+	<data id="33" type="2" star="5" quality="9" base="45" />
+	<data id="34" type="2" star="5" quality="10" base="45" />
+	<data id="35" type="3" star="3" quality="0" base="33" />
+	<data id="36" type="3" star="4" quality="0" base="34" />
+	<data id="37" type="3" star="5" quality="0" base="45" />
+	<data id="38" type="3" star="5" quality="1" base="45" />
+	<data id="39" type="3" star="5" quality="2" base="45" />
+	<data id="40" type="3" star="5" quality="3" base="45" />
+	<data id="41" type="3" star="5" quality="4" base="45" />
+	<data id="42" type="3" star="5" quality="5" base="45" />
+	<data id="43" type="3" star="5" quality="6" base="45" />
+	<data id="44" type="3" star="5" quality="7" base="45" />
+	<data id="45" type="3" star="5" quality="8" base="45" />
+	<data id="46" type="3" star="5" quality="9" base="45" />
+	<data id="47" type="3" star="5" quality="10" base="45" />
+</root>

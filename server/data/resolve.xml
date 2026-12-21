@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--id=编号  type=类型  star=初始星级  quality=品质  essencer=返还精华数  open=是否开启  -->
+<root>
+	<data id="1" type="0" star="5" quality="0" essencer="13" open="1" />
+	<data id="2" type="0" star="5" quality="1" essencer="100" open="0" />
+	<data id="3" type="0" star="5" quality="2" essencer="100" open="0" />
+	<data id="4" type="0" star="5" quality="3" essencer="100" open="0" />
+	<data id="5" type="0" star="5" quality="4" essencer="100" open="0" />
+	<data id="6" type="1" star="5" quality="0" essencer="9" open="0" />
+	<data id="7" type="1" star="5" quality="1" essencer="150" open="0" />
+	<data id="8" type="1" star="5" quality="2" essencer="150" open="0" />
+	<data id="9" type="1" star="5" quality="3" essencer="150" open="0" />
+	<data id="10" type="1" star="5" quality="4" essencer="150" open="0" />
+</root>

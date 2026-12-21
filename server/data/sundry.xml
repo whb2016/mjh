@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--id=编号  value=具体值  note=备注  -->
+<root>
+	<data id="1" value="40" note="分解开启等级" />
+	<data id="2" value="40" note="神秘商店开启等级" />
+	<data id="3" value="0" note="分解装备是否开启 0不开 1开" />
+	<data id="4" value="0" note="兑换装备是否开启 0不开 1开" />
+	<data id="5" value="0" note="升星装备是否开启 0不开 1开" />
+	<data id="6" value="1" note="心法1锻骨是否开启，1开0关" />
+	<data id="7" value="1" note="心法2洗髓是否开启，1开0关" />
+	<data id="8" value="1" note="心法3阴阳是否开启，1开0关" />
+	<data id="9" value="1" note="心法4太极是否开启，1开0关" />
+	<data id="10" value="0" note="心法5是否开启，1开0关" />
+	<data id="11" value="0" note="心法6是否开启，1开0关" />
+	<data id="12" value="0" note="心法7是否开启，1开0关" />
+	<data id="13" value="1" note="是否开启升星功能" />
+	<data id="14" value="1" note="是否开启兑换功能" />
+	<data id="15" value="2" note="开启兑换的次数" />
+	<data id="16" value="1" note="是否开启竞技场的次数购买" />
+	<data id="17" value="1" note="是否开启金庸改名功能" />
+	<data id="18" value="3" note="兑换最低上限次数(vip可能有加成)" />
+	<data id="19" value="150" note="武林争霸（抢矿）开启等级" />
+	<data id="20" value="10" note="武林争霸（抢矿）功能鼓舞消耗元宝" />
+	<data id="21" value="50" note="武林争霸（抢矿）功能鼓舞加成属性比例（千分比）" />
+	<data id="22" value="10" note="武林争霸（抢矿）功能鼓舞次数" />
+	<data id="23" value="100" note="武林争霸（抢矿）开启区域" />
+	<data id="24" value="8" note="武林争霸（抢矿）据点占领时间(小时)" />
+	<data id="25" value="1" note="武林争霸（抢矿）据点能够延长次数" />
+	<data id="26" value="1" note="武林争霸（抢矿）据点协助总人数" />
+	<data id="27" value="20" note="武林争霸（抢矿）据点延长占领消耗元宝" />
+	<data id="28" value="3" note="武林争霸（抢矿）-每页武林争霸（抢矿）的据点数" />
+	<data id="29" value="282" note="充值活动赠送的道具" />
+	<data id="30" value="283" note="消费活动赠送的道具" />
+	<data id="31" value="108" note="【IOS】系统，强化中选择数量（必须为4的倍数，原来默认为36）" />
+	<data id="32" value="108" note="【安卓】系统，强化中选择数量（必须为4的倍数，原来默认为36）" />
+	<data id="33" value="1" note="参拜神仙是否开启（1开，0关）" />
+	<data id="34" value="1" note="兑换是否开启（1开，0关）" />
+	<data id="35" value="0" note="5品是否显示为橙卡（1是，0否）" />
+	<data id="36" value="200" note="攻打消耗体力千分比" />
+	<data id="37" value="8" note="据点延长占领时间（小时）" />
+	<data id="38" value="25" note="普通副本重置元宝消耗系数" />
+	<data id="39" value="35" note="精英副本重置元宝消耗系数" />
+	<data id="40" value="20" note="体力/行动力第二上限的是第一上限的N倍" />
+	<data id="41" value="100" note="跨服充值榜：每充值X元宝获得1福袋（可重复）" />
+	<data id="42" value="300" note="跨服充值榜：每充值X元宝额外获得5福袋（每天一次，不可重复）" />
+	<data id="43" value="2000" note="跨服充值榜：每充值元宝额外获得10福袋（每天一次，不可重复）" />
+	<data id="44" value="498" note="跨服消费榜：每消费X元宝获得1福袋（可重复）" />
+	<data id="45" value="1998" note="跨服消费榜：每消费X元宝额外获得5福袋（每天一次，不可重复）" />
+	<data id="46" value="18888" note="跨服消费榜：每消费X元宝额外获得10福袋（每天一次，不可重复）" />
+	<data id="47" value="1" note="跨服消费/充值榜显示判定值" />
+	<data id="48" value="8" note="每日御敌次数" />
+</root>

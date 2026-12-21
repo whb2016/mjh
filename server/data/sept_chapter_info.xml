@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- id=编号 chapter=章节数 clear_lv=开放等级 name=章节名称 desc=章节描述 task_number=章节任务个数 front_chapter_id=前置章节ID -->
+<root>
+    <data id="101" chapter="1" clear_lv="1" name="第1章 为啥加入帮会" desc="独闯江湖多么嗨皮自在，为啥要加入帮会受人约束？【加入帮会能到朋友帮助】" task_number="2" front_chapter_id="0"  />
+    <data id="102" chapter="1" clear_lv="2" name="第2章 入帮的好处" desc="加入帮会就为了保命？没啥其他好处吗？【帮会商店可获得极品侠客】" task_number="2" front_chapter_id="101"  />
+    <data id="103" chapter="1" clear_lv="3" name="第3章 如何升级帮会" desc="加入的帮会等级太低，没办法保护自己啊，如何升级帮会呢？【帮会贡献可升级帮会】" task_number="2" front_chapter_id="102"  />
+    <data id="104" chapter="1" clear_lv="4" name="第4章 如何强大帮会" desc="自己的帮会经常被人欺负，如何让帮会强大起来，傲视武林？【招募强力玩家可让帮派更强大】" task_number="2" front_chapter_id="103"  />
+    <data id="105" chapter="1" clear_lv="5" name="第5章 我要当管理" desc="不甘心只做一个小帮众，如何才能成为帮会的管理层呢？【威名前15才能成为管理】" task_number="2" front_chapter_id="104"  />
+    <data id="106" chapter="1" clear_lv="6" name="第6章 如何管理帮会" desc="帮众太多，队伍太大，不好管理啊，如何才能理好帮会呢？【长发福利、剔除久不在线玩家】" task_number="2" front_chapter_id="105"  />
+    <data id="107" chapter="1" clear_lv="7" name="第7章 怎么购买道具" desc="帮会商店里好东西真不少，如何才能购买呢？【个人贡献可购买帮会商店内的物品】" task_number="2" front_chapter_id="106"  />
+    <data id="108" chapter="1" clear_lv="8" name="第8章 获得个人贡献" desc="想获得帮会商店的好东西必须要个人贡献，可个人贡献怎么获得呢？【建设、帮战可得个人贡献】" task_number="2" front_chapter_id="107"  />
+    <data id="109" chapter="1" clear_lv="9" name="第9章 当间谍的好处" desc="这么多帮会，怎样才能知道哪个帮会容易打，哪个帮会是硬骨头呢？【派间谍打入敌对帮派】" task_number="2" front_chapter_id="108"  />
+    <data id="110" chapter="1" clear_lv="10" name="第10章 如何发动帮战" desc="发动帮会战掠夺其它帮会，是快速获得帮会贡献的途径，但如何才能发动帮会战呢？【消耗元宝发动帮战】" task_number="2" front_chapter_id="109"  />
+    <data id="111" chapter="1" clear_lv="11" name="第11章 共御外敌" desc="强敌来犯，共御外敌。同心协力，其利断金。【共御外敌可获得丰厚奖励】" task_number="2" front_chapter_id="110"  />
+    <data id="112" chapter="1" clear_lv="12" name="第12章 魔教来袭" desc="魔教其心不死，卷土重来。吾辈必当身先士卒，全力绞杀【别装高大上了，就是图个战利品】" task_number="2" front_chapter_id="111"  />
+</root>

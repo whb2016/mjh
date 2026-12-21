@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- id=奖励ID group=活动类型 type=物品类型 value=类型值 size=数量 comment=奖励说明 sign=全服广播标记 colour=边框颜色类型 -->
+<root>
+    <data id="1" group="1" type="5" value="8002" size="10" comment="集齐100个，可获得13资质超五星装备-玄冰离火刀！" sign="0" colour="2"  />
+    <data id="2" group="1" type="5" value="125" size="1" comment="用于兑换超5星侠客卡牌。产出：声望商城。" sign="0" colour="1"  />
+    <data id="3" group="1" type="5" value="123" size="5" comment="高级转生材料，用于锁定侠客技能类型或必定提升技能等级。产出：血战，比武商店" sign="0" colour="1"  />
+    <data id="4" group="1" type="5" value="109" size="10" comment="用于侠客转生，提升侠客实力。产出：副本，战功商城" sign="0" colour="0"  />
+    <data id="5" group="1" type="5" value="113" size="5" comment="用于装备的合成，提升装备实力。产出：血战，战功商城，武道商城，世界BOSS" sign="0" colour="0"  />
+    <data id="6" group="1" type="5" value="115" size="5" comment="用于侠客进阶，提升侠客攻防最大值。产出：精英副本，声望商城，血战" sign="0" colour="0"  />
+    <data id="7" group="1" type="5" value="280" size="10" comment="用于心法养成，心法加成不受克制技能影响。产出：魔教;血战;声望商城;战功商城。" sign="0" colour="0"  />
+    <data id="8" group="1" type="2" value="0" size="10000" comment="银两*10000" sign="0" colour="0"  />
+    <data id="9" group="2" type="5" value="8001" size="10" comment="集齐100个，可获得13资质超五星装备-无常白雪笛！" sign="0" colour="2"  />
+    <data id="10" group="2" type="5" value="125" size="1" comment="用于兑换超5星侠客卡牌。产出：声望商城。" sign="0" colour="1"  />
+    <data id="11" group="2" type="5" value="123" size="5" comment="高级转生材料，用于锁定侠客技能类型或必定提升技能等级。产出：血战，比武商店" sign="0" colour="1"  />
+    <data id="12" group="2" type="5" value="109" size="10" comment="用于侠客转生，提升侠客实力。产出：副本，战功商城" sign="0" colour="0"  />
+    <data id="13" group="2" type="5" value="113" size="5" comment="用于装备的合成，提升装备实力。产出：血战，战功商城，武道商城，世界BOSS" sign="0" colour="0"  />
+    <data id="14" group="2" type="5" value="115" size="5" comment="用于侠客进阶，提升侠客攻防最大值。产出：精英副本，声望商城，血战" sign="0" colour="0"  />
+    <data id="15" group="2" type="5" value="280" size="10" comment="用于心法养成，心法加成不受克制技能影响。产出：魔教;血战;声望商城;战功商城。" sign="0" colour="0"  />
+    <data id="16" group="2" type="2" value="0" size="10000" comment="银两*10000" sign="0" colour="0"  />
+</root>

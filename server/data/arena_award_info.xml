@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--id=编号  name=宝箱名称  icon=宝箱图标  type_1=奖励类型1  value_1=类型值1  type_2=奖励类型2  value_2=类型值2  type_3=奖励类型3  value_3=类型值3  comment=宝箱说明  -->
+<root>
+	<data id="1" name="至尊宝箱" icon="1" type_1="3" value_1="101" type_2="4" value_2="1000" type_3="0" value_3="0" comment="固定获得声望*1000，随机获取5星装备，转生丹等。" />
+	<data id="2" name="武尊宝箱" icon="2" type_1="3" value_1="8" type_2="4" value_2="850" type_3="0" value_3="0" comment="固定获得声望*850，随机获取5星装备，转生丹等。" />
+	<data id="3" name="五星宝箱" icon="3" type_1="3" value_1="9" type_2="4" value_2="700" type_3="0" value_3="0" comment="固定获得声望*700，随机获取5星装备，转生丹等。" />
+	<data id="4" name="四星宝箱" icon="4" type_1="3" value_1="10" type_2="4" value_2="600" type_3="0" value_3="0" comment="固定获得声望*600，随机获取4星装备，转生丹等。" />
+	<data id="5" name="三星宝箱" icon="5" type_1="3" value_1="11" type_2="4" value_2="500" type_3="0" value_3="0" comment="固定获得声望*500，随机获取4星装备，转生丹等。" />
+	<data id="6" name="二星宝箱" icon="6" type_1="3" value_1="12" type_2="4" value_2="400" type_3="0" value_3="0" comment="固定获得声望*400，随机获取4星装备，转生丹等。" />
+	<data id="7" name="一星宝箱" icon="7" type_1="3" value_1="13" type_2="4" value_2="300" type_3="0" value_3="0" comment="固定获得声望*300，随机获取4星装备，转生丹等。" />
+</root>

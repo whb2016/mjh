@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--id=编号  name=地图名称  open_level=开启等级  icon=图标资源  -->
+<root>
+	<data id="1" name="豪侠挑战" open_level="40" icon="3" />
+	<data id="2" name="情侠挑战" open_level="40" icon="5" />
+	<data id="3" name="义侠挑战" open_level="40" icon="7" />
+	<data id="4" name="群侠挑战" open_level="40" icon="9" />
+</root>

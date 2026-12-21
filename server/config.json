@@ -1,0 +1,14 @@
+{
+  "bind_host": "0.0.0.0",
+  "public_host": "192.168.5.40",
+  "game_port": 30001,
+  "http_port": 30000,
+  "zone_id": 1003,
+  "app_id": 1,
+  "bundle_id": "com.uuzu.mjhapk.360",
+  "core_version": "4.1.0",
+  "db_path": "mj.db",
+  "data_dir": "data",
+  "starting_silver": 1000,
+  "skip_tutorial": false
+}

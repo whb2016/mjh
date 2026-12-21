@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- id=BossID attack_time=可攻击次数 monster_id=引用怪物ID type=攻防设置 -->
+<root>
+    <data id="1" attack_time="1000" monster_id="10001" type="1"  />
+    <data id="2" attack_time="1000" monster_id="10002" type="1"  />
+    <data id="3" attack_time="1000" monster_id="10003" type="1"  />
+    <data id="4" attack_time="1000" monster_id="10004" type="1"  />
+    <data id="5" attack_time="1000" monster_id="10005" type="2"  />
+    <data id="6" attack_time="1000" monster_id="10006" type="2"  />
+    <data id="7" attack_time="1000" monster_id="10007" type="2"  />
+    <data id="8" attack_time="1000" monster_id="10008" type="2"  />
+</root>

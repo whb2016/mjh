@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--id=编号  number=需求成就点数  type_1=奖励类型1  value_1=类型值1  type_2=奖励类型2  value_2=类型值2  -->
+<root>
+	<data id="1" number="5" type_1="2" value_1="300" type_2="0" value_2="0" />
+	<data id="2" number="10" type_1="2" value_1="300" type_2="0" value_2="0" />
+	<data id="3" number="20" type_1="2" value_1="300" type_2="0" value_2="0" />
+	<data id="4" number="50" type_1="2" value_1="500" type_2="0" value_2="0" />
+	<data id="5" number="80" type_1="2" value_1="500" type_2="0" value_2="0" />
+	<data id="6" number="120" type_1="2" value_1="500" type_2="0" value_2="0" />
+	<data id="7" number="160" type_1="2" value_1="800" type_2="0" value_2="0" />
+	<data id="8" number="200" type_1="2" value_1="800" type_2="0" value_2="0" />
+	<data id="9" number="250" type_1="2" value_1="800" type_2="1" value_2="100" />
+	<data id="10" number="300" type_1="2" value_1="800" type_2="0" value_2="0" />
+	<data id="11" number="350" type_1="2" value_1="1000" type_2="0" value_2="0" />
+	<data id="12" number="400" type_1="2" value_1="1000" type_2="0" value_2="0" />
+	<data id="13" number="450" type_1="2" value_1="1000" type_2="1" value_2="200" />
+	<data id="14" number="500" type_1="2" value_1="1000" type_2="0" value_2="0" />
+	<data id="15" number="550" type_1="2" value_1="1200" type_2="0" value_2="0" />
+	<data id="16" number="600" type_1="2" value_1="1200" type_2="1" value_2="300" />
+	<data id="17" number="650" type_1="2" value_1="1200" type_2="0" value_2="0" />
+	<data id="18" number="700" type_1="2" value_1="1200" type_2="0" value_2="0" />
+	<data id="19" number="750" type_1="2" value_1="1500" type_2="0" value_2="0" />
+	<data id="20" number="800" type_1="2" value_1="1500" type_2="1" value_2="400" />
+	<data id="21" number="850" type_1="2" value_1="1500" type_2="0" value_2="0" />
+	<data id="22" number="900" type_1="2" value_1="1500" type_2="0" value_2="0" />
+	<data id="23" number="950" type_1="2" value_1="1800" type_2="0" value_2="0" />
+	<data id="24" number="1000" type_1="2" value_1="1800" type_2="1" value_2="500" />
+	<data id="25" number="1050" type_1="2" value_1="1800" type_2="0" value_2="0" />
+	<data id="26" number="1100" type_1="2" value_1="1800" type_2="0" value_2="0" />
+	<data id="27" number="1150" type_1="2" value_1="2000" type_2="0" value_2="0" />
+	<data id="28" number="1200" type_1="2" value_1="2000" type_2="1" value_2="600" />
+	<data id="29" number="1250" type_1="2" value_1="2000" type_2="0" value_2="0" />
+	<data id="30" number="1300" type_1="2" value_1="2000" type_2="0" value_2="0" />
+	<data id="31" number="1350" type_1="2" value_1="2500" type_2="0" value_2="0" />
+	<data id="32" number="1400" type_1="2" value_1="2500" type_2="1" value_2="700" />
+	<data id="33" number="1450" type_1="2" value_1="2500" type_2="0" value_2="0" />
+	<data id="34" number="1500" type_1="2" value_1="3000" type_2="0" value_2="0" />
+	<data id="35" number="1550" type_1="2" value_1="3000" type_2="1" value_2="800" />
+</root>

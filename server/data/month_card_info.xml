@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- id=编号 name=月卡名字 type=月卡类型 rmb=花费RMB payback_days=返还天数 payback_gold=每日偿还元宝数 product_id=产品ID icon=月卡icon comment=月卡描述 -->
+<root>
+    <data id="1" name="25元月卡" type="1" rmb="25" payback_days="30" payback_gold="80" product_id="mc1" icon="101" comment="每天80元宝*30天=2400元宝"  />
+    <data id="2" name="50元月卡" type="2" rmb="50" payback_days="30" payback_gold="160" product_id="mc2" icon="102" comment="每天160元宝*30天=4800元宝"  />
+    <data id="4" name="100元月卡" type="3" rmb="100" payback_days="30" payback_gold="345" product_id="mc4" icon="103" comment="每天345元宝*30天=10350元宝"  />
+</root>
